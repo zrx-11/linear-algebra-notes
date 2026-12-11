@@ -19,6 +19,6 @@ B 站公开课《高等数学之线性代数》的配套图文笔记，101 篇�
 
 ## 部署
 
-推送到 `main` 后由 GitHub Actions 自动发布到 GitHub Pages，工作流见 `.github/workflows/pages.yml`。首次运行会从归档地址还原站点文件并提交回仓库。
+GitHub Pages 从 `gh-pages` 分支发布。推送到 `main` 后，`.github/workflows/sync-gh-pages.yml` 会自动把 `main` 同步到 `gh-pages`，Pages 随之重新构建。
 
 笔记内容版权归原作者所有，本仓库仅作个人学习存档与在线阅读。
