@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330">
+  <defs>
+    <marker id="a4blue" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#2563eb"/>
+    </marker>
+    <marker id="a4green" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#16a34a"/>
+    </marker>
+    <marker id="a4red" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="720" height="330" fill="white"/>
+  <g font-family="Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle">
+    <text x="175" y="28">标准基 E</text>
+    <text x="535" y="28">倾斜基 B</text>
+  </g>
+  <g stroke="#e5e7eb" stroke-width="1.3">
+    <path d="M55 55V280 M95 55V280 M135 55V280 M175 55V280 M215 55V280 M255 55V280 M295 55V280"/>
+    <path d="M55 65H295 M55 105H295 M55 145H295 M55 185H295 M55 225H295 M55 265H295"/>
+  </g>
+  <g stroke="#cbd5e1" stroke-width="1.2">
+    <path d="M390 145L540 295 M390 65L620 295 M430 55L650 275 M510 55L650 195 M590 55L650 115"/>
+    <path d="M390 195L530 55 M390 275L610 55 M430 295L650 75 M510 295L650 155 M590 295L650 235"/>
+  </g>
+  <g stroke="#777" stroke-width="1.3">
+    <path d="M55 225H300 M135 280V55"/>
+    <path d="M385 225H655 M495 295V55"/>
+  </g>
+  <path d="M135 225L175 225" stroke="#2563eb" stroke-width="3" marker-end="url(#a4blue)"/>
+  <path d="M135 225L135 185" stroke="#16a34a" stroke-width="3" marker-end="url(#a4green)"/>
+  <path d="M495 225L535 185" stroke="#2563eb" stroke-width="3" marker-end="url(#a4blue)"/>
+  <path d="M495 225L535 265" stroke="#16a34a" stroke-width="3" marker-end="url(#a4green)"/>
+  <path d="M135 225L215 225" stroke="#dc2626" stroke-width="3.5" marker-end="url(#a4red)"/>
+  <path d="M495 225L575 225" stroke="#dc2626" stroke-width="3.5" marker-end="url(#a4red)"/>
+  <g fill="#dc2626">
+    <circle cx="215" cy="225" r="4"/>
+    <circle cx="575" cy="225" r="4"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14">
+    <text x="180" y="217" fill="#2563eb">e₁</text>
+    <text x="143" y="178" fill="#16a34a">e₂</text>
+    <text x="535" y="176" fill="#2563eb">b₁</text>
+    <text x="539" y="280" fill="#16a34a">b₂</text>
+    <text x="217" y="216" fill="#dc2626">v</text>
+    <text x="578" y="216" fill="#dc2626">v</text>
+    <text x="118" y="241" fill="#444">O</text>
+    <text x="478" y="241" fill="#444">O</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" text-anchor="middle">
+    <text x="175" y="310" fill="#dc2626">[v]ₑ = (2,0)</text>
+    <text x="535" y="310" fill="#dc2626">[v]ᵦ = (1,1)</text>
+  </g>
+</svg>

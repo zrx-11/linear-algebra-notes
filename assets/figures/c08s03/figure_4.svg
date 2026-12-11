@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" width="100%" height="320">
+  <defs>
+    <marker id="m-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+    <marker id="m-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+    <marker id="m-orange" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c" />
+    </marker>
+    <marker id="m-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <!-- 透视基底平面: 由 u1 和 u2 张成 -->
+  <polygon points="60,220 280,220 420,150 200,150" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5" />
+  <text x="350" y="170" font-family="sans-serif" font-size="13" fill="#64748b">平面 Span{u₁, u₂}</text>
+
+  <!-- 原点设在 (180, 190) -->
+  <!-- 基向量 u1 (沿水平偏右下) -->
+  <line x1="180" y1="190" x2="260" y2="205" stroke="#16a34a" stroke-width="3" marker-end="url(#m-green)" />
+  <text x="265" y="215" font-family="sans-serif" font-size="14" font-weight="bold" fill="#16a34a">u₁</text>
+
+  <!-- 基向量 u2 (沿深度往右上倾斜) -->
+  <line x1="180" y1="190" x2="270" y2="155" stroke="#ea580c" stroke-width="3" marker-end="url(#m-orange)" />
+  <text x="275" y="150" font-family="sans-serif" font-size="14" font-weight="bold" fill="#ea580c">u₂</text>
+
+  <!-- 向量 v3 (斜插向天空) -->
+  <line x1="180" y1="190" x2="290" y2="70" stroke="#2563eb" stroke-width="3" marker-end="url(#m-blue)" />
+  <text x="295" y="65" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2563eb">v₃</text>
+
+  <!-- v3 在 Span{u1, u2} 平面上的投影点 (290, 175) -->
+  <ellipse cx="290" cy="175" rx="3" ry="2" fill="#475569" />
+  <!-- 投影垂线: 从 v3 顶点到平面投影点 -->
+  <line x1="290" y1="70" x2="290" y2="175" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <!-- 平面内合成投影向量 -->
+  <line x1="180" y1="190" x2="290" y2="175" stroke="#64748b" stroke-width="2" stroke-dasharray="3 3" />
+  <text x="210" y="180" font-family="sans-serif" font-size="11" fill="#475569">平面投影分量</text>
+
+  <!-- 垂直升起的纯净分量 w3 (原点垂直向上) -->
+  <line x1="180" y1="190" x2="180" y2="85" stroke="#dc2626" stroke-width="3.5" marker-end="url(#m-red)" />
+  <text x="110" y="95" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">w₃ ⊥ 平面</text>
+
+  <!-- 直角标志 (垂直于基底平面) -->
+  <path d="M 180 175 L 195 175 L 195 190" fill="none" stroke="#dc2626" stroke-width="1.5" />
+</svg>

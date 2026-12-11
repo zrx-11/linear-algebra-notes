@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="300" viewBox="0 0 680 300">
+  <defs>
+    <marker id="arr-blue-4" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-orange-4" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#ea580c"/>
+    </marker>
+    <marker id="arr-green-4" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <rect width="680" height="300" fill="white"/>
+
+  <g stroke="#e5e7eb">
+    <path d="M50 55 H630 M50 95 H630 M50 135 H630 M50 175 H630 M50 215 H630 M50 255 H630"/>
+    <path d="M90 35 V270 M130 35 V270 M170 35 V270 M210 35 V270 M250 35 V270 M290 35 V270 M330 35 V270 M370 35 V270 M410 35 V270 M450 35 V270 M490 35 V270 M530 35 V270 M570 35 V270"/>
+  </g>
+
+  <path d="M40 175 H645" stroke="#64748b" stroke-width="1.7"/>
+  <path d="M645 175 l-9 -5 v10 Z" fill="#64748b"/>
+  <path d="M250 270 V25" stroke="#64748b" stroke-width="1.7"/>
+  <path d="M250 25 l-5 9 h10 Z" fill="#64748b"/>
+
+  <line x1="55" y1="175" x2="630" y2="175" stroke="#94a3b8" stroke-width="5" opacity=".45"/>
+
+  <line x1="250" y1="175" x2="330" y2="175" stroke="#2563eb" stroke-width="4" marker-end="url(#arr-blue-4)"/>
+  <line x1="250" y1="189" x2="410" y2="189" stroke="#ea580c" stroke-width="4" marker-end="url(#arr-orange-4)"/>
+  <line x1="250" y1="175" x2="90" y2="175" stroke="#059669" stroke-width="3" marker-end="url(#arr-green-4)"/>
+
+  <circle cx="250" cy="175" r="4" fill="#111827"/>
+
+  <g font-family="Arial,sans-serif" font-size="15">
+    <text x="649" y="170" fill="#334155">x</text>
+    <text x="261" y="28" fill="#334155">y</text>
+    <text x="237" y="194" fill="#334155">O</text>
+    <text x="316" y="155" fill="#2563eb">u₁</text>
+    <text x="396" y="214" fill="#ea580c">u₂ = 2u₁</text>
+    <text x="75" y="156" fill="#059669">−2u₁</text>
+    <text x="392" y="72" fill="#334155">所有组合仍在 x 轴上</text>
+    <text x="392" y="96" fill="#64748b">没有产生新的方向</text>
+  </g>
+</svg>

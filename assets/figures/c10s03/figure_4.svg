@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" width="100%">
+  <rect width="700" height="320" fill="#ffffff"/>
+  <text x="175" y="32" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#222">常数模式：λ=0</text>
+  <text x="525" y="32" text-anchor="middle" font-size="18" font-family="sans-serif" fill="#222">第二特征向量：λ≈0.586</text>
+
+  <line x1="50" y1="230" x2="300" y2="230" stroke="#888" stroke-width="2"/>
+  <rect x="62" y="150" width="36" height="80" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <rect x="122" y="150" width="36" height="80" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <rect x="182" y="150" width="36" height="80" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <rect x="242" y="150" width="36" height="80" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <text x="80" y="252" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#444">1</text>
+  <text x="140" y="252" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#444">2</text>
+  <text x="200" y="252" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#444">3</text>
+  <text x="260" y="252" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#444">4</text>
+  <text x="175" y="285" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#444">四个节点同高，差异为 0</text>
+
+  <line x1="390" y1="190" x2="660" y2="190" stroke="#888" stroke-width="2"/>
+  <rect x="402" y="190" width="36" height="65.3" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <rect x="462" y="190" width="36" height="27.1" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <rect x="522" y="190" width="36" height="27.1" fill="#F2A65A" stroke="#B35C1E" stroke-width="2"/>
+  <rect x="582" y="190" width="36" height="65.3" fill="#F2A65A" stroke="#B35C1E" stroke-width="2"/>
+
+  <text x="420" y="178" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#4C78A8">正</text>
+  <text x="480" y="178" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#4C78A8">正</text>
+  <text x="540" y="232" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#B35C1E">负</text>
+  <text x="600" y="232" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#B35C1E">负</text>
+
+  <text x="420" y="270" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#444">1</text>
+  <text x="480" y="270" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#444">2</text>
+  <text x="540" y="270" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#444">3</text>
+  <text x="600" y="270" text-anchor="middle" font-size="14" font-family="sans-serif" fill="#444">4</text>
+  <text x="525" y="300" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#444">左边为正、右边为负，中间出现“切分”</text>
+</svg>

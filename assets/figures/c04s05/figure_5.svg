@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <defs>
+    <marker id="a5blue" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#2563eb"/>
+    </marker>
+    <marker id="a5green" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#16a34a"/>
+    </marker>
+    <marker id="a5red" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="640" height="360" fill="white"/>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <path d="M80 25V320 M125 25V320 M170 25V320 M215 25V320 M260 25V320 M305 25V320 M350 25V320 M395 25V320 M440 25V320 M485 25V320 M530 25V320"/>
+    <path d="M50 35H555 M50 80H555 M50 125H555 M50 170H555 M50 215H555 M50 260H555 M50 305H555"/>
+  </g>
+  <g stroke="#666" stroke-width="1.5">
+    <path d="M50 260H555"/>
+    <path d="M80 320V20"/>
+  </g>
+  <g stroke="#93c5fd" stroke-dasharray="5 5" stroke-width="1.5" fill="none">
+    <path d="M80 260L260 80L305 125L125 305Z"/>
+  </g>
+  <path d="M80 260L215 125" stroke="#2563eb" stroke-width="4" marker-end="url(#a5blue)"/>
+  <path d="M215 125L260 170" stroke="#16a34a" stroke-width="4" marker-end="url(#a5green)"/>
+  <path d="M80 260L260 170" stroke="#dc2626" stroke-width="3.5" marker-end="url(#a5red)"/>
+  <circle cx="260" cy="170" r="4" fill="#dc2626"/>
+  <g font-family="Arial, sans-serif" font-size="16">
+    <text x="61" y="279" fill="#444">O</text>
+    <text x="125" y="175" fill="#2563eb" font-weight="bold">3b₁</text>
+    <text x="228" y="112" fill="#16a34a" font-weight="bold">b₂</text>
+    <text x="168" y="229" fill="#dc2626" font-weight="bold">w</text>
+    <text x="270" y="165" fill="#dc2626" font-weight="bold">(4,2)</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15">
+    <text x="360" y="80" fill="#2563eb">蓝色：3(1,1) = (3,3)</text>
+    <text x="360" y="112" fill="#16a34a">绿色：(1,-1)</text>
+    <text x="360" y="155" fill="#dc2626">红色：(4,2)</text>
+    <text x="360" y="210" fill="#444">3b₁ + b₂ = w</text>
+  </g>
+</svg>

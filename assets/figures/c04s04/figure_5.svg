@@ -1,0 +1,35 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="650" height="310" viewBox="0 0 650 310" role="img" aria-label="左图两个不共线向量线性无关，右图两个共线向量线性相关">\
+\<defs>\
+\<marker id="cmpb" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6 Z" fill="#2563eb"/>\</marker>\
+\<marker id="cmpo" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6 Z" fill="#e87928"/>\</marker>\
+\</defs>\
+\<rect width="650" height="310" fill="white"/>\
+\<line x1="325" y1="20" x2="325" y2="290" stroke="#cbd5e1" stroke-dasharray="5 5"/>\
+\<g stroke="#e2e8f0">\
+\<path d="M40 70 H300 M40 110 H300 M40 150 H300 M40 190 H300 M40 230 H300 M40 270 H300"/>\
+\<path d="M60 50 V280 M100 50 V280 M140 50 V280 M180 50 V280 M220 50 V280 M260 50 V280"/>\
+\<path d="M350 70 H630 M350 110 H630 M350 150 H630 M350 190 H630 M350 230 H630 M350 270 H630"/>\
+\<path d="M380 50 V280 M420 50 V280 M460 50 V280 M500 50 V280 M540 50 V280 M580 50 V280"/>\
+\</g>\
+\<g stroke="#94a3b8" stroke-width="1.5">\
+\<path d="M40 270 H300 M60 280 V45"/>\
+\<path d="M350 270 H630 M380 280 V45"/>\
+\</g>\
+\<path d="M60 270 L180 210" stroke="#2563eb" stroke-width="3.5" marker-end="url(#cmpb)"/>\
+\<path d="M60 270 L120 150" stroke="#e87928" stroke-width="3.5" marker-end="url(#cmpo)"/>\
+\<path d="M380 270 L420 230" stroke="#2563eb" stroke-width="3.5" marker-end="url(#cmpb)"/>\
+\<path d="M380 270 L460 190" stroke="#e87928" stroke-width="3.5" marker-end="url(#cmpo)"/>\
+\<path d="M365 285 L585 65" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>\
+\<g font-family="Arial,sans-serif" text-anchor="middle">\
+\<text x="165" y="29" fill="#166534" font-size="19" font-weight="600">线性无关\</text>\
+\<text x="488" y="29" fill="#b91c1c" font-size="19" font-weight="600">线性相关\</text>\
+\<text x="165" y="300" fill="#475569" font-size="14">不共线，提供两个独立方向\</text>\
+\<text x="488" y="300" fill="#475569" font-size="14">共线，只有一个独立方向\</text>\
+\</g>\
+\<g font-family="Arial,sans-serif" font-size="16" font-weight="600">\
+\<text x="183" y="210" fill="#2563eb">u\</text>\
+\<text x="125" y="147" fill="#e87928">v\</text>\
+\<text x="416" y="245" fill="#2563eb">p\</text>\
+\<text x="467" y="182" fill="#e87928">q = 2p\</text>\
+\</g>\
+\</svg>

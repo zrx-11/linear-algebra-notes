@@ -1,0 +1,37 @@
+{
+  "stats": {
+    "articles_total": 101,
+    "articles_broken": 1,
+    "articles_polluted": 2,
+    "article_h1_dropped": 93,
+    "svg_fences_unwrapped": 153,
+    "code_fence_images_fixed": 41,
+    "double_backslash_math_fixed": 4425,
+    "broken_math_delimiters_fixed": 2908,
+    "overlong_newline_fixed": 41,
+    "inline_svg_kept": 1,
+    "figures_copied": 361,
+    "svg_xml_repaired": 3,
+    "missing_figures": 0,
+    "invalid_svg": 0,
+    "headings": 1230
+  },
+  "issues": [
+    {
+      "type": "polluted",
+      "article": "c02s01",
+      "path": "D:\\夸克自动备份\\线性代数\\2_矩阵与基本运算\\2.1_矩阵作为表格与机器\\article.md"
+    },
+    {
+      "type": "polluted",
+      "article": "c03s04",
+      "path": "D:\\夸克自动备份\\线性代数\\3_线性方程组与消元\\3.4_主元自由变量与首元\\article.md"
+    },
+    {
+      "type": "broken",
+      "article": "c03s09",
+      "path": "D:\\夸克自动备份\\线性代数\\3_线性方程组与消元\\3.9_秩及其初步含义\\article.md"
+    }
+  ],
+  "verify": []
+}

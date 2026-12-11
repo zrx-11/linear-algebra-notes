@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 315" width="100%" role="img" aria-label="二维平面中两组不同的基">
+ <rect x="35" y="15" width="590" height="280" rx="8" fill="#f8fafc"/>
+ <g stroke="#dbe3ec" stroke-width="1">
+   <path d="M90 155 H570 M330 35 V270"/>
+   <path d="M130 35 V270 M170 35 V270 M210 35 V270 M250 35 V270 M290 35 V270 M370 35 V270 M410 35 V270 M450 35 V270 M490 35 V270 M530 35 V270"/>
+   <path d="M90 75 H570 M90 115 H570 M90 195 H570 M90 235 H570"/>
+ </g>
+ <g stroke="#475569" stroke-width="1.6">
+   <path d="M70 155 H585"/>
+   <path d="M330 280 V25"/>
+ </g>
+ <g fill="#475569" font-size="13"><text x="590" y="160">x</text><text x="338" y="23">y</text><text x="338" y="172">O</text></g>
+ <g stroke-width="3" fill="none">
+   <path d="M330 155 L490 155" stroke="#2563eb"/>
+   <path d="M330 155 L330 55" stroke="#16a34a"/>
+   <path d="M330 155 L430 55" stroke="#dc7c20" stroke-dasharray="6 4"/>
+   <path d="M330 155 L230 55" stroke="#9333ea" stroke-dasharray="6 4"/>
+ </g>
+ <g font-size="14" font-weight="600">
+   <text x="475" y="177" fill="#2563eb">标准基方向</text>
+   <text x="345" y="51" fill="#16a34a">标准基方向</text>
+   <text x="442" y="77" fill="#dc7c20">斜方向 u₁</text>
+   <text x="145" y="76" fill="#9333ea">斜方向 u₂</text>
+ </g>
+ <text x="330" y="307" text-anchor="middle" font-size="13" fill="#64748b">基可以不同，但每组基都包含两个向量</text>
+</svg>

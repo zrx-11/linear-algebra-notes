@@ -1,0 +1,49 @@
+<svg viewBox="50 90 260 250" xmlns="http://www.w3.org/2000/svg" font-family="serif" font-size="13">
+  <!-- 坐标轴 -->
+  <line x1="100" y1="300" x2="300" y2="300" stroke="#888" stroke-width="1.2"/>
+  <line x1="100" y1="300" x2="100" y2="120" stroke="#888" stroke-width="1.2"/>
+
+  <!-- 平行四边形展示 Aw = 2w + e -->
+  <line x1="100" y1="140" x2="180" y2="140" stroke="#aaa" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="180" y1="140" x2="180" y2="300" stroke="#aaa" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+  <!-- e = (1,0) -->
+  <line x1="100" y1="300" x2="180" y2="300" stroke="#1a6fbf" stroke-width="2.5" marker-end="url(#arrowB2)"/>
+  <!-- w = (0,1) -->
+  <line x1="100" y1="300" x2="100" y2="220" stroke="#1a6fbf" stroke-width="2.5" marker-end="url(#arrowB2)"/>
+
+  <!-- 2w -->
+  <line x1="100" y1="300" x2="100" y2="140" stroke="#888" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowGray)"/>
+  <!-- e 分量 -->
+  <line x1="100" y1="140" x2="180" y2="140" stroke="#888" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowGray)"/>
+
+  <!-- Aw = (1,2) -->
+  <line x1="100" y1="300" x2="180" y2="140" stroke="#c03030" stroke-width="2.8" marker-end="url(#arrowR2)"/>
+
+  <!-- Ae = 2e -->
+  <line x1="100" y1="300" x2="260" y2="300" stroke="#c03030" stroke-width="2.8" marker-end="url(#arrowR2)"/>
+
+  <!-- 原点 -->
+  <circle cx="100" cy="300" r="3" fill="#333"/>
+
+  <!-- 标签 -->
+  <text x="80" y="315" fill="#333">O</text>
+  <text x="130" y="315" fill="#1a6fbf">e = (1,0)</text>
+  <text x="72" y="265" fill="#1a6fbf">w = (0,1)</text>
+  <text x="60" y="210" fill="#888">2w</text>
+  <text x="130" y="132" fill="#888">+e</text>
+  <text x="185" y="155" fill="#c03030">Aw = 2w + e</text>
+  <text x="265" y="290" fill="#c03030">Ae = 2e</text>
+
+  <defs>
+    <marker id="arrowB2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1a6fbf"/>
+    </marker>
+    <marker id="arrowR2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#c03030"/>
+    </marker>
+    <marker id="arrowGray" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#888"/>
+    </marker>
+  </defs>
+</svg>

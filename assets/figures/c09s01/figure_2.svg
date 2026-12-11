@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="100%" height="100%">
+  <defs>
+    <marker id="arrow-seq" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#4B5563" />
+    </marker>
+  </defs>
+
+  <!-- 阶段 0: 原始输入 -->
+  <g transform="translate(90, 110)">
+    <circle cx="0" cy="0" r="55" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5" />
+    <line x1="0" y1="0" x2="48" y2="-26" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-seq)" />
+    <line x1="0" y1="0" x2="-26" y2="-48" stroke="#DC2626" stroke-width="2" marker-end="url(#arrow-seq)" />
+    <text x="-40" y="80" font-size="13" fill="#111827" font-weight="bold">原始基底 {v}</text>
+  </g>
+
+  <!-- 步骤 1 箭头: V^T -->
+  <g transform="translate(170, 110)">
+    <path d="M 0 -10 L 40 -10" stroke="#4B5563" stroke-width="2" marker-end="url(#arrow-seq)" />
+    <text x="10" y="-20" font-size="14" fill="#059669" font-weight="bold">Vᵀ</text>
+    <text x="-5" y="25" font-size="11" fill="#6B7280">坐标投影/旋转</text>
+  </g>
+
+  <!-- 阶段 1: 旋转对齐坐标轴 -->
+  <g transform="translate(290, 110)">
+    <circle cx="0" cy="0" r="55" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5" />
+    <line x1="0" y1="0" x2="55" y2="0" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-seq)" />
+    <line x1="0" y1="0" x2="0" y2="-55" stroke="#DC2626" stroke-width="2" marker-end="url(#arrow-seq)" />
+    <text x="-45" y="80" font-size="13" fill="#111827" font-weight="bold">对齐标准坐标轴</text>
+  </g>
+
+  <!-- 步骤 2 箭头: Σ -->
+  <g transform="translate(370, 110)">
+    <path d="M 0 -10 L 40 -10" stroke="#4B5563" stroke-width="2" marker-end="url(#arrow-seq)" />
+    <text x="15" y="-20" font-size="14" fill="#059669" font-weight="bold">Σ</text>
+    <text x="-5" y="25" font-size="11" fill="#6B7280">沿各轴拉伸</text>
+  </g>
+
+  <!-- 阶段 2: 轴向拉伸 -->
+  <g transform="translate(500, 110)">
+    <ellipse cx="0" cy="0" rx="75" ry="30" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5" />
+    <line x1="0" y1="0" x2="75" y2="0" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-seq)" />
+    <line x1="0" y1="0" x2="0" y2="-30" stroke="#DC2626" stroke-width="2" marker-end="url(#arrow-seq)" />
+    <text x="-35" y="80" font-size="13" fill="#111827" font-weight="bold">轴向伸缩</text>
+  </g>
+
+  <!-- 步骤 3 箭头: U -->
+  <g transform="translate(595, 110)">
+    <path d="M 0 -10 L 40 -10" stroke="#4B5563" stroke-width="2" marker-end="url(#arrow-seq)" />
+    <text x="15" y="-20" font-size="14" fill="#059669" font-weight="bold">U</text>
+    <text x="-5" y="25" font-size="11" fill="#6B7280">最终空间定向</text>
+  </g>
+
+  <!-- 阶段 3: 旋转至 U -->
+  <g transform="translate(710, 110)">
+    <g transform="rotate(-25)">
+      <ellipse cx="0" cy="0" rx="75" ry="30" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.5" />
+      <line x1="0" y1="0" x2="75" y2="0" stroke="#2563EB" stroke-width="2" marker-end="url(#arrow-seq)" />
+      <line x1="0" y1="0" x2="0" y2="-30" stroke="#DC2626" stroke-width="2" marker-end="url(#arrow-seq)" />
+    </g>
+    <text x="-35" y="80" font-size="13" fill="#111827" font-weight="bold">最终目标椭圆</text>
+  </g>
+</svg>

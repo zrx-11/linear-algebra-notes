@@ -1,0 +1,28 @@
+<svg viewBox="0 0 430 300" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <line x1="80" y1="230" x2="400" y2="230" stroke="#888" stroke-width="1"/>
+  <polygon points="400,230 390,226 390,234" fill="#888"/>
+  <line x1="80" y1="230" x2="80" y2="40" stroke="#888" stroke-width="1"/>
+  <polygon points="80,40 76,50 84,50" fill="#888"/>
+  <text x="405" y="235" font-size="14" fill="#888">x</text>
+  <text x="66" y="38" font-size="14" fill="#888">y</text>
+
+  <polygon points="80,230 170,230 170,170 80,170" fill="#dbeafe" stroke="#1f77b4" stroke-width="1.5"/>
+  <polygon points="80,230 110,230 110,200 80,200" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+  <line x1="80" y1="230" x2="110" y2="230" stroke="#999" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="80" y1="230" x2="80" y2="200" stroke="#999" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="112" y="248" font-size="14" fill="#777">e₁</text>
+  <text x="62" y="205" font-size="14" fill="#777">e₂</text>
+
+  <line x1="80" y1="230" x2="168" y2="230" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="170,230 158,225 158,235" fill="#c0392b"/>
+  <line x1="80" y1="230" x2="80" y2="172" stroke="#1e8449" stroke-width="2.5"/>
+  <polygon points="80,170 75,182 85,182" fill="#1e8449"/>
+  <text x="118" y="222" font-size="14" fill="#c0392b">Ae₁ = (3, 0)</text>
+  <text x="88" y="192" font-size="14" fill="#1e8449">Ae₂ = (0, 2)</text>
+
+  <text x="205" y="80" font-size="15" fill="#333">A = [[3, 0], [0, 2]]</text>
+  <text x="205" y="110" font-size="15" fill="#333">tr(A) = 3 + 2 = 5</text>
+  <text x="205" y="142" font-size="13" fill="#666">对角线上的 3 和 2，正是</text>
+  <text x="205" y="162" font-size="13" fill="#666">两个坐标轴方向的放大倍数</text>
+</svg>

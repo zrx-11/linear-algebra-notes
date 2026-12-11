@@ -1,0 +1,22 @@
+<svg viewBox="0 0 340 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e63946"/>
+    </marker>
+  </defs>
+
+  <!-- 箭头 -->
+  <line x1="40" y1="120" x2="270" y2="35" stroke="#e63946" stroke-width="3" marker-end="url(#arrowhead)"/>
+
+  <!-- 起点标记 -->
+  <circle cx="40" cy="120" r="4" fill="#333"/>
+  <text x="40" y="145" text-anchor="middle" font-size="13" fill="#555">起点</text>
+
+  <!-- 终点标记 -->
+  <circle cx="270" cy="35" r="4" fill="#e63946"/>
+  <text x="290" y="40" font-size="13" fill="#e63946">终点</text>
+
+  <!-- 说明 -->
+  <text x="170" y="90" font-size="15" fill="#333" font-weight="bold" text-anchor="middle">向量 = 箭头</text>
+  <text x="170" y="112" font-size="13" fill="#555" text-anchor="middle">长度 + 方向，两个信息缺一不可</text>
+</svg>

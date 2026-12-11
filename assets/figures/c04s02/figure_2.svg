@@ -1,0 +1,31 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="660" height="310" viewBox="0 0 660 310">\
+&#x20; \<defs>\
+&#x20;   \<marker id="offset-axis" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0L6 3L0 6Z" fill="#64748b"/>\
+&#x20;   \</marker>\
+&#x20; \</defs>\
+&#x20; \<rect width="660" height="310" fill="white"/>\
+&#x20; \<g transform="translate(0,0)">\
+&#x20;   \<rect x="20" y="18" width="300" height="275" rx="9" fill="#f8fafc"/>\
+&#x20;   \<path d="M35 185H300M155 273V40" stroke="#64748b" stroke-width="1.7" marker-end="url(#offset-axis)"/>\
+&#x20;   \<path d="M108 279L212 71" stroke="#2563eb" stroke-width="3.5"/>\
+&#x20;   \<circle cx="155" cy="185" r="5" fill="#0f172a"/>\
+&#x20;   \<circle cx="185" cy="125" r="5" fill="#2563eb"/>\
+&#x20;   \<text x="205" y="87" font-size="15" fill="#1d4ed8">y = 2x\</text>\
+&#x20;   \<text x="169" y="200" font-size="14" fill="#334155">O\</text>\
+&#x20;   \<text x="70" y="45" font-size="17" font-weight="bold" fill="#15803d">经过原点 ✓\</text>\
+&#x20;   \<text x="56" y="267" font-size="13" fill="#475569">包含零向量\</text>\
+&#x20; \</g>\
+&#x20; \<g transform="translate(330,0)">\
+&#x20;   \<rect x="10" y="18" width="300" height="275" rx="9" fill="#f8fafc"/>\
+&#x20;   \<path d="M25 185H290M145 273V40" stroke="#64748b" stroke-width="1.7" marker-end="url(#offset-axis)"/>\
+&#x20;   \<path d="M83 279L187 71" stroke="#ea580c" stroke-width="3.5"/>\
+&#x20;   \<circle cx="145" cy="185" r="5" fill="#0f172a"/>\
+&#x20;   \<circle cx="145" cy="155" r="5" fill="#ea580c"/>\
+&#x20;   \<path d="M145 185L145 155" stroke="#ea580c" stroke-dasharray="3 3"/>\
+&#x20;   \<text x="190" y="87" font-size="15" fill="#c2410c">y = 2x + 1\</text>\
+&#x20;   \<text x="155" y="201" font-size="14" fill="#334155">O\</text>\
+&#x20;   \<text x="42" y="45" font-size="17" font-weight="bold" fill="#c2410c">不经过原点 ✗\</text>\
+&#x20;   \<text x="42" y="267" font-size="13" fill="#475569">不包含零向量\</text>\
+&#x20; \</g>\
+\</svg>

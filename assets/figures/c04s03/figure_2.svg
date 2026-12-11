@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360">
+  <defs>
+    <marker id="arr-blue-2" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-orange-2" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#ea580c"/>
+    </marker>
+    <marker id="arr-green-2" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <rect width="680" height="360" fill="white"/>
+
+  <g stroke="#e5e7eb" stroke-width="1">
+    <path d="M80 40 V320 M120 40 V320 M160 40 V320 M200 40 V320 M240 40 V320 M280 40 V320 M320 40 V320 M360 40 V320 M400 40 V320 M440 40 V320 M480 40 V320 M520 40 V320 M560 40 V320"/>
+    <path d="M60 60 H590 M60 100 H590 M60 140 H590 M60 180 H590 M60 220 H590 M60 260 H590 M60 300 H590"/>
+  </g>
+
+  <path d="M50 300 H600" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M600 300 l-9 -5 v10 Z" fill="#64748b"/>
+  <path d="M120 330 V25" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M120 25 l-5 9 h10 Z" fill="#64748b"/>
+
+  <polygon points="120,300 280,220 360,60 200,140" fill="#93c5fd" opacity=".18"/>
+
+  <line x1="280" y1="220" x2="360" y2="60" stroke="#ea580c" stroke-width="3" stroke-dasharray="7 4" marker-end="url(#arr-orange-2)"/>
+  <line x1="200" y1="140" x2="360" y2="60" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="7 4"/>
+
+  <line x1="120" y1="300" x2="280" y2="220" stroke="#2563eb" stroke-width="3" marker-end="url(#arr-blue-2)"/>
+  <line x1="120" y1="300" x2="200" y2="140" stroke="#ea580c" stroke-width="3" marker-end="url(#arr-orange-2)"/>
+  <line x1="120" y1="300" x2="360" y2="60" stroke="#059669" stroke-width="3.5" marker-end="url(#arr-green-2)"/>
+
+  <circle cx="120" cy="300" r="4" fill="#111827"/>
+  <circle cx="360" cy="60" r="4" fill="#059669"/>
+
+  <g font-family="Arial,sans-serif" font-size="15" fill="#334155">
+    <text x="607" y="304">x</text>
+    <text x="130" y="28">y</text>
+    <text x="102" y="320">O</text>
+    <text x="235" y="248" fill="#2563eb">v₁</text>
+    <text x="154" y="194" fill="#ea580c">v₂</text>
+    <text x="290" y="128" fill="#ea580c">v₂</text>
+    <text x="326" y="95" fill="#059669">w = v₁ + v₂</text>
+    <text x="390" y="170" fill="#334155">终点 (3, 3)</text>
+    <text x="390" y="195" fill="#64748b">蓝色 + 橙色 = 绿色</text>
+  </g>
+</svg>

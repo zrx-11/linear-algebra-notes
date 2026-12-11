@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 300" width="360" height="300">
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#d62728"/>
+    </marker>
+  </defs>
+  <!-- 坐标轴 -->
+  <line x1="20" y1="250" x2="340" y2="250" stroke="#333" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <line x1="50" y1="280" x2="50" y2="20" stroke="#333" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <text x="325" y="270" font-size="14" fill="#333">x</text>
+  <text x="60" y="30" font-size="14" fill="#333">y</text>
+  <!-- 刻度 -->
+  <line x1="110" y1="245" x2="110" y2="255" stroke="#333"/>
+  <text x="105" y="270" font-size="12" fill="#333">1</text>
+  <line x1="170" y1="245" x2="170" y2="255" stroke="#333"/>
+  <text x="165" y="270" font-size="12" fill="#333">2</text>
+  <line x1="230" y1="245" x2="230" y2="255" stroke="#333"/>
+  <text x="225" y="270" font-size="12" fill="#333">3</text>
+  <line x1="45" y1="190" x2="55" y2="190" stroke="#333"/>
+  <text x="25" y="195" font-size="12" fill="#333">1</text>
+  <line x1="45" y1="130" x2="55" y2="130" stroke="#333"/>
+  <text x="25" y="135" font-size="12" fill="#333">2</text>
+  <!-- 点 P 和 P' -->
+  <circle cx="110" cy="130" r="5" fill="#1f77b4"/>
+  <text x="115" y="125" font-size="13" fill="#1f77b4">P=(1,2)</text>
+  <circle cx="230" cy="190" r="5" fill="#ff7f0e"/>
+  <text x="235" y="185" font-size="13" fill="#ff7f0e">P'=(3,1)</text>
+  <!-- 平移箭头 -->
+  <line x1="110" y1="130" x2="225" y2="185" stroke="#d62728" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowRed)"/>
+  <text x="150" y="150" font-size="13" fill="#d62728">平移向量 (2,-1)</text>
+  <!-- 齐次坐标标注 -->
+  <text x="70" y="290" font-size="12" fill="#1f77b4">[1, 2, 1]ᵀ</text>
+  <text x="210" y="290" font-size="12" fill="#ff7f0e">[3, 1, 1]ᵀ</text>
+</svg>

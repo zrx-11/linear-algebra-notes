@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+  <defs>
+    <marker id="arrPink1" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#d6336c"/>
+    </marker>
+    <marker id="arrBlue1" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#1c7ed6"/>
+    </marker>
+    <marker id="arrGray1" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#868e96"/>
+    </marker>
+  </defs>
+
+  <g stroke="#eef1f4" stroke-width="1">
+    <line x1="70" y1="40" x2="70" y2="380"/>
+    <line x1="160" y1="40" x2="160" y2="380"/>
+    <line x1="250" y1="40" x2="250" y2="380"/>
+    <line x1="340" y1="40" x2="340" y2="380"/>
+    <line x1="430" y1="40" x2="430" y2="380"/>
+    <line x1="520" y1="40" x2="520" y2="380"/>
+    <line x1="0" y1="50" x2="600" y2="50"/>
+    <line x1="0" y1="140" x2="600" y2="140"/>
+    <line x1="0" y1="230" x2="600" y2="230"/>
+    <line x1="0" y1="320" x2="600" y2="320"/>
+  </g>
+
+  <line x1="160" y1="320" x2="565" y2="320" stroke="#868e96" stroke-width="1.6" marker-end="url(#arrGray1)"/>
+  <line x1="160" y1="320" x2="160" y2="45" stroke="#868e96" stroke-width="1.6" marker-end="url(#arrGray1)"/>
+
+  <path d="M 227.08 286.46 A 75 75 0 0 0 193.54 252.92" fill="none" stroke="#f59f00" stroke-width="2.5"/>
+  <text x="226" y="256" font-size="17" fill="#f59f00" font-family="Georgia, serif">θ</text>
+
+  <line x1="160" y1="320" x2="340" y2="230" stroke="#d6336c" stroke-width="2.5" marker-end="url(#arrPink1)"/>
+  <line x1="160" y1="320" x2="250" y2="140" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arrBlue1)"/>
+
+  <circle cx="160" cy="320" r="3.5" fill="#495057"/>
+
+  <text x="350" y="226" font-size="17" fill="#d6336c" font-family="Georgia, serif">u = (2, 1)</text>
+  <text x="258" y="132" font-size="17" fill="#1c7ed6" font-family="Georgia, serif">v = (1, 2)</text>
+</svg>

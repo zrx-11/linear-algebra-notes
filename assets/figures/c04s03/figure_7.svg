@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="325" viewBox="0 0 720 325">
+  <defs>
+    <marker id="b7" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0 0 L5 3 L0 6 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="g7" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0 0 L5 3 L0 6 Z" fill="#059669"/>
+    </marker>
+    <marker id="r7" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0 0 L5 3 L0 6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="720" height="325" fill="white"/>
+
+  <g font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#334155">
+    <text x="50" y="26">① 一个方向：直线</text>
+    <text x="272" y="26">② 两个方向：平面</text>
+    <text x="507" y="26">③ 三个方向：空间</text>
+  </g>
+
+  <g transform="translate(77,204)">
+    <path d="M-42 25 L117 -63" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M-34 -24 L84 59" stroke="#cbd5e1" stroke-width="1.5"/>
+    <path d="M0 75 V-126" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="-67" y1="37" x2="115" y2="-63" stroke="#60a5fa" stroke-width="4" stroke-dasharray="5 4"/>
+    <line x1="0" y1="0" x2="70" y2="-39" stroke="#2563eb" stroke-width="3" marker-end="url(#b7)"/>
+    <circle r="3.5" fill="#111827"/>
+    <text x="73" y="-45" fill="#2563eb" font-size="14">v₁</text>
+  </g>
+
+  <g transform="translate(312,204)">
+    <polygon points="-70,4 75,-76 146,-26 1,54" fill="#93c5fd" opacity=".42" stroke="#2563eb" stroke-width="1.5"/>
+    <path d="M-50 28 L107 -59 M-36 -25 L95 67" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M0 75 V-120" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="68" y2="-37" stroke="#2563eb" stroke-width="3" marker-end="url(#b7)"/>
+    <line x1="0" y1="0" x2="50" y2="35" stroke="#059669" stroke-width="3" marker-end="url(#g7)"/>
+    <circle r="3.5" fill="#111827"/>
+    <text x="70" y="-42" fill="#2563eb" font-size="14">v₁</text>
+    <text x="49" y="53" fill="#059669" font-size="14">v₂</text>
+  </g>
+
+  <g transform="translate(550,205)">
+    <polygon points="0,0 93,-49 145,-12 51,37" fill="#bfdbfe" opacity=".45" stroke="#94a3b8"/>
+    <polygon points="0,0 51,37 51,-84 0,-120" fill="#93c5fd" opacity=".25" stroke="#94a3b8"/>
+    <polygon points="0,0 93,-49 93,-169 0,-120" fill="#60a5fa" opacity=".17" stroke="#94a3b8"/>
+    <polygon points="0,-120 93,-169 145,-132 51,-84" fill="#dbeafe" opacity=".3" stroke="#94a3b8"/>
+    <path d="M93 -169 L145 -132 V-12" fill="none" stroke="#94a3b8" stroke-dasharray="5 4"/>
+    <line x1="0" y1="0" x2="74" y2="-39" stroke="#2563eb" stroke-width="3" marker-end="url(#b7)"/>
+    <line x1="0" y1="0" x2="47" y2="33" stroke="#059669" stroke-width="3" marker-end="url(#g7)"/>
+    <line x1="0" y1="0" x2="0" y2="-91" stroke="#dc2626" stroke-width="3" marker-end="url(#r7)"/>
+    <circle r="3.5" fill="#111827"/>
+    <text x="76" y="-45" fill="#2563eb" font-size="14">v₁</text>
+    <text x="47" y="52" fill="#059669" font-size="14">v₂</text>
+    <text x="8" y="-96" fill="#dc2626" font-size="14">v₃</text>
+  </g>
+
+  <g font-family="Arial,sans-serif" font-size="13" fill="#64748b" text-anchor="middle">
+    <text x="115" y="298">只能沿一条线移动</text>
+    <text x="355" y="298">可以覆盖一个平面</text>
+    <text x="598" y="298">可以到达任意空间位置</text>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="平面坐标系中两个不共线的向量u=(2,1)和v=(1,2)">\
+\<defs>\
+\<marker id="indarr1" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#334155"/>\</marker>\
+\<marker id="uarr1" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#2563eb"/>\</marker>\
+\<marker id="varr1" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#e87928"/>\</marker>\
+\</defs>\
+\<rect width="600" height="360" fill="white"/>\
+\<g stroke="#e2e8f0" stroke-width="1">\
+\<path d="M80 35 V315 M125 35 V315 M170 35 V315 M215 35 V315 M260 35 V315 M305 35 V315 M350 35 V315 M395 35 V315 M440 35 V315 M485 35 V315 M530 35 V315"/>\
+\<path d="M55 55 H550 M55 100 H550 M55 145 H550 M55 190 H550 M55 235 H550 M55 280 H550"/>\
+\</g>\
+\<g stroke="#64748b" stroke-width="1.5" fill="none">\
+\<path d="M55 280 H553" marker-end="url(#indarr1)"/>\
+\<path d="M80 323 V28" marker-end="url(#indarr1)"/>\
+\</g>\
+\<g font-family="Arial,sans-serif" font-size="14" fill="#475569">\
+\<text x="557" y="286">x\</text>\<text x="70" y="23">y\</text>\
+\<text x="67" y="298">O\</text>\
+\<text x="121" y="298">1\</text>\<text x="166" y="298">2\</text>\<text x="211" y="298">3\</text>\
+\<text x="63" y="240">1\</text>\<text x="63" y="195">2\</text>\<text x="63" y="150">3\</text>\
+\</g>\
+\<path d="M80 280 L170 235" stroke="#2563eb" stroke-width="4" marker-end="url(#uarr1)"/>\
+\<path d="M80 280 L125 190" stroke="#e87928" stroke-width="4" marker-end="url(#varr1)"/>\
+\<circle cx="170" cy="235" r="4" fill="#2563eb"/>\
+\<circle cx="125" cy="190" r="4" fill="#e87928"/>\
+\<g font-family="Arial,sans-serif" font-size="17" font-weight="600">\
+\<text x="181" y="230" fill="#2563eb">u = (2, 1)\</text>\
+\<text x="138" y="182" fill="#e87928">v = (1, 2)\</text>\
+\</g>\
+\<g font-family="Arial,sans-serif" font-size="14" fill="#64748b">\
+\<text x="350" y="105">两个向量不在同一直线上\</text>\
+\<text x="350" y="130">它们提供了两个不同的方向\</text>\
+\</g>\
+\</svg>

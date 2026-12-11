@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 700 340">
+  <defs>
+    <marker id="garr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#555"/></marker>
+  </defs>
+  <text x="170" y="25" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">原来的单位正方形</text>
+  <text x="525" y="25" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">变换后的平行四边形</text>
+  <g stroke="#ddd" stroke-width="1">
+    <path d="M45 260 H310 M170 45 V300"/>
+    <path d="M370 260 H690 M525 45 V300"/>
+  </g>
+  <g stroke="#666" stroke-width="1.4">
+    <path d="M45 260 H315 M170 305 V40"/>
+    <path d="M370 260 H695 M525 305 V40"/>
+  </g>
+  <g font-size="12" fill="#555">
+    <text x="310" y="278">x</text><text x="181" y="44">y</text>
+    <text x="161" y="276">O</text><text x="685" y="278">x</text><text x="536" y="44">y</text><text x="516" y="276">O</text>
+  </g>
+  <g fill="#e8eef8" stroke="#3478bd" stroke-width="2.2">
+    <path d="M170 260 L230 260 L230 200 L170 200 Z"/>
+  </g>
+  <g fill="#f8ebd9" stroke="#d58b32" stroke-width="2.2">
+    <path d="M525 260 L645 200 L585 320 L465 320 Z" transform="translate(0,-60)"/>
+  </g>
+  <g font-size="13" fill="#3478bd">
+    <text x="175" y="292">(0,0)</text><text x="231" y="278">(1,0)</text>
+    <text x="112" y="196">(0,1)</text><text x="234" y="196">(1,1)</text>
+  </g>
+  <g font-size="13" fill="#bd792a">
+    <text x="530" y="282">(0,0)</text>
+    <text x="648" y="205">(2,1)</text>
+    <text x="434" y="205">(1,-1)</text>
+    <text x="650" y="145">(3,0)</text>
+  </g>
+  <g stroke="#9258bd" stroke-width="1.6" stroke-dasharray="4 4" fill="none">
+    <path d="M525 260 L645 200"/>
+    <path d="M525 260 L465 320"/>
+  </g>
+  <text x="350" y="335" text-anchor="middle" font-size="12" fill="#666">示意图：线性变换把单位正方形映射为平行四边形</text>
+</svg>

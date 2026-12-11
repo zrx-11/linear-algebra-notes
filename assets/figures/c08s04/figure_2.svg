@@ -1,0 +1,28 @@
+<svg width="520" height="400" viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="mG2" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#2ca02c"/>
+    </marker>
+  </defs>
+
+  <!-- 平面 W -->
+  <polygon points="100,310 330,298 415,198 185,210" fill="#dbeafe" fill-opacity="0.55" stroke="#1f77b4" stroke-width="1.5"/>
+
+  <!-- 平面内的向量 -->
+  <line x1="100" y1="310" x2="249" y2="264" stroke="#2ca02c" stroke-width="3" marker-end="url(#mG2)"/>
+
+  <!-- 误差线 -->
+  <line x1="230" y1="95" x2="249" y2="264" stroke="#ff7f0e" stroke-width="2.5" stroke-dasharray="7 5"/>
+
+  <!-- 直角标记 -->
+  <path d="M 262 263.3 L 260.5 250.4 L 247.6 251.1" fill="none" stroke="#333" stroke-width="1.5"/>
+
+  <!-- 点 -->
+  <circle cx="230" cy="95" r="4" fill="#d62728"/>
+  <circle cx="249" cy="264" r="4" fill="#2ca02c"/>
+
+  <!-- 文字 -->
+  <text x="205" y="86" font-size="15" fill="#d62728">x</text>
+  <text x="256" y="282" font-size="14" fill="#2ca02c">p</text>
+  <text x="300" y="232" font-size="14" fill="#1f77b4">W = span{u₁, u₂}</text>
+</svg>

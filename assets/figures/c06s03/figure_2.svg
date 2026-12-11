@@ -1,0 +1,42 @@
+<svg viewBox="-2 -1 8 7" width="100%" height="320" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family: sans-serif;">
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#9E9E9E" />
+    </marker>
+    <marker id="arrow-blue2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1E88E5" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#43A047" />
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="-1.5" y1="5" x2="5.5" y2="5" stroke="#333333" stroke-width="0.04" />
+  <line x1="0" y1="5.5" x2="0" y2="-0.5" stroke="#333333" stroke-width="0.04" />
+
+  <!-- 底边平行线（滑动轨迹） -->
+  <line x1="-2" y1="0.67" x2="4.5" y2="2.83" stroke="#FFA000" stroke-width="0.04" stroke-dasharray="0.1,0.1" />
+  <text x="3.2" y="2.1" font-size="0.32" fill="#FFA000">平行于 r₁ 的滑动直线</text>
+
+  <!-- 原四边形（虚线浅色） -->
+  <polygon points="0,5 3,4 5,0 2,1" fill="#E0E0E0" fill-opacity="0.4" stroke="#9E9E9E" stroke-width="0.03" stroke-dasharray="0.08,0.08" />
+  <line x1="0" y1="5" x2="2" y2="1" stroke="#9E9E9E" stroke-width="0.05" marker-end="url(#arrow-gray)" stroke-dasharray="0.08,0.08" />
+
+  <!-- 新四边形：原点(0,5), r1(3,4), r2'(-1,2), 对角点(2, 1) -->
+  <polygon points="0,5 3,4 2,1 -1,2" fill="#C8E6C9" fill-opacity="0.5" stroke="#43A047" stroke-width="0.04" />
+
+  <!-- 向量 r1 和 r2' -->
+  <line x1="0" y1="5" x2="3" y2="4" stroke="#1E88E5" stroke-width="0.08" marker-end="url(#arrow-blue2)" />
+  <line x1="0" y1="5" x2="-1" y2="2" stroke="#43A047" stroke-width="0.08" marker-end="url(#arrow-green)" />
+
+  <!-- 变化路径向量 -r1 -->
+  <line x1="2" y1="1" x2="-1" y2="2" stroke="#E53935" stroke-width="0.04" stroke-dasharray="0.06,0.06" />
+  <text x="0.8" y="1.2" font-size="0.32" fill="#E53935">- r₁</text>
+
+  <!-- 标签 -->
+  <text x="3.1" y="4.2" font-size="0.38" font-weight="bold" fill="#1E88E5">r₁</text>
+  <text x="2.1" y="0.8" font-size="0.34" fill="#9E9E9E">原 r₂</text>
+  <text x="-1.8" y="1.9" font-size="0.38" font-weight="bold" fill="#43A047">r₂' = r₂ - r₁</text>
+  <text x="0.5" y="3.2" font-size="0.42" fill="#2E7D32" font-weight="bold">面积保持 = 10</text>
+</svg>

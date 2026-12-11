@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="410" viewBox="0 0 600 410">
+  <defs>
+    <marker id="pa" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#64748b"/></marker>
+    <marker id="pb" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#2563eb"/></marker>
+    <marker id="pp" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#16a34a"/></marker>
+    <marker id="pr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#ea580c"/></marker>
+  </defs>
+  <rect width="600" height="410" fill="white"/>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <path d="M120 0 V390 M180 0 V390 M240 0 V390 M300 0 V390 M360 0 V390 M420 0 V390 M480 0 V390 M540 0 V390"/>
+    <path d="M0 30 H600 M0 90 H600 M0 150 H600 M0 210 H600 M0 270 H600 M0 330 H600"/>
+  </g>
+  <g stroke="#64748b" stroke-width="1.8" fill="none" marker-end="url(#pa)">
+    <path d="M45 330 H565"/>
+    <path d="M300 385 V20"/>
+  </g>
+  <g font-size="13" fill="#64748b">
+    <text x="570" y="335">x</text>
+    <text x="310" y="18">y</text>
+    <text x="285" y="347">O</text>
+  </g>
+  <path d="M80 550 L550 80" stroke="#64748b" stroke-width="2.5" stroke-dasharray="7 5" fill="none"/>
+  <text x="490" y="95" font-size="15" fill="#64748b">y = x</text>
+  <g stroke-width="3" fill="none">
+    <path d="M300 330 L420 150" stroke="#2563eb" marker-end="url(#pb)"/>
+    <path d="M300 330 L450 180" stroke="#16a34a" marker-end="url(#pp)"/>
+    <path d="M450 180 L420 150" stroke="#ea580c" stroke-dasharray="5 4" marker-end="url(#pr)"/>
+  </g>
+  <g fill="#2563eb"><circle cx="420" cy="150" r="5"/></g>
+  <g fill="#16a34a"><circle cx="450" cy="180" r="5"/></g>
+  <g font-size="15">
+    <text x="428" y="139" fill="#2563eb">v = (2, 3)</text>
+    <text x="455" y="192" fill="#16a34a">p = (2.5, 2.5)</text>
+    <text x="383" y="133" fill="#ea580c">误差向量</text>
+  </g>
+  <text x="300" y="397" font-size="12" fill="#64748b" text-anchor="middle">原点 O、向量 v、投影点 p 和直线 y = x</text>
+</svg>

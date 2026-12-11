@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="aB" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L0,10 L10,5 z" fill="#1f77b4"/>
+    </marker>
+    <marker id="aR" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L0,10 L10,5 z" fill="#d62728"/>
+    </marker>
+    <marker id="aG" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L0,10 L10,5 z" fill="#2ca02c"/>
+    </marker>
+  </defs>
+  <line x1="30" y1="200" x2="370" y2="200" stroke="#aaa" stroke-width="1"/>
+  <line x1="200" y1="30" x2="200" y2="370" stroke="#aaa" stroke-width="1"/>
+  <polygon points="370,200 363,197 363,203" fill="#aaa"/>
+  <polygon points="200,30 197,37 203,37" fill="#aaa"/>
+
+  <circle cx="200" cy="200" r="100" fill="none" stroke="#ccc" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <line x1="200" y1="200" x2="286.6" y2="150" stroke="#1f77b4" stroke-width="2.5" marker-end="url(#aB)"/>
+  <text x="292" y="145" font-size="14" fill="#1f77b4">q₁</text>
+
+  <line x1="200" y1="200" x2="150" y2="113.4" stroke="#1f77b4" stroke-width="2.5" marker-end="url(#aB)"/>
+  <text x="130" y="108" font-size="14" fill="#1f77b4">q₂</text>
+
+  <polyline points="215.6,191 206.6,175.4 191,184.4" fill="none" stroke="#1f77b4" stroke-width="1.5"/>
+
+  <line x1="200" y1="200" x2="263.9" y2="70.7" stroke="#d62728" stroke-width="2.5" marker-end="url(#aR)"/>
+  <text x="270" y="66" font-size="14" fill="#d62728">x</text>
+
+  <line x1="303.9" y1="140" x2="263.9" y2="70.7" stroke="#999" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="160" y1="130.7" x2="263.9" y2="70.7" stroke="#999" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <line x1="200" y1="200" x2="303.9" y2="140" stroke="#2ca02c" stroke-width="1.5" stroke-dasharray="6 3" marker-end="url(#aG)"/>
+  <line x1="200" y1="200" x2="160" y2="130.7" stroke="#2ca02c" stroke-width="1.5" stroke-dasharray="6 3" marker-end="url(#aG)"/>
+  <text x="310" y="155" font-size="12" fill="#2ca02c">1.2 q₁</text>
+  <text x="115" y="125" font-size="12" fill="#2ca02c">0.8 q₂</text>
+</svg>

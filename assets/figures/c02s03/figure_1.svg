@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 210" width="620" height="210">
+  <rect width="620" height="210" fill="#fafafa"/>
+
+  <!-- 矩阵 A -->
+  <text x="80" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="#2166ac">矩阵 A</text>
+  <rect x="40" y="45" width="40" height="40" fill="#2166ac" fill-opacity="0.22" stroke="#2166ac"/>
+  <rect x="80" y="45" width="40" height="40" fill="#2166ac" fill-opacity="0.06" stroke="#2166ac"/>
+  <rect x="40" y="85" width="40" height="40" fill="#2166ac" fill-opacity="0.06" stroke="#2166ac"/>
+  <rect x="80" y="85" width="40" height="40" fill="#2166ac" fill-opacity="0.22" stroke="#2166ac"/>
+  <text x="60" y="71" text-anchor="middle" font-size="16">1</text>
+  <text x="100" y="71" text-anchor="middle" font-size="16">2</text>
+  <text x="60" y="111" text-anchor="middle" font-size="16">3</text>
+  <text x="100" y="111" text-anchor="middle" font-size="16">4</text>
+
+  <!-- 加号 -->
+  <text x="148" y="92" text-anchor="middle" font-size="26" fill="#444">+</text>
+
+  <!-- 矩阵 B -->
+  <text x="215" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="#d6604d">矩阵 B</text>
+  <rect x="175" y="45" width="40" height="40" fill="#d6604d" fill-opacity="0.22" stroke="#d6604d"/>
+  <rect x="215" y="45" width="40" height="40" fill="#d6604d" fill-opacity="0.06" stroke="#d6604d"/>
+  <rect x="175" y="85" width="40" height="40" fill="#d6604d" fill-opacity="0.06" stroke="#d6604d"/>
+  <rect x="215" y="85" width="40" height="40" fill="#d6604d" fill-opacity="0.22" stroke="#d6604d"/>
+  <text x="195" y="71" text-anchor="middle" font-size="16">5</text>
+  <text x="235" y="71" text-anchor="middle" font-size="16">6</text>
+  <text x="195" y="111" text-anchor="middle" font-size="16">7</text>
+  <text x="235" y="111" text-anchor="middle" font-size="16">8</text>
+
+  <!-- 等号 -->
+  <text x="283" y="92" text-anchor="middle" font-size="26" fill="#444">=</text>
+
+  <!-- 结果 A+B -->
+  <text x="350" y="28" text-anchor="middle" font-size="14" font-weight="bold" fill="#7b3294">A + B</text>
+  <rect x="310" y="45" width="40" height="40" fill="#7b3294" fill-opacity="0.22" stroke="#7b3294"/>
+  <rect x="350" y="45" width="40" height="40" fill="#7b3294" fill-opacity="0.06" stroke="#7b3294"/>
+  <rect x="310" y="85" width="40" height="40" fill="#7b3294" fill-opacity="0.06" stroke="#7b3294"/>
+  <rect x="350" y="85" width="40" height="40" fill="#7b3294" fill-opacity="0.22" stroke="#7b3294"/>
+  <text x="330" y="71" text-anchor="middle" font-size="16">6</text>
+  <text x="370" y="71" text-anchor="middle" font-size="16">8</text>
+  <text x="330" y="111" text-anchor="middle" font-size="16">10</text>
+  <text x="370" y="111" text-anchor="middle" font-size="16">12</text>
+
+  <!-- 说明 -->
+  <text x="420" y="71" font-size="12" fill="#666">同色格子相加</text>
+  <text x="420" y="91" font-size="12" fill="#666">形状不同不能加</text>
+</svg>

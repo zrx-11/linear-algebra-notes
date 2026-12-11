@@ -1,0 +1,69 @@
+<svg viewBox="-180 -180 760 360" width="100%" height="320" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#888888" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1E88E5" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#D81B60" />
+    </marker>
+    <marker id="arrow-map" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 8 5 L 0 8 z" fill="#333333" />
+    </marker>
+  </defs>
+
+  <!-- 左图：输入空间 -->
+  <g transform="translate(0, 0)">
+    <!-- 坐标轴 -->
+    <line x1="-150" y1="0" x2="150" y2="0" stroke="#cccccc" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+    <line x1="0" y1="150" x2="0" y2="-150" stroke="#cccccc" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+    <text x="140" y="20" fill="#666666" font-size="14">x₁</text>
+    <text x="-20" y="-135" fill="#666666" font-size="14">x₂</text>
+
+    <!-- 单位圆 (半径 R = 90) -->
+    <circle cx="0" cy="0" r="90" fill="#E3F2FD" fill-opacity="0.4" stroke="#1E88E5" stroke-width="2" stroke-dasharray="4,4" />
+
+    <!-- 正交向量 v1, v2 (倾斜角 26.565°) -->
+    <!-- v1 = (cos 26.565°, sin 26.565°) * 90 = (80.5, -40.2) in SVG screen coords -->
+    <line x1="0" y1="0" x2="80.5" y2="-40.2" stroke="#1E88E5" stroke-width="3" marker-end="url(#arrow-blue)" />
+    <!-- v2 = (-sin 26.565°, cos 26.565°) * 90 = (-40.2, -80.5) in SVG screen coords -->
+    <line x1="0" y1="0" x2="-40.2" y2="-80.5" stroke="#D81B60" stroke-width="3" marker-end="url(#arrow-red)" />
+
+    <!-- 向量标签 -->
+    <text x="88" y="-45" fill="#1E88E5" font-size="16" font-weight="bold">v₁</text>
+    <text x="-65" y="-85" fill="#D81B60" font-size="16" font-weight="bold">v₂</text>
+    <text x="0" y="140" text-anchor="middle" font-size="15" fill="#333333" font-weight="bold">输入空间：单位圆与正交基向量</text>
+  </g>
+
+  <!-- 变换箭头 -->
+  <g transform="translate(160, 0)">
+    <path d="M 20 -20 Q 50 -40 80 -20" fill="none" stroke="#333333" stroke-width="2" marker-end="url(#arrow-map)" />
+    <text x="50" y="-45" text-anchor="middle" font-size="16" font-weight="bold" fill="#333333">乘以 A</text>
+  </g>
+
+  <!-- 右图：输出空间 -->
+  <g transform="translate(420, 0)">
+    <!-- 坐标轴 -->
+    <line x1="-150" y1="0" x2="150" y2="0" stroke="#cccccc" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+    <line x1="0" y1="150" x2="0" y2="-150" stroke="#cccccc" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+    <text x="140" y="20" fill="#666666" font-size="14">y₁</text>
+    <text x="-20" y="-135" fill="#666666" font-size="14">y₂</text>
+
+    <!-- 椭圆 (长半轴 142, 短半轴 57, 旋转角 -18.435°) -->
+    <g transform="rotate(-18.435)">
+      <ellipse cx="0" cy="0" rx="142.3" ry="56.9" fill="#FCE4EC" fill-opacity="0.4" stroke="#D81B60" stroke-width="2" />
+      <!-- 半轴辅助线 -->
+      <line x1="-142.3" y1="0" x2="142.3" y2="0" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3" />
+      <line x1="0" y1="-56.9" x2="0" y2="56.9" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3" />
+      <!-- 变换后的向量 Av1 = sigma1 * u1, Av2 = sigma2 * u2 -->
+      <line x1="0" y1="0" x2="142.3" y2="0" stroke="#1E88E5" stroke-width="3" marker-end="url(#arrow-blue)" />
+      <line x1="0" y1="0" x2="0" y2="-56.9" stroke="#D81B60" stroke-width="3" marker-end="url(#arrow-red)" />
+      <!-- 标签 -->
+      <text x="148" y="5" fill="#1E88E5" font-size="15" font-weight="bold">A v₁ = σ₁u₁</text>
+      <text x="8" y="-62" fill="#D81B60" font-size="15" font-weight="bold">A v₂ = σ₂u₂</text>
+    </g>
+    <text x="0" y="140" text-anchor="middle" font-size="15" fill="#333333" font-weight="bold">输出空间：椭圆与主半轴</text>
+  </g>
+</svg>

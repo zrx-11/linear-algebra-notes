@@ -1,0 +1,35 @@
+<svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" width="100%" viewBox="0 0 520 370" role="img" aria-label="三维空间中两个平行且互不相交的平面">\
+&#x20; \<rect x="0" y="0" width="520" height="370" rx="10" fill="#ffffff"/>\
+&#x20; \<g stroke="#94a3b8" stroke-width="1.6" fill="none">\
+&#x20;   \<path d="M250 250 L425 310"/>\
+&#x20;   \<path d="M250 250 L110 360"/>\
+&#x20;   \<path d="M250 250 L300 65"/>\
+&#x20; \</g>\
+&#x20; \<g fill="#475569" font-size="14">\
+&#x20;   \<text x="430" y="316">x\</text>\
+&#x20;   \<text x="94" y="360">y\</text>\
+&#x20;   \<text x="305" y="62">z\</text>\
+&#x20;   \<text x="235" y="268">O\</text>\
+&#x20; \</g>\
+&#x20; \<polygon points="273,101 333,160 247,309 197,250" fill="#3b82f6" fill-opacity="0.23" stroke="#2563eb" stroke-width="2.5"/>\
+&#x20; \<polygon points="293,31 353,90 267,239 217,180" fill="#e28a24" fill-opacity="0.24" stroke="#d97706" stroke-width="2.5"/>\
+&#x20; \<g stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4" fill="none">\
+&#x20;   \<path d="M273 101 L293 31"/>\
+&#x20;   \<path d="M333 160 L353 90"/>\
+&#x20;   \<path d="M247 309 L267 239"/>\
+&#x20;   \<path d="M197 250 L217 180"/>\
+&#x20; \</g>\
+&#x20; \<g fill="#2563eb" font-size="14" font-weight="600">\
+&#x20;   \<text x="55" y="225">平面 Π₁\</text>\
+&#x20;   \<text x="55" y="244">x + y + z = 1\</text>\
+&#x20;   \<path d="M170 230 L206 240" stroke="#2563eb" stroke-width="1.5" fill="none"/>\
+&#x20; \</g>\
+&#x20; \<g fill="#c47718" font-size="14" font-weight="600">\
+&#x20;   \<text x="365" y="112">平面 Π₂\</text>\
+&#x20;   \<text x="365" y="132">x + y + z = 3\</text>\
+&#x20;   \<path d="M365 138 L345 151" stroke="#d97706" stroke-width="1.5" fill="none"/>\
+&#x20; \</g>\
+&#x20; \<g fill="#64748b" font-size="12">\
+&#x20;   \<text x="260" y="348" text-anchor="middle">两个平面方向相同，但空间位置不同\</text>\
+&#x20; \</g>\
+\</svg>

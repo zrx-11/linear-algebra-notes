@@ -1,0 +1,57 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="100%" viewBox="0 0 540 330" role="img" aria-label="行向量消元的几何图。红色向量 r2 等于蓝色向量 r1 的两倍与绿色向量 (0,1) 之和。">\
+&#x20; \<defs>\
+&#x20;   \<marker id="lu-arrow-axis1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0 L6 3 L0 6 Z" fill="#64748b"/>\
+&#x20;   \</marker>\
+&#x20;   \<marker id="lu-arrow-blue1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\
+&#x20;     \<path d="M0 0 L8 4 L0 8 Z" fill="#2563eb"/>\
+&#x20;   \</marker>\
+&#x20;   \<marker id="lu-arrow-red1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\
+&#x20;     \<path d="M0 0 L8 4 L0 8 Z" fill="#dc2626"/>\
+&#x20;   \</marker>\
+&#x20;   \<marker id="lu-arrow-green1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\
+&#x20;     \<path d="M0 0 L8 4 L0 8 Z" fill="#16a34a"/>\
+&#x20;   \</marker>\
+&#x20; \</defs>\
+&#x20; \<rect x="0" y="0" width="540" height="330" rx="10" fill="#ffffff"/>\
+&#x20; \<g stroke="#e2e8f0" stroke-width="1">\
+&#x20;   \<path d="M95 25 V290 M135 25 V290 M175 25 V290 M215 25 V290 M255 25 V290 M295 25 V290 M335 25 V290 M375 25 V290"/>\
+&#x20;   \<path d="M55 260 H410 M55 235 H410 M55 210 H410 M55 185 H410 M55 160 H410 M55 135 H410 M55 110 H410 M55 85 H410 M55 60 H410 M55 35 H410"/>\
+&#x20; \</g>\
+&#x20; \<g stroke="#64748b" stroke-width="1.7" marker-end="url(#lu-arrow-axis1)">\
+&#x20;   \<line x1="55" y1="260" x2="420" y2="260"/>\
+&#x20;   \<line x1="95" y1="290" x2="95" y2="18"/>\
+&#x20; \</g>\
+&#x20; \<g fill="#475569" font-size="12" text-anchor="middle">\
+&#x20;   \<text x="135" y="278">1\</text>\<text x="175" y="278">2\</text>\
+&#x20;   \<text x="215" y="278">3\</text>\<text x="255" y="278">4\</text>\
+&#x20;   \<text x="295" y="278">5\</text>\<text x="335" y="278">6\</text>\
+&#x20;   \<text x="83" y="239">1\</text>\<text x="83" y="214">2\</text>\
+&#x20;   \<text x="83" y="189">3\</text>\<text x="83" y="164">4\</text>\
+&#x20;   \<text x="83" y="139">5\</text>\<text x="83" y="114">6\</text>\
+&#x20;   \<text x="83" y="89">7\</text>\
+&#x20; \</g>\
+&#x20; \<text x="426" y="264" font-size="15" fill="#475569">x\</text>\
+&#x20; \<text x="100" y="16" font-size="15" fill="#475569">y\</text>\
+&#x20; \<text x="83" y="275" font-size="13" fill="#475569">O\</text>\
+&#x20; \<line x1="95" y1="260" x2="175" y2="185" stroke="#2563eb" stroke-width="3.5" marker-end="url(#lu-arrow-blue1)"/>\
+&#x20; \<line x1="95" y1="260" x2="255" y2="85" stroke="#dc2626" stroke-width="3.5" marker-end="url(#lu-arrow-red1)"/>\
+&#x20; \<line x1="95" y1="260" x2="255" y2="110" stroke="#2563eb" stroke-width="2.2" stroke-dasharray="7 5" opacity=".65"/>\
+&#x20; \<line x1="255" y1="110" x2="255" y2="85" stroke="#16a34a" stroke-width="4" marker-end="url(#lu-arrow-green1)"/>\
+&#x20; \<circle cx="175" cy="185" r="4.2" fill="#2563eb"/>\
+&#x20; \<circle cx="255" cy="110" r="4" fill="#2563eb"/>\
+&#x20; \<circle cx="255" cy="85" r="4.2" fill="#dc2626"/>\
+&#x20; \<text x="181" y="180" font-size="15" font-weight="600" fill="#2563eb">r₁=(2,3)\</text>\
+&#x20; \<text x="265" y="77" font-size="15" font-weight="600" fill="#dc2626">r₂=(4,7)\</text>\
+&#x20; \<text x="265" y="125" font-size="14" fill="#2563eb">2r₁=(4,6)\</text>\
+&#x20; \<path d="M270 110 L306 110 L306 91" fill="none" stroke="#16a34a" stroke-width="1.5"/>\
+&#x20; \<text x="312" y="103" font-size="14" fill="#16a34a">差 (0,1)\</text>\
+&#x20; \<g transform="translate(55 302)" font-size="12">\
+&#x20;   \<line x1="0" y1="0" x2="20" y2="0" stroke="#2563eb" stroke-width="3"/>\
+&#x20;   \<text x="26" y="4" fill="#334155">第一行\</text>\
+&#x20;   \<line x1="120" y1="0" x2="140" y2="0" stroke="#dc2626" stroke-width="3"/>\
+&#x20;   \<text x="146" y="4" fill="#334155">第二行\</text>\
+&#x20;   \<line x1="245" y1="0" x2="265" y2="0" stroke="#16a34a" stroke-width="3"/>\
+&#x20;   \<text x="271" y="4" fill="#334155">消元后的差\</text>\
+&#x20; \</g>\
+\</svg>

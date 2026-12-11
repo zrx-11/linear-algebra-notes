@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="100%" height="320">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <!-- 左图：变换前 -->
+  <g transform="translate(40, 20)">
+    <text x="110" y="20" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b" text-anchor="middle">变换前：单位正方形网格</text>
+    <!-- 坐标轴 -->
+    <line x1="20" y1="220" x2="220" y2="220" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="30" y1="230" x2="30" y2="30" stroke="#94a3b8" stroke-width="1.5" />
+    <!-- 单位方块 -->
+    <polygon points="30,220 110,220 110,140 30,140" fill="#93c5fd" fill-opacity="0.3" stroke="#3b82f6" stroke-dasharray="4 4" />
+    <!-- 向量 e1, e2 -->
+    <line x1="30" y1="220" x2="110" y2="220" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+    <line x1="30" y1="220" x2="30" y2="140" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)" />
+    <text x="70" y="240" font-family="sans-serif" font-size="12" fill="#2563eb">e₁</text>
+    <text x="15" y="180" font-family="sans-serif" font-size="12" fill="#dc2626">e₂</text>
+  </g>
+
+  <!-- 右图：矩阵 B 作用后 -->
+  <g transform="translate(360, 20)">
+    <text x="110" y="20" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b" text-anchor="middle">矩阵 B 作用后：各方向均匀伸长 2 倍</text>
+    <!-- 坐标轴 -->
+    <line x1="20" y1="220" x2="220" y2="220" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="30" y1="230" x2="30" y2="30" stroke="#94a3b8" stroke-width="1.5" />
+    <!-- 放大后的区域 -->
+    <polygon points="30,220 190,220 190,60 30,60" fill="#93c5fd" fill-opacity="0.4" stroke="#2563eb" stroke-width="1.5" />
+    <!-- 变换后的向量 -->
+    <line x1="30" y1="220" x2="190" y2="220" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-blue)" />
+    <line x1="30" y1="220" x2="30" y2="60" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow-red)" />
+    <!-- 任意对角向量也保持方向 -->
+    <line x1="30" y1="220" x2="190" y2="60" stroke="#10b981" stroke-width="2" stroke-dasharray="3 3" />
+    <text x="115" y="240" font-family="sans-serif" font-size="12" fill="#2563eb">B e₁ = 2 e₁</text>
+    <text x="-35" y="140" font-family="sans-serif" font-size="12" fill="#dc2626">B e₂ = 2 e₂</text>
+    <text x="120" y="130" font-family="sans-serif" font-size="11" fill="#10b981">任意方向均满足 Bv = 2v</text>
+  </g>
+</svg>

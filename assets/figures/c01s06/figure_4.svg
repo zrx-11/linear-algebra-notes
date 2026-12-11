@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="290" viewBox="0 0 340 290">
+  <defs>
+    <marker id="m4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d64545"/>
+    </marker>
+    <marker id="m4b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/>
+    </marker>
+    <marker id="m4c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="340" height="290" fill="#ffffff"/>
+  <line x1="60" y1="250" x2="195" y2="205" stroke="#d64545" stroke-width="3" marker-end="url(#m4a)"/>
+  <line x1="60" y1="250" x2="105" y2="160" stroke="#2f6fd0" stroke-width="3" marker-end="url(#m4b)"/>
+  <line x1="105" y1="160" x2="195" y2="205" stroke="#2e8b57" stroke-width="3" marker-end="url(#m4c)"/>
+  <circle cx="60" cy="250" r="3.5" fill="#333333"/>
+  <circle cx="195" cy="205" r="3.5" fill="#333333"/>
+  <circle cx="105" cy="160" r="3.5" fill="#333333"/>
+  <text x="200" y="198" font-size="16" fill="#d64545" font-style="italic" font-family="Georgia, serif">u</text>
+  <text x="70" y="196" font-size="16" fill="#2f6fd0" font-style="italic" font-family="Georgia, serif">v</text>
+  <text x="155" y="176" font-size="16" fill="#2e8b57" font-style="italic" font-family="Georgia, serif">u − v</text>
+  <text x="20" y="20" font-size="14" fill="#555555">三条边：‖u‖、‖v‖、‖u−v‖</text>
+</svg>

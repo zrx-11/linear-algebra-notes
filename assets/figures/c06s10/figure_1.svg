@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" width="100%" height="320">
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#f1f5f9" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- 背景网格 -->
+  <rect x="0" y="0" width="700" height="320" fill="#ffffff" />
+  <rect x="0" y="0" width="700" height="320" fill="url(#grid)" />
+
+  <!-- 左图：倾斜的平行四边形 -->
+  <g transform="translate(60, 240)">
+    <!-- 坐标轴 -->
+    <line x1="-20" y1="0" x2="220" y2="0" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="0" y1="20" x2="0" y2="-180" stroke="#94a3b8" stroke-width="1.5" />
+    <text x="215" y="18" fill="#64748b" font-size="12" font-family="sans-serif">x</text>
+    <text x="-15" y="-170" fill="#64748b" font-size="12" font-family="sans-serif">y</text>
+
+    <!-- 高度辅助虚线 -->
+    <line x1="60" y1="-90" x2="0" y2="-90" stroke="#cbd5e1" stroke-dasharray="4,4" stroke-width="1.5" />
+    <text x="-35" y="-87" fill="#64748b" font-size="12" font-family="sans-serif">h=3</text>
+
+    <!-- 四边形面积填充 -->
+    <polygon points="0,0 120,0 180,-90 60,-90" fill="#bfdbfe" fill-opacity="0.45" stroke="#3b82f6" stroke-width="1.5" />
+
+    <!-- 向量 -->
+    <line x1="0" y1="0" x2="120" y2="0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+    <line x1="0" y1="0" x2="60" y2="-90" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)" />
+
+    <text x="65" y="20" fill="#2563eb" font-size="14" font-weight="bold" font-family="sans-serif">v₁ = [4, 0]ᵀ</text>
+    <text x="15" y="-100" fill="#dc2626" font-size="14" font-weight="bold" font-family="sans-serif">v₂ = [2, 3]ᵀ</text>
+    <text x="75" y="-40" fill="#1e40af" font-size="14" font-family="sans-serif">面积 = 4 × 3 = 12</text>
+  </g>
+
+  <!-- 中间转换箭头 -->
+  <g transform="translate(320, 160)">
+    <text x="0" y="-15" fill="#475569" font-size="13" font-family="sans-serif" text-anchor="middle">推移 (行变换)</text>
+    <line x1="-30" y1="5" x2="30" y2="5" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow-blue)" />
+    <text x="0" y="25" fill="#64748b" font-size="11" font-family="sans-serif" text-anchor="middle">v₂' = v₂ - 0.5v₁</text>
+  </g>
+
+  <!-- 右图：校正后的矩形 -->
+  <g transform="translate(460, 240)">
+    <!-- 坐标轴 -->
+    <line x1="-20" y1="0" x2="200" y2="0" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="0" y1="20" x2="0" y2="-180" stroke="#94a3b8" stroke-width="1.5" />
+    <text x="195" y="18" fill="#64748b" font-size="12" font-family="sans-serif">x</text>
+    <text x="-15" y="-170" fill="#64748b" font-size="12" font-family="sans-serif">y</text>
+
+    <!-- 矩形面积填充 -->
+    <polygon points="0,0 120,0 120,-90 0,-90" fill="#bbf7d0" fill-opacity="0.45" stroke="#22c55e" stroke-width="1.5" />
+
+    <!-- 向量 -->
+    <line x1="0" y1="0" x2="120" y2="0" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+    <line x1="0" y1="0" x2="0" y2="-90" stroke="#16a34a" stroke-width="2.5" marker-end="url(#arrow-green)" />
+
+    <text x="65" y="20" fill="#2563eb" font-size="14" font-weight="bold" font-family="sans-serif">v₁ = [4, 0]ᵀ</text>
+    <text x="-75" y="-95" fill="#16a34a" font-size="14" font-weight="bold" font-family="sans-serif">v₂' = [0, 3]ᵀ</text>
+    <text x="35" y="-45" fill="#15803d" font-size="14" font-family="sans-serif">面积 = 4 × 3 = 12</text>
+  </g>
+</svg>

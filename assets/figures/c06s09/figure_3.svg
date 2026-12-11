@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" width="100%" height="100%" style="background:#fcfcfc;">
+  <defs>
+    <marker id="arr-3d-b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arr-3d-r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="arr-3d-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#059669" />
+    </marker>
+  </defs>
+
+  <!-- 底面 (a2 与 a3 张成的平行四边形基底) -->
+  <!-- 原点 (140, 240) -->
+  <!-- a2 沿倾斜方向 (70, -20) -> (210, 220) -->
+  <!-- a3 沿前伸方向 (-50, 40) -> (90, 280) -->
+  <polygon points="140,240 230,220 180,260 90,280" fill="#cbd5e1" fill-opacity="0.6" stroke="#64748b" stroke-width="1.5" />
+  <text x="145" y="270" font-size="13" fill="#475569" font-family="sans-serif">基底面: 由 a₂, a₃ 张成</text>
+
+  <!-- 底面基向量 -->
+  <line x1="140" y1="240" x2="230" y2="220" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-3d-b)" />
+  <text x="235" y="220" font-size="13" font-weight="bold" fill="#2563eb" font-family="sans-serif">a₂</text>
+
+  <line x1="140" y1="240" x2="90" y2="280" stroke="#2563eb" stroke-width="2" marker-end="url(#arr-3d-b)" />
+  <text x="70" y="290" font-size="13" font-weight="bold" fill="#2563eb" font-family="sans-serif">a₃</text>
+
+  <!-- a1 向量向斜上方 -->
+  <line x1="140" y1="240" x2="160" y2="100" stroke="#059669" stroke-width="2" marker-end="url(#arr-3d-g)" />
+  <text x="165" y="105" font-size="13" font-weight="bold" fill="#059669" font-family="sans-serif">a₁</text>
+
+  <!-- 目标向量 b: 具有更长的高，并且在底面有投影偏移 -->
+  <!-- b 终点在 (280, 50) -->
+  <line x1="140" y1="240" x2="280" y2="50" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-3d-r)" />
+  <text x="290" y="55" font-size="14" font-weight="bold" fill="#dc2626" font-family="sans-serif">b = x₁a₁ + x₂a₂ + x₃a₃</text>
+
+  <!-- 垂直高度指示线 -->
+  <!-- 高度平面 H -->
+  <line x1="280" y1="50" x2="280" y2="190" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="3,3" />
+  <text x="288" y="130" font-size="12" fill="#dc2626" font-family="sans-serif">高度 h(b) = x₁ · h(a₁)</text>
+  <ellipse cx="280" cy="190" rx="30" ry="12" fill="none" stroke="#94a3b8" stroke-dasharray="2,2" />
+
+  <!-- 几何说明标注 -->
+  <text x="320" y="240" font-size="13" fill="#334155" font-family="sans-serif">体积 = 底面积 × 高</text>
+  <text x="320" y="260" font-size="13" fill="#334155" font-family="sans-serif">底面积完全相同（均为 a₂ × a₃）</text>
+  <text x="320" y="280" font-size="13" font-weight="bold" fill="#b91c1c" font-family="sans-serif">体积之比 = 高度之比 = x₁</text>
+</svg>

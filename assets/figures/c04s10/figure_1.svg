@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 410">
+  <defs>
+    <marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#2563eb"/></marker>
+    <marker id="a2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#dc8a22"/></marker>
+    <marker id="a3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#15966b"/></marker>
+  </defs>
+  <rect width="600" height="410" fill="white"/>
+  <g stroke="#e9edf2" stroke-width="1">
+    <path d="M40 50 V370 M100 50 V370 M160 50 V370 M220 50 V370 M280 50 V370 M340 50 V370 M400 50 V370 M460 50 V370 M520 50 V370"/>
+    <path d="M40 50 H520 M40 90 H520 M40 130 H520 M40 170 H520 M40 210 H520 M40 250 H520 M40 290 H520 M40 330 H520 M40 370 H520"/>
+  </g>
+  <g stroke="#555" stroke-width="1.8" fill="none">
+    <path d="M35 330 H550"/>
+    <path d="M100 385 V30"/>
+  </g>
+  <g font-size="13" fill="#444">
+    <text x="555" y="334">x</text>
+    <text x="110" y="28">y</text>
+    <text x="84" y="348">O</text>
+  </g>
+  <path d="M70 370 L310 50" stroke="#2563eb" stroke-width="2.8" fill="none"/>
+  <path d="M190 410 L460 50" stroke="#dc8a22" stroke-width="2.8" fill="none"/>
+  <g font-size="14" font-weight="bold">
+    <text x="305" y="72" fill="#2563eb">经过原点的子空间</text>
+    <text x="390" y="160" fill="#dc8a22">平移后的直线</text>
+  </g>
+  <path d="M100 330 L280 290" stroke="#15966b" stroke-width="3" marker-end="url(#a3)" fill="none"/>
+  <circle cx="280" cy="290" r="5" fill="#15966b"/>
+  <text x="185" y="296" font-size="14" fill="#15966b">x₀ = (3, 1)</text>
+  <path d="M280 290 L340 210" stroke="#2563eb" stroke-width="3" marker-end="url(#a1)" fill="none"/>
+  <text x="344" y="207" font-size="14" fill="#2563eb">方向 v = (1, 2)</text>
+  <circle cx="100" cy="330" r="4" fill="#333"/>
+  <text x="35" y="395" font-size="12" fill="#666">示意图：两条直线具有相同的方向，但位置不同</text>
+</svg>

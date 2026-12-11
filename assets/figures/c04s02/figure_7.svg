@@ -1,0 +1,47 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="700" height="355" viewBox="0 0 700 355">\
+&#x20; \<defs>\
+&#x20;   \<marker id="compare-axis" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0L6 3L0 6Z" fill="#94a3b8"/>\
+&#x20;   \</marker>\
+&#x20;   \<marker id="compare-v" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0L7 3L0 6Z" fill="#2563eb"/>\
+&#x20;   \</marker>\
+&#x20;   \<marker id="compare-w" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0L7 3L0 6Z" fill="#16a34a"/>\
+&#x20;   \</marker>\
+&#x20; \</defs>\
+&#x20; \<rect width="700" height="355" fill="white"/>\
+&#x20; \<rect x="12" y="43" width="300" height="258" rx="8" fill="#eff6ff"/>\
+&#x20; \<rect x="389" y="43" width="299" height="258" rx="8" fill="#f0fdf4"/>\
+&#x20; \<text x="84" y="27" font-size="19" font-weight="bold" fill="#1d4ed8">输入空间 R²\</text>\
+&#x20; \<text x="472" y="27" font-size="19" font-weight="bold" fill="#15803d">输出空间 R³\</text>\
+&#x20; \<g stroke="#94a3b8" stroke-width="1.5" marker-end="url(#compare-axis)">\
+&#x20;   \<path d="M42 174H289"/>\
+&#x20;   \<path d="M151 270V66"/>\
+&#x20; \</g>\
+&#x20; \<text x="294" y="178" font-size="15">x\</text>\
+&#x20; \<text x="158" y="66" font-size="15">y\</text>\
+&#x20; \<path d="M38 117.5L290 243.5" stroke="#2563eb" stroke-width="3.8"/>\
+&#x20; \<path d="M151 174L79 138" stroke="#2563eb" stroke-width="3" marker-end="url(#compare-v)"/>\
+&#x20; \<circle cx="151" cy="174" r="4" fill="#0f172a"/>\
+&#x20; \<text x="30" y="105" font-size="15" fill="#1d4ed8">N(A)\</text>\
+&#x20; \<text x="37" y="286" font-size="13" fill="#1d4ed8">零空间：被压缩到零的输入\</text>\
+&#x20; \<g stroke="#94a3b8" stroke-width="1.5" marker-end="url(#compare-axis)">\
+&#x20;   \<path d="M512 235L651 269"/>\
+&#x20;   \<path d="M512 235L434 286"/>\
+&#x20;   \<path d="M512 235V70"/>\
+&#x20; \</g>\
+&#x20; \<text x="657" y="277" font-size="15">x\</text>\
+&#x20; \<text x="422" y="292" font-size="15">y\</text>\
+&#x20; \<text x="521" y="68" font-size="15">z\</text>\
+&#x20; \<path d="M470 289L626 82" stroke="#16a34a" stroke-width="3.8"/>\
+&#x20; \<path d="M512 235L582 142" stroke="#16a34a" stroke-width="3" marker-end="url(#compare-w)"/>\
+&#x20; \<circle cx="512" cy="235" r="4" fill="#0f172a"/>\
+&#x20; \<text x="621" y="90" font-size="15" fill="#15803d">C(A)\</text>\
+&#x20; \<text x="406" y="316" font-size="13" fill="#15803d">列空间：所有可能的输出\</text>\
+&#x20; \<path d="M327 159H373" stroke="#475569" stroke-width="2"/>\
+&#x20; \<path d="M363 152L374 159L363 166" stroke="#475569" fill="none" stroke-width="2"/>\
+&#x20; \<text x="345" y="145" font-size="17" fill="#334155">A\</text>\
+&#x20; \<text x="33" y="338" font-size="14" fill="#475569">蓝色表示输入中消失的方向\</text>\
+&#x20; \<text x="406" y="338" font-size="14" fill="#475569">绿色表示输出中可到达的方向\</text>\
+\</svg>

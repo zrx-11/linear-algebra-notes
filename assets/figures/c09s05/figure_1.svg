@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" font-family="sans-serif" font-size="13">
+  <defs>
+    <marker id="arrA" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  <!-- 坐标轴 -->
+  <line x1="100" y1="320" x2="470" y2="320" stroke="#333" stroke-width="1.5" marker-end="url(#arrA)"/>
+  <line x1="100" y1="320" x2="100" y2="40" stroke="#333" stroke-width="1.5" marker-end="url(#arrA)"/>
+  <text x="452" y="342" fill="#333">身高</text>
+  <text x="75" y="45" fill="#333">体重</text>
+
+  <!-- 数据点：中心在 (300,170) -->
+  <g fill="#3b6ea5">
+    <circle cx="380" cy="100" r="3"/><circle cx="370" cy="110" r="3"/><circle cx="360" cy="115" r="3"/>
+    <circle cx="350" cy="125" r="3"/><circle cx="340" cy="135" r="3"/><circle cx="330" cy="145" r="3"/>
+    <circle cx="320" cy="155" r="3"/><circle cx="310" cy="160" r="3"/><circle cx="300" cy="170" r="3"/>
+    <circle cx="290" cy="175" r="3"/><circle cx="280" cy="185" r="3"/><circle cx="270" cy="195" r="3"/>
+    <circle cx="260" cy="205" r="3"/><circle cx="250" cy="215" r="3"/><circle cx="240" cy="220" r="3"/>
+    <circle cx="230" cy="230" r="3"/><circle cx="220" cy="240" r="3"/><circle cx="385" cy="105" r="3"/>
+    <circle cx="365" cy="100" r="3"/><circle cx="355" cy="130" r="3"/><circle cx="345" cy="120" r="3"/>
+    <circle cx="335" cy="150" r="3"/><circle cx="325" cy="140" r="3"/><circle cx="315" cy="165" r="3"/>
+    <circle cx="305" cy="170" r="3"/><circle cx="295" cy="160" r="3"/><circle cx="285" cy="190" r="3"/>
+    <circle cx="275" cy="180" r="3"/><circle cx="265" cy="200" r="3"/><circle cx="255" cy="220" r="3"/>
+    <circle cx="245" cy="210" r="3"/><circle cx="235" cy="240" r="3"/><circle cx="225" cy="225" r="3"/>
+    <circle cx="375" cy="95" r="3"/><circle cx="350" cy="110" r="3"/><circle cx="330" cy="130" r="3"/>
+    <circle cx="310" cy="150" r="3"/><circle cx="290" cy="180" r="3"/><circle cx="270" cy="210" r="3"/>
+    <circle cx="250" cy="230" r="3"/><circle cx="230" cy="245" r="3"/>
+  </g>
+
+  <!-- 从原点到均值的箭头 -->
+  <line x1="100" y1="320" x2="296" y2="174" stroke="#d33" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <!-- 均值十字 -->
+  <line x1="294" y1="170" x2="306" y2="170" stroke="#d33" stroke-width="2.5"/>
+  <line x1="300" y1="164" x2="300" y2="176" stroke="#d33" stroke-width="2.5"/>
+  <text x="308" y="160" fill="#d33">均值</text>
+</svg>

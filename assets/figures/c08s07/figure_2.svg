@@ -1,0 +1,55 @@
+<svg viewBox="-1 -1 6 5" width="500" height="400" xmlns="http://www.w3.org/2000/svg" style="background:#fafafa; font-family:sans-serif;">
+  <defs>
+    <pattern id="grid2" width="1" height="1" patternUnits="userSpaceOnUse">
+      <path d="M 1 0 L 0 0 0 1" fill="none" stroke="#e5e7eb" stroke-width="0.04" />
+    </pattern>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+    <marker id="arrow-orange2" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#ea580c" />
+    </marker>
+  </defs>
+
+  <g transform="translate(60, 320) scale(70, -70)">
+    <rect x="-0.8" y="-0.8" width="6.5" height="5.5" fill="url(#grid2)" />
+    
+    <!-- 坐标轴 -->
+    <line x1="-0.5" y1="0" x2="5.5" y2="0" stroke="#cbd5e1" stroke-width="0.04" />
+    <line x1="0" y1="-0.5" x2="0" y2="4.5" stroke="#cbd5e1" stroke-width="0.04" />
+
+    <!-- a2 原始向量 -->
+    <line x1="0" y1="0" x2="3" y2="3" stroke="#ea580c" stroke-width="0.05" stroke-dasharray="0.15,0.1" marker-end="url(#arrow-orange2)" />
+
+    <!-- 投影向量: 3 q1 -->
+    <line x1="0" y1="0" x2="3" y2="0" stroke="#64748b" stroke-width="0.08" marker-end="url(#arrow-gray)" />
+    
+    <!-- 垂直分量: 3 q2 -->
+    <line x1="3" y1="0" x2="3" y2="3" stroke="#64748b" stroke-width="0.06" stroke-dasharray="0.1,0.1" />
+    <line x1="0" y1="0" x2="0" y2="3" stroke="#64748b" stroke-width="0.08" marker-end="url(#arrow-gray)" />
+
+    <!-- 单位正交向量 q1, q2 -->
+    <line x1="0" y1="0" x2="1" y2="0" stroke="#16a34a" stroke-width="0.1" marker-end="url(#arrow-green)" />
+    <line x1="0" y1="0" x2="0" y2="1" stroke="#16a34a" stroke-width="0.1" marker-end="url(#arrow-green)" />
+
+    <!-- 直角符号 -->
+    <path d="M 0.3 0 L 0.3 0.3 L 0 0.3" fill="none" stroke="#16a34a" stroke-width="0.04" />
+
+    <!-- 文字标注 -->
+    <g transform="translate(0.9, -0.35) scale(1, -1)">
+      <text font-size="0.28" fill="#16a34a" font-weight="bold">q₁</text>
+    </g>
+    <g transform="translate(-0.45, 1) scale(1, -1)">
+      <text font-size="0.28" fill="#16a34a" font-weight="bold">q₂</text>
+    </g>
+    <g transform="translate(2.2, -0.35) scale(1, -1)">
+      <text font-size="0.24" fill="#64748b">投影分量 (3q₁)</text>
+    </g>
+    <g transform="translate(-1.4, 2.7) scale(1, -1)">
+      <text font-size="0.24" fill="#64748b">正交分量 (3q₂)</text>
+    </g>
+  </g>
+</svg>

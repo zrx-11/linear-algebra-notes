@@ -1,0 +1,21 @@
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  <line x1="80" y1="180" x2="430" y2="180" stroke="#333" stroke-width="2" marker-end="url(#arrow2)"/>
+  <line x1="250" y1="310" x2="250" y2="55" stroke="#333" stroke-width="2" marker-end="url(#arrow2)"/>
+  <text x="410" y="205" font-size="14" fill="#333">x_c</text>
+  <text x="225" y="60" font-size="14" fill="#333">y_c</text>
+  <circle cx="130" cy="292" r="5" fill="#2b6cb0"/>
+  <circle cx="170" cy="256" r="5" fill="#2b6cb0"/>
+  <circle cx="210" cy="224" r="5" fill="#2b6cb0"/>
+  <circle cx="250" cy="176" r="5" fill="#2b6cb0"/>
+  <circle cx="290" cy="140" r="5" fill="#2b6cb0"/>
+  <circle cx="330" cy="100" r="5" fill="#2b6cb0"/>
+  <circle cx="370" cy="72" r="5" fill="#2b6cb0"/>
+  <circle cx="250" cy="180" r="6" fill="#e53e3e"/>
+  <text x="258" y="174" font-size="14" fill="#e53e3e">原点</text>
+  <text x="305" y="250" font-size="14" fill="#666">中心化后，均值在原点</text>
+</svg>

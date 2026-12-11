@@ -1,0 +1,48 @@
+<svg viewBox="0 0 600 340" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrC" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+    <marker id="arrC2" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2e8b57"/>
+    </marker>
+    <marker id="arrC3" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+
+  <!-- ===== 左侧：输入平面 ===== -->
+  <line x1="50" y1="170" x2="200" y2="170" stroke="#bbb" stroke-width="1.1" marker-end="url(#arrC)"/>
+  <line x1="120" y1="245" x2="120" y2="105" stroke="#bbb" stroke-width="1.1" marker-end="url(#arrC)"/>
+  <circle cx="120" cy="170" r="50" fill="none" stroke="#4a90d9" stroke-width="1.5" stroke-dasharray="5 4"/>
+
+  <!-- v1, v2 -->
+  <line x1="120" y1="170" x2="155" y2="135" stroke="#2e8b57" stroke-width="2.2" marker-end="url(#arrC2)"/>
+  <line x1="120" y1="170" x2="155" y2="205" stroke="#2e8b57" stroke-width="2.2" marker-end="url(#arrC2)"/>
+
+  <text x="158" y="129" font-size="13" fill="#2e8b57" font-style="italic">v₁</text>
+  <text x="158" y="215" font-size="13" fill="#2e8b57" font-style="italic">v₂</text>
+  <text x="120" y="262" font-size="12" fill="#666" text-anchor="middle">输入平面</text>
+
+  <!-- 中间的 A -->
+  <line x1="215" y1="170" x2="295" y2="170" stroke="#333" stroke-width="1.8" marker-end="url(#arrC)"/>
+  <text x="255" y="160" font-size="15" fill="#333" text-anchor="middle" font-style="italic">A</text>
+
+  <!-- ===== 右侧：输出平面 ===== -->
+  <line x1="350" y1="170" x2="515" y2="170" stroke="#bbb" stroke-width="1.1" marker-end="url(#arrC)"/>
+  <line x1="420" y1="292" x2="420" y2="48" stroke="#bbb" stroke-width="1.1" marker-end="url(#arrC)"/>
+
+  <!-- 椭圆 -->
+  <ellipse cx="420" cy="170" rx="120.7" ry="40.2" transform="rotate(-71.57 420 170)"
+           fill="rgba(192,57,43,0.08)" stroke="#c0392b" stroke-width="1.7"/>
+
+  <!-- sigma1 u1 -->
+  <line x1="420" y1="170" x2="452" y2="75" stroke="#c0392b" stroke-width="2.2" marker-end="url(#arrC3)"/>
+  <text x="458" y="72" font-size="13" fill="#c0392b" font-style="italic">σ₁u₁</text>
+
+  <!-- sigma2 u2 -->
+  <line x1="420" y1="170" x2="486" y2="192" stroke="#c0392b" stroke-width="2.2" marker-end="url(#arrC3)"/>
+  <text x="470" y="212" font-size="13" fill="#c0392b" font-style="italic">σ₂u₂</text>
+
+  <text x="420" y="322" font-size="12" fill="#666" text-anchor="middle">输出平面</text>
+</svg>

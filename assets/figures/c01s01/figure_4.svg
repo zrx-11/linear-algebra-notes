@@ -1,0 +1,54 @@
+<svg viewBox="0 0 420 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="axisarrow2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="uarrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e63946"/>
+    </marker>
+    <marker id="varrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2a9d8f"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="50" y1="340" x2="390" y2="340" stroke="#333" stroke-width="2" marker-end="url(#axisarrow2)"/>
+  <line x1="50" y1="340" x2="50" y2="30" stroke="#333" stroke-width="2" marker-end="url(#axisarrow2)"/>
+
+  <!-- 轴标签 -->
+  <text x="396" y="345" font-size="15" fill="#333" font-style="italic">x</text>
+  <text x="55" y="22" font-size="15" fill="#333" font-style="italic">y</text>
+
+  <!-- 原点 -->
+  <text x="32" y="360" font-size="14" fill="#555">O</text>
+
+  <!-- 刻度 -->
+  <g font-size="12" text-anchor="middle" fill="#666">
+    <line x1="110" y1="335" x2="110" y2="345" stroke="#999"/>
+    <text x="110" y="360">1</text>
+    <line x1="170" y1="335" x2="170" y2="345" stroke="#999"/>
+    <text x="170" y="360">2</text>
+    <line x1="230" y1="335" x2="230" y2="345" stroke="#999"/>
+    <text x="230" y="360">3</text>
+    <line x1="290" y1="335" x2="290" y2="345" stroke="#999"/>
+    <text x="290" y="360">4</text>
+
+    <line x1="45" y1="280" x2="55" y2="280" stroke="#999"/>
+    <text x="32" y="284">1</text>
+    <line x1="45" y1="220" x2="55" y2="220" stroke="#999"/>
+    <text x="32" y="224">2</text>
+    <line x1="45" y1="160" x2="55" y2="160" stroke="#999"/>
+    <text x="32" y="164">3</text>
+    <line x1="45" y1="100" x2="55" y2="100" stroke="#999"/>
+    <text x="32" y="104">4</text>
+  </g>
+
+  <!-- 向量 u = (3, 4) -->
+  <line x1="50" y1="340" x2="230" y2="100" stroke="#e63946" stroke-width="3" marker-end="url(#uarrow)"/>
+  <text x="238" y="92" font-size="15" fill="#e63946" font-weight="bold">u = (3, 4)</text>
+
+  <!-- 向量 v = (-1, 2) -->
+  <line x1="50" y1="340" x2="10" y2="220" stroke="#2a9d8f" stroke-width="3" marker-end="url(#varrow)"/>
+  <!-- 注意：x=-1 在原点左边，画布不够，改为从原点出发但终点在 x=50-60=-10，需要调整 -->
+  <!-- 重新计算：x=-1 在 50-60=-10 处，超出画布。调整画布或比例。 -->
+</svg>

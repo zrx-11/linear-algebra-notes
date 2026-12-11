@@ -1,0 +1,58 @@
+<svg viewBox="0 0 540 250" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <text x="112" y="30" text-anchor="middle" font-size="14" font-weight="bold">对角矩阵</text>
+  <rect x="60" y="45" width="105" height="105" fill="none" stroke="#333" stroke-width="2"/>
+  <line x1="95" y1="45" x2="95" y2="150" stroke="#333" stroke-width="1"/>
+  <line x1="130" y1="45" x2="130" y2="150" stroke="#333" stroke-width="1"/>
+  <line x1="60" y1="80" x2="165" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="60" y1="115" x2="165" y2="115" stroke="#333" stroke-width="1"/>
+
+  <text x="77" y="70" text-anchor="middle" font-size="16" font-weight="bold" fill="#c0392b">3</text>
+  <text x="112" y="70" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="147" y="70" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="77" y="105" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="112" y="105" text-anchor="middle" font-size="16" font-weight="bold" fill="#c0392b">5</text>
+  <text x="147" y="105" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="77" y="140" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="112" y="140" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="147" y="140" text-anchor="middle" font-size="16" font-weight="bold" fill="#c0392b">2</text>
+
+  <text x="112" y="180" text-anchor="middle" font-size="12" fill="#555">非零只在主对角线</text>
+
+  <text x="272" y="30" text-anchor="middle" font-size="14" font-weight="bold">单位矩阵</text>
+  <rect x="220" y="45" width="105" height="105" fill="none" stroke="#333" stroke-width="2"/>
+  <line x1="255" y1="45" x2="255" y2="150" stroke="#333" stroke-width="1"/>
+  <line x1="290" y1="45" x2="290" y2="150" stroke="#333" stroke-width="1"/>
+  <line x1="220" y1="80" x2="325" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="220" y1="115" x2="325" y2="115" stroke="#333" stroke-width="1"/>
+
+  <text x="237" y="70" text-anchor="middle" font-size="16" font-weight="bold" fill="#2980b9">1</text>
+  <text x="272" y="70" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="307" y="70" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="237" y="105" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="272" y="105" text-anchor="middle" font-size="16" font-weight="bold" fill="#2980b9">1</text>
+  <text x="307" y="105" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="237" y="140" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="272" y="140" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="307" y="140" text-anchor="middle" font-size="16" font-weight="bold" fill="#2980b9">1</text>
+
+  <text x="272" y="180" text-anchor="middle" font-size="12" fill="#555">对角线上全是 1</text>
+
+  <text x="432" y="30" text-anchor="middle" font-size="14" font-weight="bold">零矩阵</text>
+  <rect x="380" y="45" width="105" height="105" fill="none" stroke="#333" stroke-width="2"/>
+  <line x1="415" y1="45" x2="415" y2="150" stroke="#333" stroke-width="1"/>
+  <line x1="450" y1="45" x2="450" y2="150" stroke="#333" stroke-width="1"/>
+  <line x1="380" y1="80" x2="485" y2="80" stroke="#333" stroke-width="1"/>
+  <line x1="380" y1="115" x2="485" y2="115" stroke="#333" stroke-width="1"/>
+
+  <text x="397" y="70" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="432" y="70" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="467" y="70" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="397" y="105" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="432" y="105" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="467" y="105" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="397" y="140" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="432" y="140" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+  <text x="467" y="140" text-anchor="middle" font-size="16" fill="#aaa">0</text>
+
+  <text x="432" y="180" text-anchor="middle" font-size="12" fill="#555">所有元素为 0</text>
+</svg>

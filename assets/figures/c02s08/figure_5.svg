@@ -1,0 +1,33 @@
+<svg viewBox="0 0 520 290" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <!-- 左图：标准基 -->
+  <line x1="20" y1="230" x2="200" y2="230" stroke="#aaa" stroke-width="1"/>
+  <line x1="90" y1="110" x2="90" y2="260" stroke="#aaa" stroke-width="1"/>
+  <line x1="90" y1="230" x2="130" y2="230" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="90" y1="230" x2="90" y2="190" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="132" y="245" font-size="12" fill="#777">e₁</text>
+  <text x="78" y="188" font-size="12" fill="#777">e₂</text>
+  <line x1="90" y1="230" x2="168" y2="230" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="170,230 160,226 160,234" fill="#c0392b"/>
+  <line x1="90" y1="230" x2="90" y2="192" stroke="#1e8449" stroke-width="2.5"/>
+  <polygon points="90,190 86,200 94,200" fill="#1e8449"/>
+  <text x="90" y="135" text-anchor="middle" font-size="13" fill="#333">标准基下</text>
+  <text x="90" y="155" text-anchor="middle" font-size="13" fill="#333">A = [[2, 0], [0, 1]]</text>
+  <text x="90" y="175" text-anchor="middle" font-size="13" fill="#c0392b">tr = 3</text>
+
+  <!-- 右图：斜基 -->
+  <line x1="270" y1="230" x2="500" y2="230" stroke="#aaa" stroke-width="1"/>
+  <line x1="320" y1="110" x2="320" y2="260" stroke="#aaa" stroke-width="1"/>
+  <line x1="320" y1="230" x2="360" y2="230" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="320" y1="230" x2="360" y2="190" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="363" y="245" font-size="12" fill="#777">v₁</text>
+  <text x="340" y="185" font-size="12" fill="#777">v₂</text>
+  <line x1="320" y1="230" x2="408" y2="230" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="410,230 400,226 400,234" fill="#c0392b"/>
+  <line x1="320" y1="230" x2="408" y2="190" stroke="#1e8449" stroke-width="2.5"/>
+  <polygon points="410,188 399,190 403,197" fill="#1e8449"/>
+  <line x1="360" y1="190" x2="408" y2="190" stroke="#1e8449" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="360" y1="230" x2="408" y2="190" stroke="#1e8449" stroke-width="1" stroke-dasharray="3,3"/>
+  <text x="370" y="135" text-anchor="middle" font-size="13" fill="#333">基 {v₁, v₂} 下</text>
+  <text x="370" y="155" text-anchor="middle" font-size="13" fill="#333">B = [[2, 1], [0, 1]]</text>
+  <text x="370" y="175" text-anchor="middle" font-size="13" fill="#c0392b">tr = 3</text>
+</svg>

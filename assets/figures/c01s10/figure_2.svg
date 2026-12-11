@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="fig2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1e8449"/>
+    </marker>
+  </defs>
+  <rect width="520" height="380" fill="#ffffff"/>
+  <line x1="100" y1="200" x2="440" y2="200" stroke="#c8c8c8" stroke-width="1.5"/>
+  <line x1="260" y1="340" x2="260" y2="60" stroke="#c8c8c8" stroke-width="1.5"/>
+  <circle cx="260" cy="200" r="100" fill="none" stroke="#1e8449" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="260" y1="200" x2="346.6" y2="150" stroke="#1e8449" stroke-width="3" marker-end="url(#fig2a)"/>
+  <line x1="260" y1="200" x2="173.4" y2="150" stroke="#1e8449" stroke-width="3" marker-end="url(#fig2a)"/>
+  <line x1="260" y1="200" x2="260" y2="100" stroke="#1e8449" stroke-width="3" marker-end="url(#fig2a)"/>
+  <circle cx="260" cy="200" r="3.5" fill="#333"/>
+  <text x="300" y="185" font-size="15" fill="#1e8449">1</text>
+  <text x="205" y="185" font-size="15" fill="#1e8449">1</text>
+  <text x="270" y="150" font-size="15" fill="#1e8449">1</text>
+  <text x="360" y="255" font-size="15" fill="#555">单位圆：圆上每个向量长度都是 1</text>
+</svg>

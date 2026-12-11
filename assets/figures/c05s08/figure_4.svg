@@ -1,0 +1,27 @@
+<svg viewBox="-2 -1.5 4 3" width="460" height="340" xmlns="http://www.w3.org/2000/svg">
+  <!-- 三维坐标轴 (斜二测透视投影) -->
+  <!-- X 轴向左下: dx=-0.7, dy=0.5 -->
+  <!-- Y 轴向右: dx=1.0, dy=0 -->
+  <!-- Z 轴向上: dx=0, dy=-1.0 -->
+  
+  <!-- 轴线 -->
+  <line x1="0" y1="0" x2="-1.2" y2="0.85" stroke="#94a3b8" stroke-width="0.02" />
+  <line x1="0" y1="0" x2="1.5" y2="0" stroke="#94a3b8" stroke-width="0.02" />
+  <line x1="0" y1="0" x2="0" y2="-1.3" stroke="#94a3b8" stroke-width="0.025" />
+  <text x="-1.35" y="0.95" font-size="0.12" fill="#64748b" font-family="sans-serif">x</text>
+  <text x="1.55" y="0.05" font-size="0.12" fill="#64748b" font-family="sans-serif">y</text>
+  <text x="0.05" y="-1.3" font-size="0.12" fill="#ef4444" font-weight="bold" font-family="sans-serif">z 轴 (固定旋转轴)</text>
+
+  <!-- xy 平面旋转圆环 (透视椭圆) -->
+  <ellipse cx="0" cy="0.25" rx="1.1" ry="0.45" fill="none" stroke="#38bdf8" stroke-width="0.02" stroke-dasharray="0.05,0.05" />
+
+  <!-- 旋转箭头 -->
+  <path d="M 0.9 0.15 A 1.1 0.45 0 0 1 -0.5 0.65" fill="none" stroke="#0284c7" stroke-width="0.035" />
+  <polygon points="-0.5,0.65 -0.38,0.69 -0.42,0.58" fill="#0284c7" />
+  <text x="0.6" y="0.6" font-size="0.12" fill="#0284c7" font-weight="bold" font-family="sans-serif">xy 平面发生旋转</text>
+
+  <!-- 固定不变的 z 轴基向量 -->
+  <line x1="0" y1="0" x2="0" y2="-0.8" stroke="#ef4444" stroke-width="0.04" />
+  <polygon points="0,-0.8 -0.04,-0.72 0.04,-0.72" fill="#ef4444" />
+  <text x="0.08" y="-0.4" font-size="0.11" fill="#ef4444" font-family="sans-serif">T(e₃) = e₃</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="100%">
+  <rect width="560" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow-red" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#E45756"/>
+    </marker>
+  </defs>
+
+  <text x="280" y="36" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#222">长度 2 的走法：1 → 2 → 3</text>
+
+  <line x1="100" y1="110" x2="220" y2="110" stroke="#555" stroke-width="4"/>
+  <line x1="220" y1="110" x2="340" y2="110" stroke="#555" stroke-width="4"/>
+  <line x1="340" y1="110" x2="460" y2="110" stroke="#555" stroke-width="4"/>
+
+  <line x1="120" y1="85" x2="198" y2="85" stroke="#E45756" stroke-width="3" marker-end="url(#arrow-red)"/>
+  <line x1="242" y1="85" x2="318" y2="85" stroke="#E45756" stroke-width="3" marker-end="url(#arrow-red)"/>
+
+  <circle cx="100" cy="110" r="22" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <circle cx="220" cy="110" r="22" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <circle cx="340" cy="110" r="22" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <circle cx="460" cy="110" r="22" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+
+  <text x="100" y="116" text-anchor="middle" fill="#ffffff" font-size="18" font-family="sans-serif">1</text>
+  <text x="220" y="116" text-anchor="middle" fill="#ffffff" font-size="18" font-family="sans-serif">2</text>
+  <text x="340" y="116" text-anchor="middle" fill="#ffffff" font-size="18" font-family="sans-serif">3</text>
+  <text x="460" y="116" text-anchor="middle" fill="#ffffff" font-size="18" font-family="sans-serif">4</text>
+
+  <text x="280" y="175" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#E45756">只有这一条：中间必须经过节点 2</text>
+  <text x="280" y="200" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#444">所以 (A²)₁₃ = 1</text>
+</svg>

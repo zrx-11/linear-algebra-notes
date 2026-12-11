@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="100%" height="100%">
+  <rect width="640" height="260" fill="#f8fafc" rx="12" />
+  
+  <g transform="translate(60, 200)">
+    <!-- 坐标轴 -->
+    <line x1="0" y1="0" x2="520" y2="0" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="0" y1="0" x2="0" y2="-170" stroke="#94a3b8" stroke-width="1.5" />
+
+    <!-- 原始正方形: (0,0)-(40,0)-(40,-40)-(0,-40) -->
+    <polygon points="0,0 50,0 50,-50 0,-50" fill="#94a3b8" fill-opacity="0.2" stroke="#64748b" stroke-width="1.5" />
+    <text x="12" y="-22" font-size="12" fill="#64748b" font-family="sans-serif">k = 0</text>
+
+    <!-- 剪切第1次: D*正方形, 顶点 (0,0)-(50,0)-(100,-50)-(50,-50) -->
+    <polygon points="0,0 50,0 100,-50 50,-50" fill="#38bdf8" fill-opacity="0.2" stroke="#0284c7" stroke-width="1.5" />
+    <text x="65" y="-22" font-size="12" fill="#0284c7" font-family="sans-serif">k = 1</text>
+
+    <!-- 剪切第k次: 顶点 (0,0)-(50,0)-(50 + 50*k, -50)-(50*k, -50) -->
+    <polygon points="0,0 50,0 250,-50 200,-50" fill="#fb7185" fill-opacity="0.2" stroke="#e11d48" stroke-width="1.5" />
+    <text x="150" y="-22" font-size="12" fill="#e11d48" font-family="sans-serif">k = 4 (持续沿水平方向拉伸)</text>
+
+    <!-- 箭头示意水平位移增长 -->
+    <line x1="50" y1="-70" x2="250" y2="-70" stroke="#e11d48" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="110" y="-80" font-size="12" fill="#e11d48" font-family="sans-serif">偏移量以 k 线性增长</text>
+  </g>
+</svg>

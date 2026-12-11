@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" font-family="sans-serif" font-size="13">
+  <defs>
+    <marker id="arrB" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+    <marker id="arrC" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+  <!-- 坐标轴 -->
+  <line x1="40" y1="200" x2="460" y2="200" stroke="#333" stroke-width="1.2" marker-end="url(#arrB)"/>
+  <line x1="210" y1="350" x2="210" y2="30" stroke="#333" stroke-width="1.2" marker-end="url(#arrB)"/>
+  <text x="442" y="220" fill="#333">身高（中心化）</text>
+  <text x="180" y="42" fill="#333">体重（中心化）</text>
+
+  <!-- 数据点：px=210+8X, py=200-8Y -->
+  <g fill="#3b6ea5">
+    <circle cx="338" cy="88" r="3"/><circle cx="322" cy="104" r="3"/><circle cx="306" cy="112" r="3"/>
+    <circle cx="290" cy="128" r="3"/><circle cx="274" cy="144" r="3"/><circle cx="258" cy="160" r="3"/>
+    <circle cx="242" cy="176" r="3"/><circle cx="226" cy="184" r="3"/><circle cx="210" cy="200" r="3"/>
+    <circle cx="194" cy="208" r="3"/><circle cx="178" cy="224" r="3"/><circle cx="162" cy="240" r="3"/>
+    <circle cx="146" cy="256" r="3"/><circle cx="130" cy="272" r="3"/><circle cx="114" cy="280" r="3"/>
+    <circle cx="98" cy="296" r="3"/><circle cx="82" cy="312" r="3"/><circle cx="346" cy="96" r="3"/>
+    <circle cx="314" cy="88" r="3"/><circle cx="298" cy="136" r="3"/><circle cx="282" cy="120" r="3"/>
+    <circle cx="266" cy="168" r="3"/><circle cx="250" cy="152" r="3"/><circle cx="234" cy="192" r="3"/>
+    <circle cx="218" cy="200" r="3"/><circle cx="202" cy="184" r="3"/><circle cx="186" cy="232" r="3"/>
+    <circle cx="170" cy="216" r="3"/><circle cx="154" cy="248" r="3"/><circle cx="138" cy="280" r="3"/>
+    <circle cx="122" cy="264" r="3"/><circle cx="106" cy="312" r="3"/><circle cx="90" cy="288" r="3"/>
+    <circle cx="330" cy="80" r="3"/><circle cx="290" cy="104" r="3"/><circle cx="258" cy="136" r="3"/>
+    <circle cx="226" cy="168" r="3"/><circle cx="194" cy="216" r="3"/><circle cx="162" cy="280" r="3"/>
+    <circle cx="130" cy="312" r="3"/><circle cx="98" cy="320" r="3"/>
+  </g>
+
+  <!-- 第一主成分方向 -->
+  <line x1="210" y1="200" x2="288" y2="122" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arrC)"/>
+  <text x="292" y="118" fill="#c0392b">v₁（方差 190）</text>
+
+  <!-- 第二主成分方向 -->
+  <line x1="210" y1="200" x2="228" y2="218" stroke="#e67e22" stroke-width="2.5" marker-end="url(#arrC)"/>
+  <text x="234" y="238" fill="#e67e22">v₂（方差 10）</text>
+</svg>

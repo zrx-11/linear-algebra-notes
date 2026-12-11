@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 560 410">
+  <defs>
+    <marker id="c1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#2563eb"/></marker>
+    <marker id="c2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#15966b"/></marker>
+    <marker id="c3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#dc8a22"/></marker>
+  </defs>
+  <rect width="560" height="410" fill="white"/>
+  <polygon points="220,320 185,285 95,190 130,225" fill="#8bb7df" fill-opacity="0.35" stroke="#5791c4" stroke-width="1.5"/>
+  <g stroke="#555" stroke-width="2" fill="none">
+    <path d="M130 330 L340 330" marker-end="url(#c3)"/>
+    <path d="M130 330 L245 255"/>
+    <path d="M130 330 L130 55" marker-end="url(#c3)"/>
+  </g>
+  <g font-size="15" fill="#444">
+    <text x="347" y="335">x</text>
+    <text x="248" y="251">y</text>
+    <text x="140" y="53">z</text>
+    <text x="110" y="348">O</text>
+  </g>
+  <g stroke="#999" stroke-dasharray="5 5" fill="none">
+    <path d="M130 330 L220 330"/>
+    <path d="M130 330 L185 285"/>
+    <path d="M130 330 L130 235"/>
+  </g>
+  <circle cx="220" cy="330" r="5" fill="#dc8a22"/>
+  <text x="225" y="350" font-size="14" fill="#dc8a22">xₚ = (1,0,0)</text>
+  <path d="M220 320 L185 285" stroke="#2563eb" stroke-width="3" marker-end="url(#c1)" fill="none"/>
+  <path d="M220 320 L130 225" stroke="#15966b" stroke-width="3" marker-end="url(#c2)" fill="none"/>
+  <g font-size="13">
+    <text x="182" y="275" fill="#2563eb">v₁</text>
+    <text x="140" y="210" fill="#15966b">v₂</text>
+    <text x="280" y="150" fill="#477fae" font-weight="bold">x + y + z = 1</text>
+    <text x="280" y="172" fill="#477fae">二维仿射平面</text>
+  </g>
+  <text x="25" y="395" font-size="12" fill="#666">示意图：三维空间中的平面及其两个独立方向（透视投影）</text>
+</svg>

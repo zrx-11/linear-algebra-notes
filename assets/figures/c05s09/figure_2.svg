@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" width="100%" height="100%">
+  <rect width="760" height="220" fill="#f8fafc" rx="8" />
+
+  <!-- 秩 3: 充满体 -->
+  <g transform="translate(10, 15)">
+    <rect width="165" height="190" fill="#ffffff" stroke="#cbd5e1" rx="6" />
+    <text x="82" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">秩 = 3 (满秩)</text>
+    <!-- 立方体几何 -->
+    <polygon points="50,140 100,140 125,105 75,105" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5" />
+    <polygon points="50,140 75,105 75,65 50,100" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.5" />
+    <polygon points="50,100 75,65 125,65 100,100" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5" />
+    <text x="82" y="168" font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">像空间是整个三维体</text>
+    <text x="82" y="184" font-family="sans-serif" font-size="11" fill="#64748b" text-anchor="middle">无任何方向塌缩</text>
+  </g>
+
+  <!-- 秩 2: 压成面 -->
+  <g transform="translate(195, 15)">
+    <rect width="165" height="190" fill="#ffffff" stroke="#cbd5e1" rx="6" />
+    <text x="82" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">秩 = 2</text>
+    <!-- 平面几何 -->
+    <polygon points="30,135 120,135 145,85 55,85" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5" />
+    <line x1="88" y1="110" x2="60" y2="125" stroke="#15803d" stroke-width="2" marker-end="url(#arrow-green)" />
+    <line x1="88" y1="110" x2="130" y2="100" stroke="#15803d" stroke-width="2" marker-end="url(#arrow-green)" />
+    <text x="82" y="168" font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">像空间是一张平面</text>
+    <text x="82" y="184" font-family="sans-serif" font-size="11" fill="#64748b" text-anchor="middle">丢失 1 个独立方向</text>
+  </g>
+
+  <!-- 秩 1: 压成线 -->
+  <g transform="translate(380, 15)">
+    <rect width="165" height="190" fill="#ffffff" stroke="#cbd5e1" rx="6" />
+    <text x="82" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">秩 = 1</text>
+    <!-- 直线几何 -->
+    <line x1="30" y1="145" x2="135" y2="70" stroke="#f59e0b" stroke-width="2.5" />
+    <circle cx="82" cy="107" r="3.5" fill="#b45309" />
+    <text x="82" y="168" font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">像空间是一条直线</text>
+    <text x="82" y="184" font-family="sans-serif" font-size="11" fill="#64748b" text-anchor="middle">丢失 2 个独立方向</text>
+  </g>
+
+  <!-- 秩 0: 压成点 -->
+  <g transform="translate(565, 15)">
+    <rect width="165" height="190" fill="#ffffff" stroke="#cbd5e1" rx="6" />
+    <text x="82" y="28" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0f172a" text-anchor="middle">秩 = 0</text>
+    <!-- 点几何 -->
+    <circle cx="82" cy="107" r="5" fill="#ef4444" />
+    <text x="82" y="125" font-family="sans-serif" font-size="12" fill="#dc2626" text-anchor="middle">原点 O</text>
+    <text x="82" y="168" font-family="sans-serif" font-size="12" fill="#475569" text-anchor="middle">像空间仅含原点</text>
+    <text x="82" y="184" font-family="sans-serif" font-size="11" fill="#64748b" text-anchor="middle">所有 3 个方向全坍缩</text>
+  </g>
+</svg>

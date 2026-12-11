@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <line x1="380" y1="210" x2="160" y2="90" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="380" y1="210" x2="600" y2="90" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="380" y1="210" x2="160" y2="330" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="380" y1="210" x2="600" y2="330" stroke="#94a3b8" stroke-width="2"/>
+
+  <circle cx="380" cy="210" r="72" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text x="380" y="204" text-anchor="middle" font-family="sans-serif" font-size="17" fill="#1e3a8a">线性代数核心</text>
+  <text x="380" y="228" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#1e3a8a">向量 · 矩阵 · 变换 · 投影</text>
+
+  <rect x="55" y="50" width="210" height="80" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="160" y="78" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#92400e">数值线性代数</text>
+  <text x="160" y="102" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#92400e">浮点误差 · 主元 · QR/SVD 稳定性</text>
+
+  <rect x="495" y="50" width="210" height="80" rx="12" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="600" y="78" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#5b21b6">抽象线性代数</text>
+  <text x="600" y="102" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#5b21b6">函数作为向量 · 对偶 · 张量</text>
+
+  <rect x="55" y="290" width="210" height="80" rx="12" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="160" y="318" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#166534">数据与机器学习</text>
+  <text x="160" y="342" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#166534">协方差 · PCA · 回归 · 神经网络</text>
+
+  <rect x="495" y="290" width="210" height="80" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+  <text x="600" y="318" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#991b1b">科学与工程</text>
+  <text x="600" y="342" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#991b1b">量子态 · 控制 · 图形 · 机器人</text>
+</svg>

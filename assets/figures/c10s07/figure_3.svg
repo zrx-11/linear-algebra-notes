@@ -1,0 +1,34 @@
+<svg width="760" height="420" viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="mq" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="mp" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#2563eb"/>
+    </marker>
+  </defs>
+
+  <line x1="80" y1="330" x2="700" y2="330" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="140" y1="360" x2="140" y2="100" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <!-- q 向量 -->
+  <line x1="140" y1="330" x2="620" y2="330" stroke="#dc2626" stroke-width="3" marker-end="url(#mq)"/>
+  <text x="628" y="336" font-size="16" fill="#dc2626" font-weight="bold">q</text>
+
+  <!-- p 向量 -->
+  <line x1="140" y1="330" x2="430" y2="140" stroke="#2563eb" stroke-width="3" marker-end="url(#mp)"/>
+  <text x="420" y="128" font-size="16" fill="#2563eb" font-weight="bold">p</text>
+
+  <!-- 投影垂线 -->
+  <line x1="430" y1="140" x2="430" y2="330" stroke="#64748b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="430" y="312" width="18" height="18" fill="none" stroke="#64748b" stroke-width="1.2"/>
+  <circle cx="430" cy="330" r="4" fill="#64748b"/>
+  <text x="430" y="352" font-size="13" fill="#475569" text-anchor="middle">p 在 q 上的投影</text>
+
+  <!-- 夹角弧 -->
+  <path d="M 200 330 A 60 60 0 0 0 190 297" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <text x="212" y="314" font-size="15" fill="#334155">θ</text>
+
+  <text x="150" y="390" font-size="15" fill="#1e293b">p · q = |p| |q| cos θ = （投影长度）× |q|</text>
+  <text x="150" y="412" font-size="13" fill="#64748b">夹角越小，点积越大；垂直时为 0；方向相反时为负。</text>
+</svg>

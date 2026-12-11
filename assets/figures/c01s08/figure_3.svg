@@ -1,0 +1,52 @@
+<svg viewBox="0 0 660 240" width="100%" style="max-width:760px;display:block;margin:12px auto;background:white" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="aBlue3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/>
+    </marker>
+    <marker id="aGreen3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/>
+    </marker>
+    <marker id="aOrange3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ea580c"/>
+    </marker>
+  </defs>
+
+  <!-- 面板 1：锐角 -->
+  <g>
+    <line x1="30" y1="190" x2="210" y2="190" stroke="#d1d5db" stroke-width="1.2"/>
+    <line x1="60" y1="190" x2="110" y2="190" stroke="#2563eb" stroke-width="2.8" marker-end="url(#aBlue3)"/>
+    <line x1="60" y1="190" x2="160" y2="115" stroke="#16a34a" stroke-width="2.8" marker-end="url(#aGreen3)"/>
+    <line x1="160" y1="115" x2="160" y2="190" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="60" y1="190" x2="160" y2="190" stroke="#ea580c" stroke-width="3.4" marker-end="url(#aOrange3)"/>
+    <text x="36" y="28" font-family="sans-serif" font-size="15" fill="#ea580c">锐角：标量投影 &gt; 0</text>
+    <text x="112" y="208" font-family="sans-serif" font-size="13" fill="#2563eb">v</text>
+    <text x="166" y="118" font-family="sans-serif" font-size="13" fill="#16a34a">u</text>
+    <text x="146" y="208" font-family="sans-serif" font-size="12" fill="#ea580c">投影</text>
+  </g>
+
+  <!-- 面板 2：钝角 -->
+  <g>
+    <line x1="230" y1="190" x2="430" y2="190" stroke="#d1d5db" stroke-width="1.2"/>
+    <line x1="280" y1="190" x2="330" y2="190" stroke="#2563eb" stroke-width="2.8" marker-end="url(#aBlue3)"/>
+    <line x1="280" y1="190" x2="230" y2="115" stroke="#16a34a" stroke-width="2.8" marker-end="url(#aGreen3)"/>
+    <line x1="230" y1="115" x2="230" y2="190" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <line x1="280" y1="190" x2="230" y2="190" stroke="#ea580c" stroke-width="3.4" marker-end="url(#aOrange3)"/>
+    <text x="244" y="28" font-family="sans-serif" font-size="15" fill="#ea580c">钝角：标量投影 &lt; 0</text>
+    <text x="334" y="208" font-family="sans-serif" font-size="13" fill="#2563eb">v</text>
+    <text x="206" y="118" font-family="sans-serif" font-size="13" fill="#16a34a">u</text>
+    <text x="214" y="208" font-family="sans-serif" font-size="12" fill="#ea580c">投影在反方向</text>
+  </g>
+
+  <!-- 面板 3：垂直 -->
+  <g>
+    <line x1="450" y1="190" x2="630" y2="190" stroke="#d1d5db" stroke-width="1.2"/>
+    <line x1="500" y1="190" x2="550" y2="190" stroke="#2563eb" stroke-width="2.8" marker-end="url(#aBlue3)"/>
+    <line x1="500" y1="190" x2="500" y2="115" stroke="#16a34a" stroke-width="2.8" marker-end="url(#aGreen3)"/>
+    <line x1="500" y1="115" x2="500" y2="190" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <circle cx="500" cy="190" r="4.5" fill="#ea580c"/>
+    <text x="462" y="28" font-family="sans-serif" font-size="15" fill="#ea580c">垂直：标量投影 = 0</text>
+    <text x="554" y="208" font-family="sans-serif" font-size="13" fill="#2563eb">v</text>
+    <text x="506" y="118" font-family="sans-serif" font-size="13" fill="#16a34a">u</text>
+    <text x="478" y="218" font-family="sans-serif" font-size="12" fill="#ea580c">投影缩成一点</text>
+  </g>
+</svg>

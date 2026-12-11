@@ -1,0 +1,22 @@
+<svg viewBox="0 0 400 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  <!-- 坐标轴 -->
+  <line x1="30" y1="220" x2="370" y2="220" stroke="#bbb" stroke-width="1.2" marker-end="url(#arrow2)"/>
+  <line x1="30" y1="220" x2="30" y2="30" stroke="#bbb" stroke-width="1.2" marker-end="url(#arrow2)"/>
+
+  <!-- 点 x 和 y -->
+  <line x1="30" y1="220" x2="240" y2="80" stroke="#1f77b4" stroke-width="2.5" marker-end="url(#arrow2)"/>
+  <text x="245" y="75" font-size="15" fill="#1f77b4">x</text>
+  <line x1="30" y1="220" x2="120" y2="110" stroke="#d62728" stroke-width="2.5" marker-end="url(#arrow2)"/>
+  <text x="125" y="105" font-size="15" fill="#d62728">y</text>
+
+  <!-- 差向量 x-y，从 y 指向 x -->
+  <line x1="120" y1="110" x2="240" y2="80" stroke="#2ca02c" stroke-width="2.5" stroke-dasharray="6,4" marker-end="url(#arrow2)"/>
+  <text x="165" y="85" font-size="14" fill="#2ca02c">x-y</text>
+
+  <text x="90" y="245" font-size="14" fill="#333">d(x,y) = ‖x-y‖ = √⟨x-y, x-y⟩</text>
+</svg>

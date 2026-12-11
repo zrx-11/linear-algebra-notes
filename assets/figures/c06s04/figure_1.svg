@@ -1,0 +1,65 @@
+<svg viewBox="-30 -30 460 260" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <!-- Grid lines -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#f0f0f0" stroke-width="1" />
+    </pattern>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e40af" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c" />
+    </marker>
+    <marker id="arrow-axis" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="420" height="220" fill="url(#grid)" />
+
+  <!-- Axes -->
+  <!-- Origin at (40, 180). Scale: 1 unit = 40px -->
+  <line x1="20" y1="180" x2="380" y2="180" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow-axis)" />
+  <line x1="40" y1="200" x2="40" y2="20" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow-axis)" />
+  <text x="385" y="184" fill="#64748b" font-size="12">x</text>
+  <text x="36" y="16" fill="#64748b" font-size="12">y</text>
+
+  <!-- Transformed Parallelogram: (0,0) -> (2,0) -> (5, 1.5) -> (3, 1.5) -->
+  <!-- Screen coords: (40,180) -> (120,180) -> (240,120) -> (160,120) -->
+  <polygon points="40,180 120,180 240,120 160,120" fill="#bfdbfe" fill-opacity="0.5" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 2" />
+
+  <!-- Unsheared Rectangle for comparison: (0,0) -> (2,0) -> (2, 1.5) -> (0, 1.5) -->
+  <!-- Screen coords: (40,180) -> (120,180) -> (120,120) -> (40,120) -->
+  <polygon points="40,180 120,180 120,120 40,120" fill="#fef08a" fill-opacity="0.3" stroke="#ca8a04" stroke-width="1.5" stroke-dasharray="2 2" />
+
+  <!-- Vectors -->
+  <!-- v1 = (2, 0) -> (120, 180) -->
+  <line x1="40" y1="180" x2="120" y2="180" stroke="#1e40af" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+  <!-- v2 = (3, 1.5) -> (160, 120) -->
+  <line x1="40" y1="180" x2="160" y2="120" stroke="#b91c1c" stroke-width="2.5" marker-end="url(#arrow-red)" />
+
+  <!-- Dimension indicators -->
+  <!-- Base = 2 units (80px) -->
+  <line x1="40" y1="195" x2="120" y2="195" stroke="#1e40af" stroke-width="1" />
+  <line x1="40" y1="190" x2="40" y2="200" stroke="#1e40af" stroke-width="1" />
+  <line x1="120" y1="190" x2="120" y2="200" stroke="#1e40af" stroke-width="1" />
+  <text x="70" y="210" fill="#1e40af" font-size="12" font-weight="bold">底边 b = 2</text>
+
+  <!-- Height = 1.5 units (60px) -->
+  <line x1="255" y1="180" x2="255" y2="120" stroke="#b91c1c" stroke-width="1" />
+  <line x1="250" y1="180" x2="260" y2="180" stroke="#b91c1c" stroke-width="1" />
+  <line x1="250" y1="120" x2="260" y2="120" stroke="#b91c1c" stroke-width="1" />
+  <line x1="160" y1="120" x2="255" y2="120" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 2" />
+  <line x1="120" y1="180" x2="255" y2="180" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 2" />
+  <text x="265" y="155" fill="#b91c1c" font-size="12" font-weight="bold">垂直高 h = 1.5</text>
+
+  <!-- Shear offset label -->
+  <line x1="40" y1="110" x2="160" y2="110" stroke="#64748b" stroke-width="1" />
+  <line x1="40" y1="105" x2="40" y2="115" stroke="#64748b" stroke-width="1" />
+  <line x1="160" y1="105" x2="160" y2="115" stroke="#64748b" stroke-width="1" />
+  <text x="85" y="102" fill="#64748b" font-size="11">水平偏移 k = 3</text>
+
+  <!-- Vector text labels -->
+  <text x="80" y="172" fill="#1e40af" font-size="11">v₁ = [2, 0]ᵀ</text>
+  <text x="110" y="140" fill="#b91c1c" font-size="11">v₂ = [3, 1.5]ᵀ</text>
+</svg>

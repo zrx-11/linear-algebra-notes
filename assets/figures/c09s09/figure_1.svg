@@ -1,0 +1,29 @@
+<svg width="520" height="280" viewBox="0 0 520 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <!-- 坐标轴 -->
+  <line x1="50" y1="230" x2="470" y2="230" stroke="#333" stroke-width="1.5" marker-end="url(#arrow1)"/>
+  <line x1="70" y1="250" x2="70" y2="30" stroke="#333" stroke-width="1.5" marker-end="url(#arrow1)"/>
+  <text x="475" y="235" font-size="14">x₁</text>
+  <text x="55" y="25" font-size="14">x₂</text>
+  <!-- 线1: x1+x2=2 -->
+  <line x1="70" y1="70" x2="270" y2="230" stroke="#1f77b4" stroke-width="2"/>
+  <text x="210" y="215" font-size="13" fill="#1f77b4">x₁+x₂=2</text>
+  <!-- 原线2: x1+1.0001x2=2，几乎重合，虚线 -->
+  <line x1="70" y1="70.3" x2="270.3" y2="230" stroke="#999" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="90" y="95" font-size="12" fill="#777">几乎重合的第二条线</text>
+  <!-- 扰动线2': x1+1.0001x2=2.0001 -->
+  <line x1="70" y1="69.9" x2="300" y2="230" stroke="#d62728" stroke-width="1.8"/>
+  <text x="305" y="225" font-size="12" fill="#d62728">扰动后的第二条线</text>
+  <!-- 交点 A 和 B -->
+  <circle cx="270" cy="230" r="4" fill="#1f77b4"/>
+  <text x="278" y="225" font-size="13" fill="#1f77b4">A=(2,0)</text>
+  <circle cx="220" cy="180" r="4" fill="#d62728"/>
+  <text x="228" y="175" font-size="13" fill="#d62728">B=(1,1)</text>
+  <!-- 箭头标注移动 -->
+  <path d="M262,218 Q240,200 228,185" stroke="#555" stroke-width="1.2" fill="none" stroke-dasharray="3,3"/>
+  <text x="235" y="205" font-size="12" fill="#555">解大幅跳动</text>
+</svg>

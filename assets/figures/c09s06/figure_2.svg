@@ -1,0 +1,33 @@
+<svg viewBox="0 0 520 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr2" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#999"/>
+    </marker>
+    <marker id="arr-r2" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#c33"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="80" y1="380" x2="470" y2="380" stroke="#999" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <line x1="200" y1="430" x2="200" y2="40" stroke="#999" stroke-width="1.5" marker-end="url(#arr2)"/>
+
+  <!-- 解线 x1 + x2 = 3 -->
+  <line x1="200" y1="140" x2="440" y2="380" stroke="#2a7" stroke-width="2.5" stroke-dasharray="8,5"/>
+
+  <!-- 原点 -->
+  <circle cx="200" cy="380" r="5" fill="#333"/>
+
+  <!-- 最小范数解 (1.5, 1.5) -->
+  <line x1="200" y1="380" x2="320" y2="260" stroke="#c33" stroke-width="2.5" marker-end="url(#arr-r2)"/>
+  <circle cx="320" cy="260" r="6" fill="#c33"/>
+
+  <!-- 直角标记 -->
+  <path d="M 326 266 L 320 271 L 314 266" fill="none" stroke="#666" stroke-width="1.5"/>
+
+  <!-- 标注 -->
+  <text x="330" y="255" font-size="14" fill="#c33" font-weight="bold">x = (1.5, 1.5)</text>
+  <text x="350" y="135" font-size="14" fill="#2a7">解空间 x₁+x₂=3</text>
+  <text x="210" y="400" font-size="12" fill="#333">原点</text>
+  <text x="235" y="320" font-size="13" fill="#c33">‖x‖ 最小</text>
+</svg>

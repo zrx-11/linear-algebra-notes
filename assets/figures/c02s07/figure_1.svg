@@ -1,0 +1,38 @@
+<svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="13">
+  <defs>
+    <marker id="f1-gray" markerWidth="9" markerHeight="9" refX="8" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#94a3b8"/></marker>
+    <marker id="f1-blue" markerWidth="9" markerHeight="9" refX="8" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#2563eb"/></marker>
+  </defs>
+
+  <g stroke="#eef2f7" stroke-width="1">
+    <line x1="120" y1="220" x2="400" y2="220"/>
+    <line x1="120" y1="180" x2="400" y2="180"/>
+    <line x1="120" y1="140" x2="400" y2="140"/>
+    <line x1="120" y1="100" x2="400" y2="100"/>
+    <line x1="120" y1="60"  x2="400" y2="60"/>
+    <line x1="160" y1="60" x2="160" y2="260"/>
+    <line x1="200" y1="60" x2="200" y2="260"/>
+    <line x1="240" y1="60" x2="240" y2="260"/>
+    <line x1="280" y1="60" x2="280" y2="260"/>
+    <line x1="320" y1="60" x2="320" y2="260"/>
+    <line x1="360" y1="60" x2="360" y2="260"/>
+  </g>
+
+  <line x1="60" y1="260" x2="405" y2="260" stroke="#cbd5e1" stroke-width="1.5" marker-end="url(#f1-gray)"/>
+  <line x1="120" y1="305" x2="120" y2="25" stroke="#cbd5e1" stroke-width="1.5" marker-end="url(#f1-gray)"/>
+  <text x="398" y="250" fill="#94a3b8" text-anchor="end">x</text>
+  <text x="130" y="34" fill="#94a3b8">y</text>
+
+  <rect x="120" y="220" width="40" height="40" fill="#e2e8f0" fill-opacity="0.6" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="120" y="140" width="80" height="120" fill="#dbeafe" fill-opacity="0.65" stroke="#2563eb" stroke-width="2"/>
+
+  <line x1="120" y1="260" x2="160" y2="260" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#f1-gray)"/>
+  <line x1="120" y1="260" x2="120" y2="220" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#f1-gray)"/>
+  <line x1="120" y1="260" x2="196" y2="260" stroke="#2563eb" stroke-width="2.5" marker-end="url(#f1-blue)"/>
+  <line x1="120" y1="260" x2="120" y2="144" stroke="#2563eb" stroke-width="2.5" marker-end="url(#f1-blue)"/>
+
+  <text x="132" y="278" fill="#94a3b8">e<tspan font-size="10" dy="3">1</tspan></text>
+  <text x="110" y="243" fill="#94a3b8" text-anchor="end">e<tspan font-size="10" dy="3">2</tspan></text>
+  <text x="166" y="281" fill="#2563eb">Ae<tspan font-size="10" dy="3">1</tspan></text>
+  <text x="112" y="172" fill="#2563eb" text-anchor="end">Ae<tspan font-size="10" dy="3">2</tspan></text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210">
+  <defs>
+    <marker id="m3r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d64545"/>
+    </marker>
+    <marker id="m3b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="400" height="210" fill="#ffffff"/>
+  <line x1="45" y1="155" x2="105" y2="155" stroke="#2f6fd0" stroke-width="3" marker-end="url(#m3b)"/>
+  <line x1="45" y1="155" x2="85" y2="85" stroke="#d64545" stroke-width="3" marker-end="url(#m3r)"/>
+  <circle cx="45" cy="155" r="3" fill="#333333"/>
+  <line x1="165" y1="155" x2="225" y2="155" stroke="#2f6fd0" stroke-width="3" marker-end="url(#m3b)"/>
+  <line x1="165" y1="155" x2="165" y2="85" stroke="#d64545" stroke-width="3" marker-end="url(#m3r)"/>
+  <circle cx="165" cy="155" r="3" fill="#333333"/>
+  <line x1="285" y1="155" x2="345" y2="155" stroke="#2f6fd0" stroke-width="3" marker-end="url(#m3b)"/>
+  <line x1="285" y1="155" x2="240" y2="85" stroke="#d64545" stroke-width="3" marker-end="url(#m3r)"/>
+  <circle cx="285" cy="155" r="3" fill="#333333"/>
+  <text x="45" y="185" font-size="15" fill="#333333" font-family="Georgia, serif" text-anchor="middle">锐角</text>
+  <text x="45" y="203" font-size="15" fill="#d64545" font-family="Georgia, serif" text-anchor="middle">u · v &gt; 0</text>
+  <text x="165" y="185" font-size="15" fill="#333333" font-family="Georgia, serif" text-anchor="middle">直角</text>
+  <text x="165" y="203" font-size="15" fill="#d64545" font-family="Georgia, serif" text-anchor="middle">u · v = 0</text>
+  <text x="285" y="185" font-size="15" fill="#333333" font-family="Georgia, serif" text-anchor="middle">钝角</text>
+  <text x="285" y="203" font-size="15" fill="#d64545" font-family="Georgia, serif" text-anchor="middle">u · v &lt; 0</text>
+</svg>

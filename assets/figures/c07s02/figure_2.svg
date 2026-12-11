@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 360" width="100%" height="360" style="background:#fafafa; border-radius:8px;">
+  <defs>
+    <marker id="arr-v1" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0288d1" />
+    </marker>
+    <marker id="arr-av1" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#01579b" />
+    </marker>
+    <marker id="arr-v2" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#e64a19" />
+    </marker>
+    <marker id="arr-av2" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#bf360c" />
+    </marker>
+    <marker id="arr-main-axis" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 2 L 6 5 L 0 8 z" fill="#bdbdbd" />
+    </marker>
+  </defs>
+
+  <!-- Origin at (240, 240), scale = 35 px per unit -->
+  <!-- Coordinate Grid Lines -->
+  <g stroke="#f0f0f0" stroke-width="1">
+    <line x1="30" y1="30" x2="620" y2="30" />
+    <line x1="30" y1="100" x2="620" y2="100" />
+    <line x1="30" y1="170" x2="620" y2="170" />
+    <line x1="30" y1="310" x2="620" y2="310" />
+  </g>
+
+  <!-- Coordinate Axes -->
+  <line x1="30" y1="240" x2="620" y2="240" stroke="#9e9e9e" stroke-width="1.5" marker-end="url(#arr-main-axis)" />
+  <line x1="240" y1="340" x2="240" y2="30" stroke="#9e9e9e" stroke-width="1.5" marker-end="url(#arr-main-axis)" />
+  <text x="625" y="244" font-size="13" fill="#666">x</text>
+  <text x="235" y="25" font-size="13" fill="#666">y</text>
+  <text x="225" y="255" font-size="12" fill="#9e9e9e">O</text>
+
+  <!-- Invariant line 1: y = -x (pass through O(240, 240)) -->
+  <line x1="140" y1="140" x2="340" y2="340" stroke="#81d4fa" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="110" y="130" font-size="12" fill="#0288d1">特征直线 1: y = -x (λ = 2)</text>
+
+  <!-- Invariant line 2: y = 0.5x (pass through O(240, 240)) -->
+  <line x1="40" y1="340" x2="600" y2="60" stroke="#ffccbc" stroke-width="2" stroke-dasharray="6,4" />
+  <text x="500" y="55" font-size="12" fill="#e64a19">特征直线 2: x = 2y (λ = 5)</text>
+
+  <!-- Vectors for lambda = 2 -->
+  <!-- v1 = (1, -1) -> dx = 35, dy = 35 -> (275, 275) -->
+  <line x1="240" y1="240" x2="275" y2="275" stroke="#0288d1" stroke-width="3" marker-end="url(#arr-v1)" />
+  <text x="285" y="270" font-size="13" font-weight="bold" fill="#0288d1">v₁ (1, -1)</text>
+
+  <!-- A*v1 = (2, -2) -> dx = 70, dy = 70 -> (310, 310) -->
+  <line x1="275" y1="275" x2="310" y2="310" stroke="#01579b" stroke-width="2.5" marker-end="url(#arr-av1)" />
+  <text x="320" y="315" font-size="13" font-weight="bold" fill="#01579b">Av₁ = 2v₁</text>
+
+  <!-- Vectors for lambda = 5 -->
+  <!-- v2 = (2, 1) -> dx = 70, dy = -35 -> (310, 205) -->
+  <line x1="240" y1="240" x2="310" y2="205" stroke="#e64a19" stroke-width="3" marker-end="url(#arr-v2)" />
+  <text x="315" y="200" font-size="13" font-weight="bold" fill="#e64a19">v₂ (2, 1)</text>
+
+  <!-- A*v2 = (10, 5) -> scaled down visually to (590, 65) for canvas fit: dx = 350, dy = -175 -->
+  <line x1="310" y1="205" x2="520" y2="100" stroke="#bf360c" stroke-width="2.5" marker-end="url(#arr-av2)" />
+  <text x="525" y="95" font-size="13" font-weight="bold" fill="#bf360c">Av₂ = 5v₂</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg width="480" height="420" viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="mB1" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#1f77b4"/>
+    </marker>
+    <marker id="mR1" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#d62728"/>
+    </marker>
+    <marker id="mG1" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#2ca02c"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="360" x2="428" y2="360" stroke="#9aa0a6" stroke-width="1.5"/>
+  <line x1="60" y1="360" x2="60" y2="72" stroke="#9aa0a6" stroke-width="1.5"/>
+  <text x="432" y="365" font-size="13" fill="#5f6368">x₁</text>
+  <text x="46" y="70" font-size="13" fill="#5f6368">x₂</text>
+
+  <!-- 直线 span{u} -->
+  <line x1="16" y1="382" x2="368" y2="206" stroke="#1f77b4" stroke-width="1.5" stroke-dasharray="7 5"/>
+
+  <!-- 误差向量 -->
+  <line x1="300" y1="240" x2="240" y2="120" stroke="#ff7f0e" stroke-width="2.5" stroke-dasharray="7 5"/>
+
+  <!-- 三个向量 -->
+  <line x1="60" y1="360" x2="240" y2="120" stroke="#d62728" stroke-width="3" marker-end="url(#mR1)"/>
+  <line x1="60" y1="360" x2="180" y2="300" stroke="#1f77b4" stroke-width="3" marker-end="url(#mB1)"/>
+  <line x1="60" y1="360" x2="300" y2="240" stroke="#2ca02c" stroke-width="3" marker-end="url(#mG1)"/>
+
+  <!-- 直角标记 -->
+  <path d="M 312.5 233.7 L 306.2 221.2 L 293.7 227.5" fill="none" stroke="#333" stroke-width="1.5"/>
+
+  <!-- 文字 -->
+  <text x="44" y="378" font-size="13" fill="#5f6368">O</text>
+  <text x="186" y="322" font-size="14" fill="#1f77b4">u = (2, 1)</text>
+  <text x="248" y="112" font-size="14" fill="#d62728">x = (3, 4)</text>
+  <text x="306" y="262" font-size="14" fill="#2ca02c">Px = (4, 2)</text>
+  <text x="284" y="192" font-size="14" fill="#ff7f0e">x − Px</text>
+</svg>

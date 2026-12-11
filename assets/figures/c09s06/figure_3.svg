@@ -1,0 +1,26 @@
+<svg viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr3" markerWidth="8" markerHeight="8" refX="7" refY="3.5" orient="auto">
+      <path d="M0,0 L7,3.5 L0,7 Z" fill="#888"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="200" x2="480" y2="200" stroke="#ccc" stroke-width="1.2"/>
+  <line x1="260" y1="370" x2="260" y2="30" stroke="#ccc" stroke-width="1.2"/>
+
+  <!-- 扁椭圆 -->
+  <ellipse cx="260" cy="200" rx="160" ry="26" fill="none" stroke="#36c" stroke-width="2.5"/>
+
+  <!-- 长轴 -->
+  <line x1="100" y1="200" x2="420" y2="200" stroke="#2a7" stroke-width="2" stroke-dasharray="4,3"/>
+
+  <!-- 短轴 -->
+  <line x1="260" y1="174" x2="260" y2="226" stroke="#c33" stroke-width="2" stroke-dasharray="4,3"/>
+
+  <!-- 标注 -->
+  <text x="380" y="192" font-size="13" fill="#2a7">长轴：σ 大</text>
+  <text x="270" y="160" font-size="13" fill="#c33">短轴：σ 小</text>
+  <text x="280" y="255" font-size="13" fill="#666">A 的像：非常扁的椭圆</text>
+  <text x="260" y="340" font-size="13" fill="#c33">A⁺ 在短轴方向放大 1/σ 倍</text>
+</svg>

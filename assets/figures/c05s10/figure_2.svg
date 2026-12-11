@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="100%" height="100%">
+  <defs>
+    <marker id="arr-g" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2c3e50" />
+    </marker>
+    <marker id="arr-rot" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2980b9" />
+    </marker>
+    <marker id="arr-stretch" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#c0392b" />
+    </marker>
+  </defs>
+
+  <!-- 左图：变换前 -->
+  <g transform="translate(0, 0)">
+    <text x="160" y="35" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2c3e50" text-anchor="middle">变换前空间</text>
+    <polygon points="50,250 230,250 290,190 110,190" fill="#f8f9fa" stroke="#bdc3c7" stroke-width="1.5" />
+    <!-- 坐标轴 -->
+    <line x1="150" y1="220" x2="230" y2="245" stroke="#95a5a6" stroke-width="1.2" marker-end="url(#arr-g)" />
+    <line x1="150" y1="220" x2="220" y2="195" stroke="#95a5a6" stroke-width="1.2" marker-end="url(#arr-g)" />
+    <line x1="150" y1="220" x2="150" y2="80" stroke="#95a5a6" stroke-width="1.2" marker-end="url(#arr-g)" />
+    
+    <!-- 原始向量 -->
+    <!-- 地面向量 e1 -->
+    <line x1="150" y1="220" x2="210" y2="240" stroke="#2980b9" stroke-width="2.5" marker-end="url(#arr-rot)" />
+    <text x="215" y="250" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2980b9">e₁</text>
+    <!-- 高度向量 e3 -->
+    <line x1="150" y1="220" x2="150" y2="160" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arr-stretch)" />
+    <text x="135" y="165" font-family="sans-serif" font-size="12" font-weight="bold" fill="#c0392b">e₃</text>
+  </g>
+
+  <!-- 变换箭头 -->
+  <path d="M 295 160 L 335 160" fill="none" stroke="#e67e22" stroke-width="3" marker-end="url(#arr-g)" />
+  <text x="315" y="145" font-family="sans-serif" font-size="13" font-weight="bold" fill="#e67e22" text-anchor="middle">T = diag(R, S)</text>
+
+  <!-- 右图：变换后 -->
+  <g transform="translate(330, 0)">
+    <text x="160" y="35" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2c3e50" text-anchor="middle">变换后空间</text>
+    <polygon points="50,250 230,250 290,190 110,190" fill="#f8f9fa" stroke="#bdc3c7" stroke-width="1.5" />
+    <line x1="150" y1="220" x2="230" y2="245" stroke="#95a5a6" stroke-width="1.2" marker-end="url(#arr-g)" />
+    <line x1="150" y1="220" x2="220" y2="195" stroke="#95a5a6" stroke-width="1.2" marker-end="url(#arr-g)" />
+    <line x1="150" y1="220" x2="150" y2="40" stroke="#95a5a6" stroke-width="1.2" marker-end="url(#arr-g)" />
+
+    <!-- 旋转后的 e1 落在 e2 方向 -->
+    <line x1="150" y1="220" x2="200" y2="200" stroke="#2980b9" stroke-width="2.5" marker-end="url(#arr-rot)" />
+    <text x="205" y="195" font-family="sans-serif" font-size="12" font-weight="bold" fill="#2980b9">T(e₁) = e₂ (旋转90°)</text>
+
+    <!-- 拉伸后的 e3 变为原来的 3 倍长 -->
+    <line x1="150" y1="220" x2="150" y2="45" stroke="#c0392b" stroke-width="3" marker-end="url(#arr-stretch)" />
+    <text x="135" y="60" font-family="sans-serif" font-size="12" font-weight="bold" fill="#c0392b">T(e₃) = 3e₃ (拉伸3倍)</text>
+  </g>
+</svg>

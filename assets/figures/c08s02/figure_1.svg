@@ -1,0 +1,30 @@
+<svg viewBox="0 0 400 340" xmlns="http://www.w3.org/2000/svg">
+  <!-- axes -->
+  <line x1="120" y1="300" x2="360" y2="300" stroke="#999" stroke-width="1"/>
+  <line x1="120" y1="300" x2="120" y2="40" stroke="#999" stroke-width="1"/>
+  <text x="365" y="305" font-size="12" fill="#999">x</text>
+  <text x="125" y="35" font-size="12" fill="#999">y</text>
+
+  <!-- x vector -->
+  <line x1="120" y1="300" x2="240" y2="260" stroke="#c0392b" stroke-width="2.5"/>
+  <polygon points="240,260 232,268 229,258" fill="#c0392b"/>
+  <text x="248" y="255" font-size="14" fill="#c0392b">x</text>
+
+  <!-- y vector -->
+  <line x1="120" y1="300" x2="80" y2="180" stroke="#2980b9" stroke-width="2.5"/>
+  <polygon points="80,180 88,188 78,191" fill="#2980b9"/>
+  <text x="62" y="175" font-size="14" fill="#2980b9">y</text>
+
+  <!-- x+y vector -->
+  <line x1="120" y1="300" x2="200" y2="140" stroke="#27ae60" stroke-width="2.5"/>
+  <polygon points="200,140 200,151 191,147" fill="#27ae60"/>
+  <text x="208" y="138" font-size="14" fill="#27ae60">x + y</text>
+
+  <!-- parallelogram edges -->
+  <line x1="240" y1="260" x2="200" y2="140" stroke="#27ae60" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="80" y1="180" x2="200" y2="140" stroke="#27ae60" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- right angle mark -->
+  <polyline points="133,296 129,282 116,287" fill="none" stroke="#555" stroke-width="1"/>
+  <text x="138" y="290" font-size="10" fill="#555">90°</text>
+</svg>

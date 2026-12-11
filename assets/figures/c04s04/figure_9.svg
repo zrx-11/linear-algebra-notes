@@ -1,0 +1,30 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="620" height="370" viewBox="0 0 620 370" role="img" aria-label="目标向量p=(5,4)由2u+v得到，其中u=(2,1),v=(1,2)">\
+\<defs>\
+\<marker id="uniqb" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#2563eb"/>\</marker>\
+\<marker id="uniqo" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#e87928"/>\</marker>\
+\<marker id="uniqp" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#16a34a"/>\</marker>\
+\</defs>\
+\<rect width="620" height="370" fill="white"/>\
+\<g stroke="#e2e8f0">\
+\<path d="M65 25 V335 M105 25 V335 M145 25 V335 M185 25 V335 M225 25 V335 M265 25 V335 M305 25 V335 M345 25 V335 M385 25 V335 M425 25 V335"/>\
+\<path d="M45 50 H470 M45 90 H470 M45 130 H470 M45 170 H470 M45 210 H470 M45 250 H470 M45 290 H470 M45 330 H470"/>\
+\</g>\
+\<path d="M45 330 H470 M65 345 V20" stroke="#64748b" stroke-width="1.5"/>\
+\<path d="M65 330 L225 250" stroke="#2563eb" stroke-width="4" marker-end="url(#uniqb)"/>\
+\<path d="M225 250 L265 170" stroke="#e87928" stroke-width="4" marker-end="url(#uniqo)"/>\
+\<path d="M65 330 L265 170" stroke="#16a34a" stroke-width="4" marker-end="url(#uniqp)"/>\
+\<path d="M65 330 L145 290" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 4"/>\
+\<path d="M65 330 L105 250" stroke="#e87928" stroke-width="2" stroke-dasharray="5 4"/>\
+\<g font-family="Arial,sans-serif" font-size="16" font-weight="600">\
+\<text x="159" y="271" fill="#2563eb">2u\</text>\
+\<text x="247" y="216" fill="#e87928">v\</text>\
+\<text x="275" y="164" fill="#16a34a">p = (5, 4)\</text>\
+\</g>\
+\<g font-family="Arial,sans-serif" font-size="14" fill="#475569">\
+\<text x="48" y="346">O\</text>\
+\<text x="480" y="335">x\</text>\<text x="53" y="18">y\</text>\
+\<text x="400" y="80">p = 2u + v\</text>\
+\<text x="400" y="105">蓝色：移动 2u\</text>\
+\<text x="400" y="130">橙色：移动 v\</text>\
+\</g>\
+\</svg>

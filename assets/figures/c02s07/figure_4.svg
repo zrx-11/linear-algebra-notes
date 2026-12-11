@@ -1,0 +1,24 @@
+<svg viewBox="0 0 380 320" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="13">
+  <defs>
+    <marker id="f4-gray" markerWidth="9" markerHeight="9" refX="8" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#94a3b8"/></marker>
+    <marker id="f4-orange" markerWidth="9" markerHeight="9" refX="8" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#ea580c"/></marker>
+    <marker id="f4-green" markerWidth="9" markerHeight="9" refX="8" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#0d9488"/></marker>
+  </defs>
+
+  <line x1="40" y1="250" x2="355" y2="250" stroke="#cbd5e1" stroke-width="1.5" marker-end="url(#f4-gray)"/>
+  <line x1="110" y1="295" x2="110" y2="50" stroke="#cbd5e1" stroke-width="1.5" marker-end="url(#f4-gray)"/>
+  <text x="348" y="240" fill="#94a3b8" text-anchor="end">x</text>
+  <text x="120" y="58" fill="#94a3b8">y</text>
+
+  <line x1="110" y1="250" x2="300" y2="60" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="270" y="80" fill="#94a3b8" font-size="12">y = x</text>
+
+  <rect x="110" y="180" width="140" height="70" fill="#e2e8f0" fill-opacity="0.5" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="110" y="110" width="70" height="140" fill="#ccfbf1" fill-opacity="0.85" stroke="#0d9488" stroke-width="2"/>
+
+  <line x1="110" y1="250" x2="110" y2="184" stroke="#ea580c" stroke-width="2.5" marker-end="url(#f4-orange)"/>
+  <line x1="110" y1="250" x2="176" y2="250" stroke="#0d9488" stroke-width="2.5" marker-end="url(#f4-green)"/>
+
+  <text x="98" y="196" fill="#ea580c" text-anchor="end">Ae<tspan font-size="10" dy="3">1</tspan></text>
+  <text x="152" y="268" fill="#0d9488">Ae<tspan font-size="10" dy="3">2</tspan></text>
+</svg>

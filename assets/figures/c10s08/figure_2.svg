@@ -1,0 +1,41 @@
+<svg viewBox="0 0 400 350" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="350" fill="#fafafa"/>
+
+  <!-- 列标签 -->
+  <text x="160" y="60" text-anchor="middle" font-size="14" fill="#555">来自 1</text>
+  <text x="220" y="60" text-anchor="middle" font-size="14" fill="#555">来自 2</text>
+  <text x="280" y="60" text-anchor="middle" font-size="14" fill="#555">来自 3</text>
+
+  <!-- 行标签 -->
+  <text x="80" y="125" text-anchor="middle" font-size="14" fill="#555">到 1</text>
+  <text x="80" y="185" text-anchor="middle" font-size="14" fill="#555">到 2</text>
+  <text x="80" y="245" text-anchor="middle" font-size="14" fill="#555">到 3</text>
+
+  <!-- 格子 -->
+  <rect x="135" y="90" width="50" height="50" fill="#ffffff" stroke="#999" stroke-width="1"/>
+  <rect x="195" y="90" width="50" height="50" fill="#ffffff" stroke="#999" stroke-width="1"/>
+  <rect x="255" y="90" width="50" height="50" fill="#93c5fd" stroke="#999" stroke-width="1"/>
+
+  <rect x="135" y="150" width="50" height="50" fill="#1d4ed8" stroke="#999" stroke-width="1"/>
+  <rect x="195" y="150" width="50" height="50" fill="#ffffff" stroke="#999" stroke-width="1"/>
+  <rect x="255" y="150" width="50" height="50" fill="#93c5fd" stroke="#999" stroke-width="1"/>
+
+  <rect x="135" y="210" width="50" height="50" fill="#ffffff" stroke="#999" stroke-width="1"/>
+  <rect x="195" y="210" width="50" height="50" fill="#1d4ed8" stroke="#999" stroke-width="1"/>
+  <rect x="255" y="210" width="50" height="50" fill="#ffffff" stroke="#999" stroke-width="1"/>
+
+  <!-- 数值 -->
+  <text x="160" y="120" text-anchor="middle" font-size="16" fill="#333">0</text>
+  <text x="220" y="120" text-anchor="middle" font-size="16" fill="#333">0</text>
+  <text x="280" y="120" text-anchor="middle" font-size="16" fill="#333">1/2</text>
+
+  <text x="160" y="180" text-anchor="middle" font-size="16" fill="#fff">1</text>
+  <text x="220" y="180" text-anchor="middle" font-size="16" fill="#333">0</text>
+  <text x="280" y="180" text-anchor="middle" font-size="16" fill="#333">1/2</text>
+
+  <text x="160" y="240" text-anchor="middle" font-size="16" fill="#333">0</text>
+  <text x="220" y="240" text-anchor="middle" font-size="16" fill="#fff">1</text>
+  <text x="280" y="240" text-anchor="middle" font-size="16" fill="#333">0</text>
+
+  <text x="200" y="300" text-anchor="middle" font-size="13" fill="#666">每一列之和都是 1</text>
+</svg>

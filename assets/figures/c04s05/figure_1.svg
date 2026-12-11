@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350">
+  <defs>
+    <marker id="arrow1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="context-stroke"/>
+    </marker>
+  </defs>
+  <rect width="600" height="350" fill="white"/>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <path d="M70 40V310 M120 40V310 M170 40V310 M220 40V310 M270 40V310 M320 40V310 M370 40V310 M420 40V310 M470 40V310 M520 40V310"/>
+    <path d="M45 60H550 M45 110H550 M45 160H550 M45 210H550 M45 260H550 M45 310H550"/>
+  </g>
+  <g stroke="#444" stroke-width="1.7" fill="none" marker-end="url(#arrow1)">
+    <path d="M50 260H550"/>
+    <path d="M120 325V35"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#444">
+    <text x="552" y="278">x</text>
+    <text x="103" y="30">y</text>
+    <text x="105" y="280">O</text>
+    <text x="166" y="280">1</text>
+    <text x="216" y="280">2</text>
+    <text x="266" y="280">3</text>
+    <text x="100" y="214">1</text>
+    <text x="100" y="164">2</text>
+  </g>
+  <path d="M120 260 L270 260" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow1)"/>
+  <path d="M270 260 L270 160" stroke="#16a34a" stroke-width="4" marker-end="url(#arrow1)"/>
+  <path d="M120 260 L270 160" stroke="#dc2626" stroke-width="3.5" marker-end="url(#arrow1)"/>
+  <g font-family="Arial, sans-serif" font-size="16" font-weight="bold">
+    <text x="177" y="284" fill="#2563eb">3e₁</text>
+    <text x="280" y="215" fill="#16a34a">2e₂</text>
+    <text x="165" y="190" fill="#dc2626">v</text>
+    <text x="283" y="151" fill="#dc2626">P(3, 2)</text>
+  </g>
+  <circle cx="270" cy="160" r="4" fill="#dc2626"/>
+  <g font-family="Arial, sans-serif" font-size="13">
+    <text x="370" y="80" fill="#2563eb">蓝色：水平方向</text>
+    <text x="370" y="101" fill="#16a34a">绿色：竖直方向</text>
+    <text x="370" y="122" fill="#dc2626">红色：最终向量</text>
+  </g>
+</svg>

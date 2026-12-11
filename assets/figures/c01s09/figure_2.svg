@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 380" width="440" height="380" font-family="system-ui,-apple-system,sans-serif" font-size="14">
+  <defs>
+    <marker id="axisArrow2" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#98a2b3"/>
+    </marker>
+    <marker id="blueArrow2" markerWidth="11" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#2b6cb0"/>
+    </marker>
+    <marker id="greenArrow2" markerWidth="11" markerHeight="11" refX="11" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L11,5.5 L0,11 Z" fill="#2f855a"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="320" x2="410" y2="320" stroke="#c9d1d9" stroke-width="1.5" marker-end="url(#axisArrow2)"/>
+  <line x1="60" y1="320" x2="60" y2="50" stroke="#c9d1d9" stroke-width="1.5" marker-end="url(#axisArrow2)"/>
+
+  <!-- u 方向上的延长线 -->
+  <line x1="60" y1="320" x2="330" y2="230" stroke="#bee3f8" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <!-- 影子（投影） -->
+  <line x1="60" y1="320" x2="150" y2="290" stroke="#dd6b20" stroke-width="6"/>
+
+  <!-- 垂直虚线 -->
+  <line x1="120" y1="200" x2="150" y2="290" stroke="#98a2b3" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- 直角标记 -->
+  <path d="M 159.5 286.8 L 156.3 277.3 L 146.8 280.5" fill="none" stroke="#98a2b3" stroke-width="1.5"/>
+
+  <!-- 向量 -->
+  <line x1="60" y1="320" x2="240" y2="260" stroke="#2b6cb0" stroke-width="3" marker-end="url(#blueArrow2)"/>
+  <line x1="60" y1="320" x2="120" y2="200" stroke="#2f855a" stroke-width="3" marker-end="url(#greenArrow2)"/>
+
+  <circle cx="240" cy="260" r="3.5" fill="#2b6cb0"/>
+  <circle cx="120" cy="200" r="3.5" fill="#2f855a"/>
+  <circle cx="150" cy="290" r="3.5" fill="#dd6b20"/>
+
+  <text x="248" y="262" fill="#2b6cb0">u</text>
+  <text x="104" y="196" fill="#2f855a" text-anchor="end">v</text>
+  <text x="150" y="314" fill="#dd6b20" text-anchor="middle">影子长度 ≈ 1.58</text>
+</svg>

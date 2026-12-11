@@ -1,0 +1,38 @@
+<svg viewBox="0 0 480 230" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="16">
+  <defs>
+    <marker id="f5-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#ea580c"/>
+    </marker>
+  </defs>
+
+  <text x="30" y="48" fill="#334155" font-size="15">A（2 行 3 列）</text>
+  <rect x="30" y="60" width="50" height="40" fill="#fed7aa" stroke="#94a3b8"/>
+  <rect x="80" y="60" width="50" height="40" fill="#fed7aa" stroke="#94a3b8"/>
+  <rect x="130" y="60" width="50" height="40" fill="#fed7aa" stroke="#94a3b8"/>
+  <rect x="30" y="100" width="50" height="40" fill="#f1f5f9" stroke="#94a3b8"/>
+  <rect x="80" y="100" width="50" height="40" fill="#f1f5f9" stroke="#94a3b8"/>
+  <rect x="130" y="100" width="50" height="40" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="49" y="87" text-anchor="middle" fill="#334155">1</text>
+  <text x="99" y="87" text-anchor="middle" fill="#334155">2</text>
+  <text x="149" y="87" text-anchor="middle" fill="#334155">3</text>
+  <text x="49" y="127" text-anchor="middle" fill="#334155">4</text>
+  <text x="99" y="127" text-anchor="middle" fill="#334155">5</text>
+  <text x="149" y="127" text-anchor="middle" fill="#334155">6</text>
+
+  <text x="300" y="40" fill="#334155" font-size="15">Aᵀ（3 行 2 列）</text>
+  <rect x="300" y="52" width="50" height="40" fill="#fed7aa" stroke="#94a3b8"/>
+  <rect x="350" y="52" width="50" height="40" fill="#f1f5f9" stroke="#94a3b8"/>
+  <rect x="300" y="92" width="50" height="40" fill="#fed7aa" stroke="#94a3b8"/>
+  <rect x="350" y="92" width="50" height="40" fill="#f1f5f9" stroke="#94a3b8"/>
+  <rect x="300" y="132" width="50" height="40" fill="#fed7aa" stroke="#94a3b8"/>
+  <rect x="350" y="132" width="50" height="40" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="319" y="79" text-anchor="middle" fill="#334155">1</text>
+  <text x="369" y="79" text-anchor="middle" fill="#334155">4</text>
+  <text x="319" y="119" text-anchor="middle" fill="#334155">2</text>
+  <text x="369" y="119" text-anchor="middle" fill="#334155">5</text>
+  <text x="319" y="159" text-anchor="middle" fill="#334155">3</text>
+  <text x="369" y="159" text-anchor="middle" fill="#334155">6</text>
+
+  <path d="M 186,80 C 230,80 250,72 292,72" fill="none" stroke="#ea580c" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#f5-ar)"/>
+  <text x="190" y="60" fill="#ea580c" font-size="13">第 1 行变成第 1 列</text>
+</svg>

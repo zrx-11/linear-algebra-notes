@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="100%">
+  <rect width="560" height="220" fill="#ffffff"/>
+  <text x="280" y="38" text-anchor="middle" font-size="20" font-family="sans-serif" fill="#222">一条路：4 个节点，3 条边</text>
+
+  <line x1="100" y1="100" x2="220" y2="100" stroke="#555" stroke-width="4"/>
+  <line x1="220" y1="100" x2="340" y2="100" stroke="#555" stroke-width="4"/>
+  <line x1="340" y1="100" x2="460" y2="100" stroke="#555" stroke-width="4"/>
+
+  <circle cx="100" cy="100" r="22" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <circle cx="220" cy="100" r="22" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <circle cx="340" cy="100" r="22" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+  <circle cx="460" cy="100" r="22" fill="#4C78A8" stroke="#1f3b57" stroke-width="2"/>
+
+  <text x="100" y="106" text-anchor="middle" fill="#ffffff" font-size="18" font-family="sans-serif">1</text>
+  <text x="220" y="106" text-anchor="middle" fill="#ffffff" font-size="18" font-family="sans-serif">2</text>
+  <text x="340" y="106" text-anchor="middle" fill="#ffffff" font-size="18" font-family="sans-serif">3</text>
+  <text x="460" y="106" text-anchor="middle" fill="#ffffff" font-size="18" font-family="sans-serif">4</text>
+
+  <text x="100" y="150" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#E45756">d=1</text>
+  <text x="220" y="150" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#E45756">d=2</text>
+  <text x="340" y="150" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#E45756">d=2</text>
+  <text x="460" y="150" text-anchor="middle" font-size="16" font-family="sans-serif" fill="#E45756">d=1</text>
+
+  <text x="280" y="195" text-anchor="middle" font-size="15" font-family="sans-serif" fill="#444">节点 1 只连着 2；节点 2 连着 1 和 3；依此类推</text>
+</svg>

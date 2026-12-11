@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420">
+  <rect width="720" height="420" fill="#fafafa"/>
+
+  <!-- ====== 面板 1：矩阵 C ====== -->
+  <text x="175" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1b7837">矩阵 C（剪切）</text>
+  <!-- 坐标轴 -->
+  <line x1="40" y1="350" x2="300" y2="350" stroke="#999" stroke-width="1.5"/>
+  <line x1="40" y1="350" x2="40" y2="120" stroke="#999" stroke-width="1.5"/>
+  <polygon points="300,350 293,347 293,353" fill="#999"/>
+  <polygon points="40,120 37,127 43,127" fill="#999"/>
+  <text x="305" y="355" font-size="12" fill="#999">x</text>
+  <text x="35" y="115" font-size="12" fill="#999">y</text>
+
+  <!-- 原始单位正方形 -->
+  <polygon points="40,350 100,350 100,290 40,290" fill="none" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5,3"/>
+
+  <!-- C 变换后的平行四边形：顶点 (0,0),(1,0),(2,1),(1,1) -->
+  <polygon points="40,350 100,350 160,290 100,290" fill="#1b7837" fill-opacity="0.15" stroke="#1b7837" stroke-width="2.2"/>
+
+  <text x="120" y="382" text-anchor="middle" font-size="12" fill="#1b7837">剪切后的平行四边形</text>
+
+  <!-- ====== 面板 2：矩阵 2C ====== -->
+  <text x="525" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#b2182b">矩阵 2C（剪切加倍）</text>
+  <!-- 坐标轴 -->
+  <line x1="390" y1="350" x2="680" y2="350" stroke="#999" stroke-width="1.5"/>
+  <line x1="390" y1="350" x2="390" y2="120" stroke="#999" stroke-width="1.5"/>
+  <polygon points="680,350 673,347 673,353" fill="#999"/>
+  <polygon points="390,120 387,127 393,127" fill="#999"/>
+  <text x="685" y="355" font-size="12" fill="#999">x</text>
+  <text x="385" y="115" font-size="12" fill="#999">y</text>
+
+  <!-- 原始单位正方形 -->
+  <polygon points="390,350 450,350 450,290 390,290" fill="none" stroke="#bbb" stroke-width="1.5" stroke-dasharray="5,3"/>
+
+  <!-- 2C 变换后的平行四边形：顶点 (0,0),(2,0),(4,2),(2,2) -->
+  <polygon points="390,350 450,350 570,230 510,230" fill="#b2182b" fill-opacity="0.15" stroke="#b2182b" stroke-width="2.2"/>
+
+  <text x="510" y="382" text-anchor="middle" font-size="12" fill="#b2182b">每个顶点都是原来的 2 倍</text>
+</svg>

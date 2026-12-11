@@ -1,0 +1,40 @@
+<svg width="760" height="330" viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow4" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+
+  <text x="80" y="30" font-size="17" fill="#111">列顺序 \(v_1,v_2\)</text>
+  <text x="430" y="30" font-size="17" fill="#111">交换两列：列顺序 \(v_2,v_1\)</text>
+
+  <!-- 左图坐标轴 -->
+  <line x1="100" y1="250" x2="400" y2="250" stroke="#333" stroke-width="2" marker-end="url(#arrow4)"/>
+  <line x1="160" y1="300" x2="160" y2="70" stroke="#333" stroke-width="2" marker-end="url(#arrow4)"/>
+  <text x="405" y="255" font-size="14" fill="#333">x</text>
+  <text x="140" y="75" font-size="14" fill="#333">y</text>
+
+  <!-- 左平行四边形 -->
+  <polygon points="160,250 260,200 310,50 210,100" fill="#dbeafe" fill-opacity="0.85" stroke="#2563eb" stroke-width="2"/>
+  <line x1="160" y1="250" x2="260" y2="200" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow4)"/>
+  <line x1="160" y1="250" x2="210" y2="100" stroke="#dc2626" stroke-width="4" marker-end="url(#arrow4)"/>
+  <text x="265" y="205" font-size="16" fill="#2563eb">v₁</text>
+  <text x="200" y="95" font-size="16" fill="#dc2626">v₂</text>
+  <text x="210" y="280" font-size="17" fill="#111">有向面积 = det(v₁,v₂)=+5</text>
+
+  <!-- 右图坐标轴 -->
+  <line x1="480" y1="250" x2="740" y2="250" stroke="#333" stroke-width="2" marker-end="url(#arrow4)"/>
+  <line x1="540" y1="300" x2="540" y2="70" stroke="#333" stroke-width="2" marker-end="url(#arrow4)"/>
+  <text x="745" y="255" font-size="14" fill="#333">x</text>
+  <text x="520" y="75" font-size="14" fill="#333">y</text>
+
+  <!-- 右平行四边形：边顺序 v2,v1 -->
+  <polygon points="540,250 590,100 690,50 640,200" fill="#fee2e2" fill-opacity="0.85" stroke="#dc2626" stroke-width="2"/>
+  <line x1="540" y1="250" x2="590" y2="100" stroke="#dc2626" stroke-width="4" marker-end="url(#arrow4)"/>
+  <line x1="540" y1="250" x2="640" y2="200" stroke="#2563eb" stroke-width="4" marker-end="url(#arrow4)"/>
+  <text x="575" y="95" font-size="16" fill="#dc2626">v₂</text>
+  <text x="645" y="205" font-size="16" fill="#2563eb">v₁</text>
+  <text x="590" y="280" font-size="17" fill="#111">有向面积 = det(v₂,v₁)=−5</text>
+
+  <text x="180" y="320" font-size="16" fill="#111">交换两列，形状不变，方向相反</text>
+</svg>

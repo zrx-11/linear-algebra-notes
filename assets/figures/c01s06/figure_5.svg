@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="260" viewBox="0 0 320 260">
+  <defs>
+    <marker id="m5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d64545"/>
+    </marker>
+    <marker id="m5b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="320" height="260" fill="#ffffff"/>
+  <line x1="150" y1="190" x2="250" y2="140" stroke="#d64545" stroke-width="3" marker-end="url(#m5a)"/>
+  <line x1="150" y1="190" x2="100" y2="90" stroke="#2f6fd0" stroke-width="3" marker-end="url(#m5b)"/>
+  <path d="M 162.5 183.7 L 156.3 171.2 L 143.7 177.5" fill="none" stroke="#333333" stroke-width="1.8"/>
+  <circle cx="150" cy="190" r="3.5" fill="#333333"/>
+  <text x="256" y="136" font-size="15" fill="#d64545" font-family="Georgia, serif">u = (2, 1)</text>
+  <text x="30" y="84" font-size="15" fill="#2f6fd0" font-family="Georgia, serif">v = (−1, 2)</text>
+  <text x="20" y="20" font-size="14" fill="#555555">小方角表示 90°，此时 u · v = 0</text>
+</svg>

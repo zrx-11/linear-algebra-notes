@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" font-family="Georgia, serif">
+  <defs>
+    <marker id="arrA1" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 10 10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f6fb4"/>
+    </marker>
+    <marker id="arrA2" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 10 10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e07b20"/>
+    </marker>
+    <marker id="arrB" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" viewBox="0 0 10 10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c92a2a"/>
+    </marker>
+    <marker id="arrAxis1" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" viewBox="0 0 10 10" refX="9" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#888"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="110" y1="390" x2="520" y2="390" stroke="#888" stroke-width="1.2" marker-end="url(#arrAxis1)"/>
+  <line x1="110" y1="500" x2="110" y2="20" stroke="#888" stroke-width="1.2" marker-end="url(#arrAxis1)"/>
+  <text x="530" y="395" font-size="15" fill="#666">x</text>
+  <text x="118" y="16" font-size="15" fill="#666">y</text>
+  <text x="86" y="406" font-size="14" fill="#666">O</text>
+
+  <!-- 刻度 -->
+  <g stroke="#bbb" stroke-width="1">
+    <line x1="172" y1="385" x2="172" y2="395"/>
+    <line x1="234" y1="385" x2="234" y2="395"/>
+    <line x1="296" y1="385" x2="296" y2="395"/>
+    <line x1="358" y1="385" x2="358" y2="395"/>
+    <line x1="420" y1="385" x2="420" y2="395"/>
+    <line x1="105" y1="328" x2="115" y2="328"/>
+    <line x1="105" y1="266" x2="115" y2="266"/>
+    <line x1="105" y1="204" x2="115" y2="204"/>
+    <line x1="105" y1="142" x2="115" y2="142"/>
+    <line x1="105" y1="80"  x2="115" y2="80"/>
+    <line x1="105" y1="452" x2="115" y2="452"/>
+  </g>
+
+  <!-- a1 = (2,3) -->
+  <line x1="110" y1="390" x2="234" y2="204" stroke="#1f6fb4" stroke-width="3" marker-end="url(#arrA1)"/>
+  <text x="238" y="196" font-size="15" fill="#1f6fb4">a₁ = (2, 3)</text>
+
+  <!-- a2 = (1,-1) -->
+  <line x1="110" y1="390" x2="172" y2="452" stroke="#e07b20" stroke-width="3" marker-end="url(#arrA2)"/>
+  <text x="182" y="474" font-size="15" fill="#e07b20">a₂ = (1, −1)</text>
+
+  <!-- 1.8 a1 的虚线延长 -->
+  <line x1="110" y1="390" x2="333" y2="55" stroke="#1f6fb4" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#arrA1)"/>
+  <text x="236" y="152" font-size="14" fill="#1f6fb4">1.8·a₁</text>
+
+  <!-- 从 1.8a1 的终点再接 1.4 a2 -->
+  <line x1="333" y1="55" x2="420" y2="142" stroke="#e07b20" stroke-width="1.8" stroke-dasharray="7 5" marker-end="url(#arrA2)"/>
+  <text x="376" y="76" font-size="14" fill="#e07b20">1.4·a₂</text>
+
+  <!-- b = (5,4) -->
+  <line x1="110" y1="390" x2="420" y2="142" stroke="#c92a2a" stroke-width="3" marker-end="url(#arrB)"/>
+  <text x="430" y="140" font-size="15" fill="#c92a2a">b = (5, 4)</text>
+</svg>

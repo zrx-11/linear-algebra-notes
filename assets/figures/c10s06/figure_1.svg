@@ -1,0 +1,22 @@
+<svg viewBox="0 0 520 340" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="arrow1" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  <line x1="60" y1="300" x2="460" y2="300" stroke="#333" stroke-width="2" marker-end="url(#arrow1)"/>
+  <line x1="60" y1="300" x2="60" y2="50" stroke="#333" stroke-width="2" marker-end="url(#arrow1)"/>
+  <text x="440" y="325" font-size="14" fill="#333">特征 1</text>
+  <text x="25" y="55" font-size="14" fill="#333">特征 2</text>
+  <line x1="125" y1="280" x2="325" y2="80" stroke="#999" stroke-width="2" stroke-dasharray="6,5"/>
+  <circle cx="60" cy="292" r="5" fill="#2b6cb0"/>
+  <circle cx="115" cy="256" r="5" fill="#2b6cb0"/>
+  <circle cx="170" cy="224" r="5" fill="#2b6cb0"/>
+  <circle cx="225" cy="176" r="5" fill="#2b6cb0"/>
+  <circle cx="280" cy="140" r="5" fill="#2b6cb0"/>
+  <circle cx="335" cy="100" r="5" fill="#2b6cb0"/>
+  <circle cx="390" cy="72" r="5" fill="#2b6cb0"/>
+  <circle cx="225" cy="180" r="7" fill="#e53e3e"/>
+  <text x="232" y="174" font-size="14" fill="#e53e3e">均值 (3,3)</text>
+  <text x="270" y="250" font-size="14" fill="#666">点云沿斜方向摊得最开</text>
+</svg>

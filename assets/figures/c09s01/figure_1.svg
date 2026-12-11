@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="100%" height="100%">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#4B5563" />
+    </marker>
+    <marker id="arrow-v1" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2563EB" />
+    </marker>
+    <marker id="arrow-v2" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#DC2626" />
+    </marker>
+    <marker id="arrow-trans" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#059669" />
+    </marker>
+  </defs>
+
+  <!-- 左侧：输入空间 -->
+  <g transform="translate(180, 160)">
+    <line x1="-140" y1="0" x2="140" y2="0" stroke="#9CA3AF" stroke-dasharray="3,3" stroke-width="1.2" />
+    <line x1="0" y1="-140" x2="0" y2="140" stroke="#9CA3AF" stroke-dasharray="3,3" stroke-width="1.2" />
+    <circle cx="0" cy="0" r="90" fill="#DBEAFE" fill-opacity="0.25" stroke="#3B82F6" stroke-width="2" />
+    
+    <!-- 正交向量 v1, v2 -->
+    <!-- 旋转角取 18.43 度 (0.3218 rad), cos=0.9487, sin=0.3162 -->
+    <!-- v1 = (85.4, -28.5), v2 = (-28.5, -85.4) -->
+    <line x1="0" y1="0" x2="85.4" y2="-28.5" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrow-v1)" />
+    <line x1="0" y1="0" x2="-28.5" y2="-85.4" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrow-v2)" />
+    
+    <!-- 直角符号 -->
+    <path d="M 17 -5.7 L 11.3 -22.7 L -5.7 -17" fill="none" stroke="#4B5563" stroke-width="1.2" />
+    
+    <text x="95" y="-32" font-size="14" fill="#2563EB" font-weight="bold">v₁</text>
+    <text x="-48" y="-92" font-size="14" fill="#DC2626" font-weight="bold">v₂</text>
+    <text x="-130" y="130" font-size="13" fill="#4B5563">输入空间（单位圆）</text>
+  </g>
+
+  <!-- 中间变换箭头 -->
+  <path d="M 330 160 L 410 160" stroke="#059669" stroke-width="3" marker-end="url(#arrow-trans)" />
+  <text x="355" y="145" font-size="16" fill="#059669" font-weight="bold">x ↦ Ax</text>
+
+  <!-- 右侧：输出空间 -->
+  <g transform="translate(560, 160)">
+    <line x1="-150" y1="0" x2="150" y2="0" stroke="#9CA3AF" stroke-dasharray="3,3" stroke-width="1.2" />
+    <line x1="0" y1="-140" x2="0" y2="140" stroke="#9CA3AF" stroke-width="1.2" stroke-dasharray="3,3" />
+    
+    <!-- 椭圆：长半轴 a=125, 短半轴 b=45, 旋转角约 20度 -->
+    <g transform="rotate(-21)">
+      <ellipse cx="0" cy="0" rx="125" ry="45" fill="#FEE2E2" fill-opacity="0.25" stroke="#EF4444" stroke-width="2" />
+      <line x1="0" y1="0" x2="125" y2="0" stroke="#2563EB" stroke-width="2.5" marker-end="url(#arrow-v1)" />
+      <line x1="0" y1="0" x2="0" y2="-45" stroke="#DC2626" stroke-width="2.5" marker-end="url(#arrow-v2)" />
+      <path d="M 14 0 L 14 -14 L 0 -14" fill="none" stroke="#4B5563" stroke-width="1.2" />
+      <text x="135" y="5" font-size="14" fill="#2563EB" font-weight="bold">σ₁u₁ = Av₁</text>
+      <text x="-5" y="-55" font-size="14" fill="#DC2626" font-weight="bold">σ₂u₂ = Av₂</text>
+    </g>
+    <text x="-130" y="130" font-size="13" fill="#4B5563">输出空间（拉伸后的椭圆）</text>
+  </g>
+</svg>

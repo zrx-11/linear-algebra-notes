@@ -1,0 +1,38 @@
+<svg width="580" height="240" viewBox="0 0 580 240" xmlns="http://www.w3.org/2000/svg">
+  <!-- u 向量 -->
+  <g transform="translate(90, 170)">
+    <line x1="0" y1="0" x2="70" y2="0" stroke="#ddd" stroke-width="1"/>
+    <line x1="0" y1="0" x2="0" y2="-70" stroke="#ddd" stroke-width="1"/>
+    <line x1="0" y1="0" x2="40" y2="-20" stroke="#1f77b4" stroke-width="3" marker-end="url(#arrB)"/>
+    <text x="44" y="-20" fill="#1f77b4" font-size="14" font-weight="bold">u = [2, 1]ᵀ</text>
+  </g>
+  <!-- v 向量 -->
+  <g transform="translate(250, 170)">
+    <line x1="0" y1="0" x2="70" y2="0" stroke="#ddd" stroke-width="1"/>
+    <line x1="0" y1="0" x2="0" y2="-70" stroke="#ddd" stroke-width="1"/>
+    <line x1="0" y1="0" x2="20" y2="-40" stroke="#ff7f0e" stroke-width="3" marker-end="url(#arrO)"/>
+    <text x="24" y="-40" fill="#ff7f0e" font-size="14" font-weight="bold">v = [1, 2]ᵀ</text>
+  </g>
+  <!-- 外积矩阵 -->
+  <g transform="translate(400, 50)">
+    <text x="0" y="-8" font-size="13" fill="#333">uvᵀ =</text>
+    <rect x="52" y="0" width="36" height="36" fill="#d4e8f9" stroke="#333"/>
+    <rect x="88" y="0" width="36" height="36" fill="#d4e8f9" stroke="#333"/>
+    <rect x="52" y="36" width="36" height="36" fill="#eef5fb" stroke="#333"/>
+    <rect x="88" y="36" width="36" height="36" fill="#eef5fb" stroke="#333"/>
+    <text x="70" y="22" text-anchor="middle" font-size="14">2</text>
+    <text x="106" y="22" text-anchor="middle" font-size="14">4</text>
+    <text x="70" y="58" text-anchor="middle" font-size="14">1</text>
+    <text x="106" y="58" text-anchor="middle" font-size="14">2</text>
+    <text x="135" y="20" font-size="12" fill="#555">← 第 1 列 = 1·u</text>
+    <text x="135" y="56" font-size="12" fill="#555">← 第 2 列 = 2·u</text>
+  </g>
+  <defs>
+    <marker id="arrB" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#1f77b4"/>
+    </marker>
+    <marker id="arrO" markerWidth="9" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 9 3, 0 6" fill="#ff7f0e"/>
+    </marker>
+  </defs>
+</svg>

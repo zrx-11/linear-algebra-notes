@@ -1,0 +1,74 @@
+<svg viewBox="-60 -60 920 280" width="100%" height="260" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="step-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#333333" />
+    </marker>
+    <marker id="blue-arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1E88E5" />
+    </marker>
+    <marker id="red-arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#D81B60" />
+    </marker>
+  </defs>
+
+  <!-- 阶段 0: 原始输入 -->
+  <g transform="translate(60, 80)">
+    <circle cx="0" cy="0" r="50" fill="#F5F5F5" stroke="#999999" stroke-width="1.5" />
+    <!-- v1, v2 -->
+    <line x1="0" y1="0" x2="44.7" y2="-22.3" stroke="#1E88E5" stroke-width="2.5" marker-end="url(#blue-arr)" />
+    <line x1="0" y1="0" x2="-22.3" y2="-44.7" stroke="#D81B60" stroke-width="2.5" marker-end="url(#red-arr)" />
+    <text x="0" y="75" text-anchor="middle" font-size="13" font-weight="bold">原始空间 (单位圆)</text>
+    <text x="32" y="-28" fill="#1E88E5" font-size="12">v₁</text>
+    <text x="-32" y="-35" fill="#D81B60" font-size="12">v₂</text>
+  </g>
+
+  <!-- 箭头 1: V^T -->
+  <g transform="translate(130, 80)">
+    <line x1="0" y1="0" x2="60" y2="0" stroke="#333333" stroke-width="2" marker-end="url(#step-arrow)" />
+    <text x="30" y="-12" text-anchor="middle" font-size="13" font-weight="bold">1. 旋转 Vᵀ</text>
+  </g>
+
+  <!-- 阶段 1: 旋转对齐坐标轴 -->
+  <g transform="translate(260, 80)">
+    <circle cx="0" cy="0" r="50" fill="#E3F2FD" stroke="#1E88E5" stroke-width="1.5" />
+    <line x1="0" y1="0" x2="50" y2="0" stroke="#1E88E5" stroke-width="2.5" marker-end="url(#blue-arr)" />
+    <line x1="0" y1="0" x2="0" y2="-50" stroke="#D81B60" stroke-width="2.5" marker-end="url(#red-arr)" />
+    <text x="0" y="75" text-anchor="middle" font-size="13" font-weight="bold">基向量对齐标准轴</text>
+    <text x="52" y="15" fill="#1E88E5" font-size="12">e₁</text>
+    <text x="8" y="-48" fill="#D81B60" font-size="12">e₂</text>
+  </g>
+
+  <!-- 箭头 2: Sigma -->
+  <g transform="translate(330, 80)">
+    <line x1="0" y1="0" x2="60" y2="0" stroke="#333333" stroke-width="2" marker-end="url(#step-arrow)" />
+    <text x="30" y="-12" text-anchor="middle" font-size="13" font-weight="bold">2. 沿轴拉伸 Σ</text>
+  </g>
+
+  <!-- 阶段 2: 沿轴缩放 -->
+  <g transform="translate(480, 80)">
+    <ellipse cx="0" cy="0" rx="75" ry="30" fill="#EDE7F6" stroke="#7E57C2" stroke-width="1.5" />
+    <line x1="0" y1="0" x2="75" y2="0" stroke="#1E88E5" stroke-width="2.5" marker-end="url(#blue-arr)" />
+    <line x1="0" y1="0" x2="0" y2="-30" stroke="#D81B60" stroke-width="2.5" marker-end="url(#red-arr)" />
+    <text x="0" y="75" text-anchor="middle" font-size="13" font-weight="bold">变成对齐的椭圆</text>
+    <text x="75" y="16" fill="#1E88E5" font-size="12">σ₁e₁</text>
+    <text x="8" y="-30" fill="#D81B60" font-size="12">σ₂e₂</text>
+  </g>
+
+  <!-- 箭头 3: U -->
+  <g transform="translate(570, 80)">
+    <line x1="0" y1="0" x2="60" y2="0" stroke="#333333" stroke-width="2" marker-end="url(#step-arrow)" />
+    <text x="30" y="-12" text-anchor="middle" font-size="13" font-weight="bold">3. 旋转 U</text>
+  </g>
+
+  <!-- 阶段 3: 最终旋转 -->
+  <g transform="translate(730, 80)">
+    <g transform="rotate(-18.435)">
+      <ellipse cx="0" cy="0" rx="75" ry="30" fill="#FCE4EC" stroke="#D81B60" stroke-width="1.5" />
+      <line x1="0" y1="0" x2="75" y2="0" stroke="#1E88E5" stroke-width="2.5" marker-end="url(#blue-arr)" />
+      <line x1="0" y1="0" x2="0" y2="-30" stroke="#D81B60" stroke-width="2.5" marker-end="url(#red-arr)" />
+      <text x="78" y="5" fill="#1E88E5" font-size="12">σ₁u₁</text>
+      <text x="6" y="-30" fill="#D81B60" font-size="12">σ₂u₂</text>
+    </g>
+    <text x="0" y="75" text-anchor="middle" font-size="13" font-weight="bold">最终椭圆</text>
+  </g>
+</svg>

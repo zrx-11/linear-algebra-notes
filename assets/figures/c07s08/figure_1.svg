@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="100%" height="100%">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#64748b" />
+    </marker>
+    <marker id="arrow-stable" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#0284c7" />
+    </marker>
+    <marker id="arrow-neutral" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#10b981" />
+    </marker>
+    <marker id="arrow-diverge" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#ef4444" />
+    </marker>
+  </defs>
+
+  <!-- 背景底色 -->
+  <rect width="720" height="420" fill="#f8fafc" rx="12" />
+
+  <!-- 坐标轴网格与中心 (240, 220) -->
+  <g transform="translate(360, 210)">
+    <!-- 坐标网格 -->
+    <path d="M -320 0 L 320 0 M 0 -180 L 0 180" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+    <text x="325" y="4" font-size="13" fill="#64748b" font-family="sans-serif">x</text>
+    <text x="5" y="-185" font-size="13" fill="#64748b" font-family="sans-serif">y</text>
+
+    <!-- 轨迹1: 收敛 (蓝色) - 对应 A = [0.5, 0; 0, 0.8] -->
+    <!-- 初始点 (2, 2) 映射在画布为 (60, -60) -->
+    <path d="M 60 -60 L 30 -48 L 15 -38.4 L 7.5 -30.7 L 3.75 -24.6 L 1.8 -19.7 L 0.9 -15.7 L 0.4 -12.6 L 0 0" fill="none" stroke="#0284c7" stroke-width="2.5" marker-mid="url(#arrow-stable)" />
+    <circle cx="60" cy="-60" r="4.5" fill="#0284c7" />
+    <circle cx="30" cy="-48" r="3.5" fill="#0284c7" />
+    <circle cx="15" cy="-38.4" r="3.5" fill="#0284c7" />
+    <circle cx="0" cy="0" r="4" fill="#0284c7" />
+    <text x="35" y="-30" font-size="12" fill="#0284c7" font-weight="bold" font-family="sans-serif">渐近收敛 → (0,0)</text>
+
+    <!-- 轨迹2: 旋转中立 (绿色) - 对应旋转矩阵 -->
+    <path d="M 60 -60 A 84.85 84.85 0 1 0 -60 60 A 84.85 84.85 0 1 0 60 -60" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="3 3" />
+    <circle cx="60" cy="-60" r="4" fill="#10b981" />
+    <circle cx="60" cy="60" r="4" fill="#10b981" />
+    <circle cx="-60" cy="60" r="4" fill="#10b981" />
+    <circle cx="-60" cy="-60" r="4" fill="#10b981" />
+    <text x="65" y="70" font-size="12" fill="#10b981" font-weight="bold" font-family="sans-serif">等距轨道 (无衰减/不发散)</text>
+
+    <!-- 轨迹3: 发散 (红色) - 对应 B = [1.5, 0; 0, 0.5] -->
+    <path d="M 60 -60 L 90 -30 L 135 -15 L 202.5 -7.5 L 303.7 -3.7" fill="none" stroke="#ef4444" stroke-width="2.5" marker-mid="url(#arrow-diverge)" />
+    <circle cx="90" cy="-30" r="3.5" fill="#ef4444" />
+    <circle cx="135" cy="-15" r="3.5" fill="#ef4444" />
+    <circle cx="202.5" cy="-7.5" r="3.5" fill="#ef4444" />
+    <circle cx="303.7" cy="-3.7" r="4" fill="#ef4444" />
+    <text x="180" y="-18" font-size="12" fill="#ef4444" font-weight="bold" font-family="sans-serif">发散沿主特征方向飞出</text>
+
+    <!-- 初始点标注 -->
+    <text x="68" y="-68" font-size="13" fill="#1e293b" font-weight="bold" font-family="sans-serif">起点 x₀</text>
+  </g>
+</svg>

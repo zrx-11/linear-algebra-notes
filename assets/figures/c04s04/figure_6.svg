@@ -1,0 +1,27 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="620" height="370" viewBox="0 0 620 370" role="img" aria-label="二维平面内两个不共线向量已经张成整个平面，第三个向量可用前两个向量组合得到">\
+\<defs>\
+\<marker id="planeb" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#2563eb"/>\</marker>\
+\<marker id="planeo" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#e87928"/>\</marker>\
+\<marker id="planer" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#dc2626"/>\</marker>\
+\</defs>\
+\<rect width="620" height="370" fill="white"/>\
+\<rect x="35" y="24" width="550" height="322" rx="8" fill="#f0fdf4"/>\
+\<g stroke="#d1fae5">\
+\<path d="M65 45 V340 M115 45 V340 M165 45 V340 M215 45 V340 M265 45 V340 M315 45 V340 M365 45 V340 M415 45 V340 M465 45 V340 M515 45 V340 M565 45 V340"/>\
+\<path d="M50 55 H575 M50 105 H575 M50 155 H575 M50 205 H575 M50 255 H575 M50 305 H575"/>\
+\</g>\
+\<path d="M50 305 H575 M115 340 V35" stroke="#64748b" stroke-width="1.5"/>\
+\<path d="M115 305 L215 255" stroke="#2563eb" stroke-width="4" marker-end="url(#planeb)"/>\
+\<path d="M115 305 L165 205" stroke="#e87928" stroke-width="4" marker-end="url(#planeo)"/>\
+\<path d="M215 255 L265 155" stroke="#e87928" stroke-width="2.5" stroke-dasharray="6 5"/>\
+\<path d="M115 305 L265 155" stroke="#dc2626" stroke-width="4" marker-end="url(#planer)"/>\
+\<g font-family="Arial,sans-serif" font-size="16" font-weight="600">\
+\<text x="189" y="279" fill="#2563eb">u\</text>\
+\<text x="127" y="203" fill="#e87928">v\</text>\
+\<text x="278" y="153" fill="#dc2626">w\</text>\
+\<text x="355" y="90" fill="#166534">整个二维平面\</text>\
+\<text x="355" y="120" fill="#475569" font-size="14" font-weight="400">已由 u 和 v 张成\</text>\
+\<text x="355" y="185" fill="#475569" font-size="14" font-weight="400">第三个向量无法增加\</text>\
+\<text x="355" y="208" fill="#475569" font-size="14" font-weight="400">超出平面的新方向\</text>\
+\</g>\
+\</svg>

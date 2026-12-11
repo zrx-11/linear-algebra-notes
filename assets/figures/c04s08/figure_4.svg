@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="300" viewBox="0 0 560 300">
+  <defs>
+    <marker id="ar4blue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="ar4green" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <rect width="560" height="300" fill="white"/>
+
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M60 30 V270 M100 30 V270 M140 30 V270 M180 30 V270 M220 30 V270 M260 30 V270 M300 30 V270 M340 30 V270 M380 30 V270 M420 30 V270 M460 30 V270 M500 30 V270"/>
+    <path d="M40 50 H520 M40 90 H520 M40 130 H520 M40 170 H520 M40 210 H520 M40 250 H520"/>
+  </g>
+
+  <line x1="40" y1="250" x2="530" y2="250" stroke="#64748b" stroke-width="1.5"/>
+  <line x1="100" y1="280" x2="100" y2="20" stroke="#64748b" stroke-width="1.5"/>
+
+  <line x1="100" y1="250" x2="340" y2="10" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <line x1="100" y1="250" x2="180" y2="170"
+        stroke="#2563eb" stroke-width="3.5" marker-end="url(#ar4blue)"/>
+
+  <line x1="100" y1="250" x2="260" y2="90"
+        stroke="#16a34a" stroke-width="2.5" marker-end="url(#ar4green)"/>
+
+  <circle cx="260" cy="90" r="5" fill="#dc2626"/>
+
+  <g font-size="16" font-family="Arial, sans-serif">
+    <text x="145" y="153" fill="#2563eb">u₁ = (1, 1)</text>
+    <text x="273" y="90" fill="#16a34a">u₂ = (2, 2)</text>
+    <text x="270" y="62" fill="#dc2626">2u₁ = u₂</text>
+    <text x="78" y="266" fill="#475569">O</text>
+    <text x="350" y="220" fill="#334155">两个方向落在同一条直线上</text>
+  </g>
+</svg>

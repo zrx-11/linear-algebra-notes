@@ -1,0 +1,28 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="100%" viewBox="0 0 530 310" role="img" aria-label="从上三角矩阵恢复原矩阵：把向量 (0,1) 与 2 倍的 (2,3) 首尾相接得到 (4,7)。">\
+&#x20;\<defs>\
+&#x20; \<marker id="lu-arr-a2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\<path d="M0 0 L8 4 L0 8 Z" fill="#2563eb"/>\</marker>\
+&#x20; \<marker id="lu-arr-b2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\<path d="M0 0 L8 4 L0 8 Z" fill="#16a34a"/>\</marker>\
+&#x20; \<marker id="lu-arr-c2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\<path d="M0 0 L8 4 L0 8 Z" fill="#dc2626"/>\</marker>\
+&#x20; \<marker id="lu-arr-ax2" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6 Z" fill="#64748b"/>\</marker>\
+&#x20;\</defs>\
+&#x20;\<rect width="530" height="310" rx="10" fill="#fff"/>\
+&#x20;\<g stroke="#e2e8f0" stroke-width="1">\
+&#x20; \<path d="M90 25 V265 M130 25 V265 M170 25 V265 M210 25 V265 M250 25 V265 M290 25 V265 M330 25 V265"/>\
+&#x20; \<path d="M50 240 H370 M50 215 H370 M50 190 H370 M50 165 H370 M50 140 H370 M50 115 H370 M50 90 H370 M50 65 H370"/>\
+&#x20;\</g>\
+&#x20;\<line x1="50" y1="240" x2="380" y2="240" stroke="#64748b" stroke-width="1.6" marker-end="url(#lu-arr-ax2)"/>\
+&#x20;\<line x1="90" y1="270" x2="90" y2="20" stroke="#64748b" stroke-width="1.6" marker-end="url(#lu-arr-ax2)"/>\
+&#x20;\<g fill="#475569" font-size="12" text-anchor="middle">\
+&#x20; \<text x="130" y="258">1\</text>\<text x="170" y="258">2\</text>\<text x="210" y="258">3\</text>\<text x="250" y="258">4\</text>\
+&#x20; \<text x="78" y="219">1\</text>\<text x="78" y="194">2\</text>\<text x="78" y="169">3\</text>\<text x="78" y="144">4\</text>\<text x="78" y="119">5\</text>\<text x="78" y="94">6\</text>\<text x="78" y="69">7\</text>\
+&#x20;\</g>\
+&#x20;\<text x="388" y="244" font-size="14" fill="#475569">x\</text>\<text x="95" y="18" font-size="14" fill="#475569">y\</text>\<text x="78" y="255" font-size="12" fill="#475569">O\</text>\
+&#x20;\<line x1="90" y1="240" x2="90" y2="215" stroke="#16a34a" stroke-width="4" marker-end="url(#lu-arr-b2)"/>\
+&#x20;\<line x1="90" y1="215" x2="250" y2="65" stroke="#2563eb" stroke-width="3.5" marker-end="url(#lu-arr-a2)"/>\
+&#x20;\<line x1="90" y1="240" x2="250" y2="65" stroke="#dc2626" stroke-width="3.2" marker-end="url(#lu-arr-c2)"/>\
+&#x20;\<circle cx="250" cy="65" r="4" fill="#dc2626"/>\
+&#x20;\<text x="103" y="222" fill="#16a34a" font-size="14">(0,1)\</text>\
+&#x20;\<text x="174" y="172" fill="#2563eb" font-size="14">2(2,3)=(4,6)\</text>\
+&#x20;\<text x="261" y="63" fill="#dc2626" font-size="14" font-weight="600">(4,7)\</text>\
+&#x20;\<text x="90" y="294" font-size="15" fill="#334155">原点 → (0,1) → (4,7)\</text>\
+&#x20;\</svg>

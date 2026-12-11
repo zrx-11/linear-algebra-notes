@@ -1,0 +1,31 @@
+<svg viewBox="0 0 320 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrA" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+    <marker id="arrAg" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2e8b57"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="45" y1="155" x2="265" y2="155" stroke="#bbb" stroke-width="1.2" marker-end="url(#arrA)"/>
+  <line x1="150" y1="255" x2="150" y2="55" stroke="#bbb" stroke-width="1.2" marker-end="url(#arrA)"/>
+
+  <!-- 单位圆 -->
+  <circle cx="150" cy="155" r="45" fill="none" stroke="#4a90d9" stroke-width="1.6" stroke-dasharray="5 4"/>
+
+  <!-- 单位圆的像：椭圆 -->
+  <ellipse cx="150" cy="155" rx="135" ry="45" transform="rotate(-45 150 155)"
+           fill="rgba(46,139,87,0.10)" stroke="#2e8b57" stroke-width="1.8"/>
+
+  <!-- 特征向量 v1 -->
+  <line x1="150" y1="155" x2="198" y2="107" stroke="#2e8b57" stroke-width="2.2" marker-end="url(#arrAg)"/>
+  <!-- 特征向量 v2 -->
+  <line x1="150" y1="155" x2="198" y2="203" stroke="#2e8b57" stroke-width="2.2" marker-end="url(#arrAg)"/>
+
+  <text x="204" y="101" font-size="14" fill="#2e8b57" font-style="italic">v₁</text>
+  <text x="204" y="213" font-size="14" fill="#2e8b57" font-style="italic">v₂</text>
+  <text x="60" y="132" font-size="12" fill="#4a90d9">单位圆</text>
+  <text x="215" y="230" font-size="12" fill="#2e8b57">M 的像</text>
+</svg>

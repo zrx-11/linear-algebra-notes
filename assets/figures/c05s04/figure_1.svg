@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 760 350">
+<defs>
+<marker id="axisA" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#555"/></marker>
+<marker id="redA" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#dc5252"/></marker>
+<marker id="blueA" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#2878c8"/></marker>
+<marker id="purpleA" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#9256b5"/></marker>
+</defs>
+<text x="190" y="28" font-size="17" text-anchor="middle" font-weight="bold" fill="#333">变换前</text>
+<text x="565" y="28" font-size="17" text-anchor="middle" font-weight="bold" fill="#333">变换后</text>
+<g stroke="#999" stroke-width="1.5" fill="none">
+<path d="M48 270 H335" marker-end="url(#axisA)"/>
+<path d="M100 310 V48" marker-end="url(#axisA)"/>
+<path d="M410 270 H725" marker-end="url(#axisA)"/>
+<path d="M465 310 V48" marker-end="url(#axisA)"/>
+</g>
+<g fill="#555" font-size="13">
+<text x="340" y="275">x</text><text x="108" y="48">y</text>
+<text x="730" y="275">x</text><text x="473" y="48">y</text>
+<text x="88" y="287">O</text><text x="453" y="287">O</text>
+</g>
+<g stroke-width="3" fill="none">
+<path d="M100 270 L145 270" stroke="#dc5252" marker-end="url(#redA)"/>
+<path d="M100 270 L100 225" stroke="#2878c8" marker-end="url(#blueA)"/>
+<path d="M100 270 L145 180" stroke="#9256b5" marker-end="url(#purpleA)"/>
+<path d="M465 270 L510 270" stroke="#dc5252" marker-end="url(#redA)"/>
+<path d="M465 270 L510 225" stroke="#2878c8" marker-end="url(#blueA)"/>
+<path d="M465 270 L600 180" stroke="#9256b5" marker-end="url(#purpleA)"/>
+</g>
+<g fill="#dc5252" font-size="13">
+<text x="146" y="290">e₁=(1,0)</text>
+<text x="515" y="290">T(e₁)=(1,0)</text>
+</g>
+<g fill="#2878c8" font-size="13">
+<text x="48" y="215">e₂=(0,1)</text>
+<text x="515" y="218">T(e₂)=(1,1)</text>
+</g>
+<g fill="#9256b5" font-size="13">
+<text x="147" y="170">P=(1,2)</text>
+<text x="605" y="170">P'=(3,2)</text>
+</g>
+<g stroke="#aaa" stroke-dasharray="4 4" fill="none">
+<path d="M100 180 H145 V270"/>
+<path d="M465 180 H600 V270"/>
+</g>
+<text x="190" y="330" font-size="13" fill="#666" text-anchor="middle">T(x,y)=(x+y,y)</text>
+<text x="565" y="330" font-size="13" fill="#666" text-anchor="middle">竖直方向倾斜，平面没有被压扁</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 470 190" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <rect x="30" y="40" width="80" height="80" fill="none" stroke="#333" stroke-width="1.5"/>
+  <line x1="70" y1="40" x2="70" y2="120" stroke="#333"/>
+  <line x1="30" y1="80" x2="110" y2="80" stroke="#333"/>
+  <text x="50" y="66" text-anchor="middle" font-size="15">a₁₁</text>
+  <text x="90" y="66" text-anchor="middle" font-size="15" fill="#d35400" font-weight="bold">a₁₂</text>
+  <text x="50" y="106" text-anchor="middle" font-size="15" fill="#8e44ad" font-weight="bold">a₂₁</text>
+  <text x="90" y="106" text-anchor="middle" font-size="15">a₂₂</text>
+  <text x="70" y="145" text-anchor="middle" font-size="14" fill="#333">A</text>
+
+  <rect x="200" y="40" width="80" height="80" fill="none" stroke="#333" stroke-width="1.5"/>
+  <line x1="240" y1="40" x2="240" y2="120" stroke="#333"/>
+  <line x1="200" y1="80" x2="280" y2="80" stroke="#333"/>
+  <text x="220" y="66" text-anchor="middle" font-size="15">b₁₁</text>
+  <text x="260" y="66" text-anchor="middle" font-size="15" fill="#8e44ad" font-weight="bold">b₁₂</text>
+  <text x="220" y="106" text-anchor="middle" font-size="15" fill="#d35400" font-weight="bold">b₂₁</text>
+  <text x="260" y="106" text-anchor="middle" font-size="15">b₂₂</text>
+  <text x="240" y="145" text-anchor="middle" font-size="14" fill="#333">B</text>
+
+  <text x="310" y="60" font-size="13" fill="#333">tr(AB) = a₁₁b₁₁ +</text>
+  <text x="310" y="82" font-size="13" fill="#333">tr(BA) = b₁₁a₁₁ +</text>
+  <text x="445" y="60" font-size="13" fill="#d35400" font-weight="bold">a₁₂b₂₁</text>
+  <text x="445" y="82" font-size="13" fill="#8e44ad" font-weight="bold">b₂₁a₁₂</text>
+  <text x="310" y="112" font-size="13" fill="#666">同一批乘积，顺序换了，和不变</text>
+</svg>

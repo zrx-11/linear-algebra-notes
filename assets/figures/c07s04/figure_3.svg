@@ -1,0 +1,89 @@
+<svg viewBox="0 0 920 260" width="100%" height="260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arr-m1" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2563EB" />
+    </marker>
+    <marker id="arr-m2" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#D97706" />
+    </marker>
+    <marker id="arr-m3" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#DC2626" />
+    </marker>
+    <marker id="arr-sub" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#6B7280" />
+    </marker>
+    <marker id="big-arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#9CA3AF" />
+    </marker>
+  </defs>
+
+  <!-- 第 1 步：原空间中的分解 P⁻¹ -->
+  <g transform="translate(20, 10)">
+    <rect width="250" height="230" rx="8" fill="#F9FAFB" stroke="#E5E7EB" />
+    <text x="125" y="25" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1F2937">第 1 步：投影到特征轴 (P⁻¹)</text>
+    
+    <!-- 坐标系与网格 -->
+    <g transform="translate(40, 190) scale(40, -40)">
+      <line x1="-0.2" y1="0" x2="4.5" y2="0" stroke="#E5E7EB" stroke-width="0.05" />
+      <line x1="0" y1="-0.2" x2="0" y2="3.8" stroke="#E5E7EB" stroke-width="0.05" />
+      
+      <!-- 特征基 v1=[1,1], v2=[0,1] 轴 -->
+      <line x1="0" y1="0" x2="3.2" y2="3.2" stroke="#93C5FD" stroke-width="0.04" stroke-dasharray="0.1,0.1" />
+      <line x1="0" y1="0" x2="0" y2="3.5" stroke="#DDD6FE" stroke-width="0.04" stroke-dasharray="0.1,0.1" />
+
+      <!-- 向量 x = [1, 2] = 1*v1 + 1*v2 -->
+      <line x1="0" y1="0" x2="1" y2="1" stroke="#9CA3AF" stroke-width="0.05" stroke-dasharray="0.1,0.1" />
+      <line x1="1" y1="1" x2="1" y2="2" stroke="#9CA3AF" stroke-width="0.05" stroke-dasharray="0.1,0.1" />
+      <line x1="0" y1="0" x2="1" y2="2" stroke="#2563EB" stroke-width="0.08" marker-end="url(#arr-m1)" />
+    </g>
+    <text x="95" y="105" font-family="sans-serif" font-size="12" fill="#2563EB" font-weight="bold">x = [1, 2]ᵀ</text>
+    <text x="125" y="215" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#4B5563">特征分量：c = P⁻¹x = [1, 1]ᵀ</text>
+  </g>
+
+  <!-- 流程箭头 1 -->
+  <line x1="280" y1="125" x2="310" y2="125" stroke="#9CA3AF" stroke-width="3" marker-end="url(#big-arrow)" />
+
+  <!-- 第 2 步：在特征基下纯拉伸 D -->
+  <g transform="translate(325, 10)">
+    <rect width="250" height="230" rx="8" fill="#F9FAFB" stroke="#E5E7EB" />
+    <text x="125" y="25" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1F2937">第 2 步：独立拉伸坐标 (D)</text>
+
+    <!-- 特征基平面：正交表现拉伸独立性 -->
+    <g transform="translate(40, 190) scale(35, -35)">
+      <line x1="-0.2" y1="0" x2="5.2" y2="0" stroke="#059669" stroke-width="0.05" marker-end="url(#arr-sub)" />
+      <line x1="0" y1="-0.2" x2="0" y2="4.2" stroke="#7C3AED" stroke-width="0.05" marker-end="url(#arr-sub)" />
+
+      <!-- 拉伸过程：[1, 1] 变成 [4, 3] -->
+      <line x1="0" y1="0" x2="1" y2="1" stroke="#D1D5DB" stroke-width="0.06" stroke-dasharray="0.1,0.1" />
+      <line x1="0" y1="0" x2="4" y2="3" stroke="#D97706" stroke-width="0.08" marker-end="url(#arr-m2)" />
+      <circle cx="4" cy="3" r="0.1" fill="#D97706" />
+    </g>
+    <text x="215" y="195" font-family="sans-serif" font-size="11" fill="#059669">v₁轴 (×4)</text>
+    <text x="45" y="55" font-family="sans-serif" font-size="11" fill="#7C3AED">v₂轴 (×3)</text>
+    <text x="175" y="80" font-family="sans-serif" font-size="12" fill="#D97706" font-weight="bold">c' = Dc = [4, 3]ᵀ</text>
+    <text x="125" y="215" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#4B5563">两轴互不干扰，各自缩放</text>
+  </g>
+
+  <!-- 流程箭头 2 -->
+  <line x1="585" y1="125" x2="615" y2="125" stroke="#9CA3AF" stroke-width="3" marker-end="url(#big-arrow)" />
+
+  <!-- 第 3 步：变换回原空间 P -->
+  <g transform="translate(630, 10)">
+    <rect width="250" height="230" rx="8" fill="#F9FAFB" stroke="#E5E7EB" />
+    <text x="125" y="25" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1F2937">第 3 步：还原回标准空间 (P)</text>
+
+    <g transform="translate(30, 200) scale(26, -26)">
+      <line x1="-0.2" y1="0" x2="6.8" y2="0" stroke="#E5E7EB" stroke-width="0.06" />
+      <line x1="0" y1="-0.2" x2="0" y2="7.5" stroke="#E5E7EB" stroke-width="0.06" />
+
+      <!-- 最终向量：4*v1 + 3*v2 = [4, 7] -->
+      <!-- 4*v1 = [4, 4] -->
+      <line x1="0" y1="0" x2="4" y2="4" stroke="#059669" stroke-width="0.05" stroke-dasharray="0.15,0.15" />
+      <!-- + 3*v2 = [0, 3] -->
+      <line x1="4" y1="4" x2="4" y2="7" stroke="#7C3AED" stroke-width="0.05" stroke-dasharray="0.15,0.15" />
+      <line x1="0" y1="0" x2="4" y2="7" stroke="#DC2626" stroke-width="0.1" marker-end="url(#arr-m3)" />
+    </g>
+    <text x="110" y="55" font-family="sans-serif" font-size="12" fill="#DC2626" font-weight="bold">Ax = [4, 7]ᵀ</text>
+    <text x="125" y="215" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#4B5563">组合结果：4 v₁ + 3 v₂</text>
+  </g>
+</svg>

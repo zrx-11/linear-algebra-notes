@@ -1,0 +1,26 @@
+<svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#fafafa"/>
+
+  <line x1="60" y1="240" x2="360" y2="240" stroke="#999" stroke-width="1"/>
+  <line x1="60" y1="40" x2="60" y2="240" stroke="#999" stroke-width="1"/>
+
+  <line x1="55" y1="140" x2="60" y2="140" stroke="#999"/>
+  <text x="50" y="145" text-anchor="end" font-size="12" fill="#666">0.4</text>
+  <line x1="55" y1="240" x2="60" y2="240" stroke="#999"/>
+  <text x="50" y="245" text-anchor="end" font-size="12" fill="#666">0</text>
+
+  <rect x="100" y="190" width="50" height="50" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+  <text x="125" y="184" text-anchor="middle" font-size="13" fill="#1e40af">0.2</text>
+
+  <rect x="190" y="140" width="50" height="100" fill="#fcd34d" stroke="#d97706" stroke-width="2"/>
+  <text x="215" y="134" text-anchor="middle" font-size="13" fill="#92400e">0.4</text>
+
+  <rect x="280" y="140" width="50" height="100" fill="#86efac" stroke="#16a34a" stroke-width="2"/>
+  <text x="305" y="134" text-anchor="middle" font-size="13" fill="#15803d">0.4</text>
+
+  <text x="125" y="260" text-anchor="middle" font-size="14" fill="#333">页面 1</text>
+  <text x="215" y="260" text-anchor="middle" font-size="14" fill="#333">页面 2</text>
+  <text x="305" y="260" text-anchor="middle" font-size="14" fill="#333">页面 3</text>
+
+  <text x="200" y="290" text-anchor="middle" font-size="13" fill="#666">纯随机游走的稳态分布 π</text>
+</svg>

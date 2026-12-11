@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="fig6a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="fig6b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1e8449"/>
+    </marker>
+    <marker id="fig6c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2471a3"/>
+    </marker>
+  </defs>
+  <rect width="520" height="380" fill="#ffffff"/>
+  <line x1="150" y1="300" x2="348" y2="300" stroke="#c0392b" stroke-width="3" marker-end="url(#fig6a)"/>
+  <line x1="150" y1="300" x2="288" y2="180" stroke="#1e8449" stroke-width="3" marker-end="url(#fig6b)"/>
+  <line x1="150" y1="300" x2="150" y2="152" stroke="#2471a3" stroke-width="3" marker-end="url(#fig6c)"/>
+  <circle cx="150" cy="300" r="3.5" fill="#333"/>
+  <text x="338" y="322" font-size="16" fill="#c0392b">e₁</text>
+  <text x="296" y="172" font-size="16" fill="#1e8449">e₂</text>
+  <text x="120" y="146" font-size="16" fill="#2471a3">e₃</text>
+  <text x="300" y="340" font-size="14" fill="#777">e₂ 指向纸面深处</text>
+</svg>

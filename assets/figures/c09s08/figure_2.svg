@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#ffffff"/>
+  <line x1="0" y1="300" x2="600" y2="300" stroke="#cccccc" stroke-width="1"/>
+  <line x1="300" y1="0" x2="300" y2="600" stroke="#cccccc" stroke-width="1"/>
+  <circle cx="300" cy="300" r="60" fill="none" stroke="#8888ff" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="300" y1="300" x2="342" y2="258" stroke="#8888ff" stroke-width="2"/>
+  <circle cx="342" cy="258" r="3" fill="#8888ff"/>
+  <text x="348" y="252" font-size="12" fill="#8888ff">x</text>
+  <line x1="300" y1="300" x2="427" y2="173" stroke="#ff6666" stroke-width="3"/>
+  <circle cx="427" cy="173" r="4" fill="#ff6666"/>
+  <text x="435" y="168" font-size="13" fill="#ff6666">Ax，长度 = 3</text>
+  <line x1="300" y1="300" x2="258" y2="258" stroke="#8888ff" stroke-width="2" stroke-dasharray="4,3"/>
+  <circle cx="258" cy="258" r="3" fill="#8888ff"/>
+  <text x="230" y="255" font-size="12" fill="#8888ff">y</text>
+  <line x1="300" y1="300" x2="258" y2="258" stroke="#ffaa00" stroke-width="3"/>
+  <circle cx="258" cy="258" r="4" fill="#ffaa00"/>
+  <text x="200" y="240" font-size="13" fill="#ffaa00">Ay，长度 = 1</text>
+  <text x="30" y="30" font-size="14" fill="#333">单位圆上不同方向，拉伸程度不同</text>
+  <text x="30" y="50" font-size="13" fill="#666">45°方向：拉伸到长度 3（最长）</text>
+  <text x="30" y="70" font-size="13" fill="#666">135°方向：长度保持 1（最短）</text>
+  <text x="30" y="90" font-size="13" fill="#666">其他方向介于两者之间</text>
+</svg>

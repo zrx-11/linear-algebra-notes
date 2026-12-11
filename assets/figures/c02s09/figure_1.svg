@@ -1,0 +1,21 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13">
+  <line x1="40" y1="320" x2="460" y2="320" stroke="#999" stroke-width="1"/>
+  <line x1="100" y1="355" x2="100" y2="30" stroke="#999" stroke-width="1"/>
+  <polygon points="460,320 452,316 452,324" fill="#999"/>
+  <polygon points="100,30 96,38 104,38" fill="#999"/>
+  <text x="464" y="325" fill="#666">x</text>
+  <text x="106" y="38" fill="#666">y</text>
+
+  <polygon points="150,270 225,270 225,195 150,195" fill="#4a7ebb" fill-opacity="0.22" stroke="#2b5d9a" stroke-width="2"/>
+  <text x="230" y="292" fill="#2b5d9a">原正方形</text>
+
+  <polygon points="100,249 153,196 100,143 47,196" fill="#e08a3c" fill-opacity="0.22" stroke="#b5651d" stroke-width="2"/>
+  <text x="20" y="138" fill="#b5651d">旋转 45° 后</text>
+
+  <line x1="100" y1="320" x2="150" y2="270" stroke="#2b5d9a" stroke-width="1" stroke-dasharray="4 3"/>
+  <line x1="100" y1="320" x2="100" y2="249" stroke="#b5651d" stroke-width="1" stroke-dasharray="4 3"/>
+
+  <circle cx="100" cy="320" r="4" fill="#111"/>
+  <text x="106" y="337" font-weight="bold" fill="#111">O</text>
+  <text x="150" y="330" fill="#777" font-size="12">原点始终在这里</text>
+</svg>

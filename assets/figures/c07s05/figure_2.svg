@@ -1,0 +1,50 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid2" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#ededed" stroke-width="0.6"/>
+    </pattern>
+    <marker id="arrB" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#457b9d"/>
+    </marker>
+    <marker id="arrT" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2a9d8f"/>
+    </marker>
+    <marker id="arrG2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#e9c46a"/>
+    </marker>
+    <marker id="arrO" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f4a261"/>
+    </marker>
+    <marker id="arrR" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#e63946"/>
+    </marker>
+  </defs>
+
+  <rect width="480" height="480" fill="url(#grid2)"/>
+
+  <line x1="0" y1="240" x2="480" y2="240" stroke="#aaa" stroke-width="1"/>
+  <line x1="240" y1="0" x2="240" y2="480" stroke="#aaa" stroke-width="1"/>
+  <text x="465" y="233" font-size="12" fill="#777">x</text>
+  <text x="248" y="14" font-size="12" fill="#777">y</text>
+
+  <line x1="240" y1="240" x2="440" y2="40" stroke="#e63946" stroke-width="1.2" stroke-dasharray="7,5" opacity="0.5"/>
+  <text x="436" y="34" font-size="12" fill="#e63946" opacity="0.7">(1,1) 方向</text>
+
+  <line x1="240" y1="240" x2="280" y2="260" stroke="#457b9d" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="284" y="272" font-size="12" fill="#457b9d">A⁰v₀</text>
+
+  <line x1="240" y1="240" x2="290" y2="250" stroke="#2a9d8f" stroke-width="2" marker-end="url(#arrT)"/>
+  <text x="280" y="242" font-size="12" fill="#2a9d8f">A¹v₀</text>
+
+  <line x1="240" y1="240" x2="310" y2="230" stroke="#e9c46a" stroke-width="2" marker-end="url(#arrG2)"/>
+  <text x="312" y="224" font-size="12" fill="#c9a227">A²v₀</text>
+
+  <line x1="240" y1="240" x2="350" y2="190" stroke="#f4a261" stroke-width="2" marker-end="url(#arrO)"/>
+  <text x="348" y="182" font-size="12" fill="#f4a261">A³v₀</text>
+
+  <line x1="240" y1="240" x2="430" y2="110" stroke="#e63946" stroke-width="2" marker-end="url(#arrR)"/>
+  <text x="420" y="104" font-size="12" fill="#e63946">A⁴v₀</text>
+
+  <circle cx="240" cy="240" r="3" fill="#333"/>
+  <text x="224" y="256" font-size="12" fill="#555">O</text>
+</svg>

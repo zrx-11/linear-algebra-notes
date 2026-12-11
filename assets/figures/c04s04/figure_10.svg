@@ -1,0 +1,20 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="620" height="235" viewBox="0 0 620 235" role="img" aria-label="三个相关向量的表示转化为两个独立向量的表示，不改变张成范围">\
+\<defs>\
+\<marker id="reducearr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#475569"/>\</marker>\
+\</defs>\
+\<rect width="620" height="235" fill="white"/>\
+\<rect x="28" y="35" width="246" height="165" rx="10" fill="#f8fafc" stroke="#cbd5e1"/>\
+\<rect x="360" y="35" width="230" height="165" rx="10" fill="#f0fdf4" stroke="#86efac"/>\
+\<g font-family="Arial,sans-serif" text-anchor="middle">\
+\<text x="151" y="67" font-size="17" fill="#334155" font-weight="600">三个向量\</text>\
+\<text x="475" y="67" font-size="17" fill="#166534" font-weight="600">两个向量\</text>\
+\<text x="151" y="99" font-size="15" fill="#475569">a u + b v + c w\</text>\
+\<text x="475" y="99" font-size="15" fill="#166534">(a+c)u + (b+c)v\</text>\
+\<text x="151" y="151" font-size="15" fill="#dc2626">w = u + v 是多余的\</text>\
+\<text x="475" y="151" font-size="15" fill="#166534">张成范围完全不变\</text>\
+\<text x="151" y="180" font-size="13" fill="#64748b">表达方式不唯一\</text>\
+\<text x="475" y="180" font-size="13" fill="#64748b">表达方式唯一\</text>\
+\</g>\
+\<path d="M288 117 H345" stroke="#475569" stroke-width="2.5" marker-end="url(#reducearr)"/>\
+\<text x="316" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#475569">去冗余\</text>\
+\</svg>

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(0,0)">
+    <text x="55" y="20" fill="#333" font-size="14" font-weight="bold">两个不同的波</text>
+    <line x1="50" y1="120" x2="420" y2="120" stroke="#ccc" stroke-width="1"/>
+    <line x1="50" y1="60" x2="50" y2="180" stroke="#ccc" stroke-width="1"/>
+    <polyline points="50,120 75,95 100,77 125,70 150,77 175,95 200,120 225,145 250,163 275,170 300,163 325,145 350,120 375,95 400,77" fill="none" stroke="#36c" stroke-width="2.2"/>
+    <polyline points="50,120 87.5,70 125,120 162.5,170 200,120 237.5,70 275,120 312.5,170 350,120 387.5,70 400,85" fill="none" stroke="#c33" stroke-width="1.8"/>
+    <text x="320" y="75" fill="#36c" font-size="13" font-weight="bold">sin(x)</text>
+    <text x="320" y="95" fill="#c33" font-size="13" font-weight="bold">sin(2x)</text>
+  </g>
+  <g transform="translate(0,175)">
+    <text x="55" y="15" fill="#333" font-size="14" font-weight="bold">它们的乘积 sin(x)·sin(2x)</text>
+    <line x1="50" y1="70" x2="420" y2="70" stroke="#ccc" stroke-width="1"/>
+    <polyline points="50,70 87.5,47 125,35 162.5,32 200,70 237.5,108 275,105 312.5,92 350,70 387.5,47 400,42" fill="none" stroke="#292" stroke-width="2.2"/>
+    <text x="100" y="55" fill="#292" font-size="13">+</text>
+    <text x="255" y="95" fill="#292" font-size="13">−</text>
+    <text x="360" y="55" fill="#292" font-size="13">+</text>
+    <text x="120" y="125" fill="#555" font-size="12">正负面积恰好抵消 → 内积 = 0</text>
+  </g>
+</svg>

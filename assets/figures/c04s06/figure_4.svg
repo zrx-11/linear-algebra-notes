@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="100%" role="img" aria-label="三个向量位于同一平面，第三个向量是前两个向量的线性组合">
+ <defs>
+   <marker id="d46p" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#2563eb"/></marker>
+   <marker id="d46q" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#16a34a"/></marker>
+   <marker id="d46r" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#dc7c20"/></marker>
+ </defs>
+ <rect x="35" y="15" width="590" height="300" rx="8" fill="#f8fafc"/>
+ <path d="M120 235 L360 235 L520 155 L280 155 Z" fill="#e0f2fe" opacity=".75" stroke="#93c5fd" stroke-width="1.5"/>
+ <g stroke="#475569" stroke-width="1.5">
+   <path d="M100 235 H555"/>
+   <path d="M120 280 V55"/>
+ </g>
+ <path d="M120 235 L360 235" stroke="#2563eb" stroke-width="3.5" marker-end="url(#d46p)"/>
+ <path d="M120 235 L120 75" stroke="#16a34a" stroke-width="3.5" marker-end="url(#d46q)"/>
+ <path d="M120 235 L360 75" stroke="#dc7c20" stroke-width="3.5" marker-end="url(#d46r)"/>
+ <path d="M360 235 L360 75" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <path d="M120 75 L360 75" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <circle cx="120" cy="235" r="4" fill="#334155"/>
+ <g font-size="14" font-weight="600">
+   <text x="375" y="245" fill="#2563eb">v₁ = (1,0,0)</text>
+   <text x="132" y="70" fill="#16a34a">v₂ = (0,1,0)</text>
+   <text x="370" y="105" fill="#dc7c20">v₃ = (1,1,0)</text>
+   <text x="95" y="253" fill="#475569">O</text>
+ </g>
+ <text x="325" y="295" text-anchor="middle" font-size="13" fill="#64748b">三个向量都位于同一个二维平面中</text>
+</svg>

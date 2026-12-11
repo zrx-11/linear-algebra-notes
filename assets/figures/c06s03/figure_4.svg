@@ -1,0 +1,37 @@
+<svg viewBox="-1 -1 8 7" width="100%" height="320" xmlns="http://www.w3.org/2000/svg" style="background:#ffffff; font-family: sans-serif;">
+  <defs>
+    <marker id="arrow-blue4" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1E88E5" />
+    </marker>
+    <marker id="arrow-red4" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#E53935" />
+    </marker>
+    <marker id="arc-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M 0 2 L 8 5 L 0 8 z" fill="#FF6D00" />
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="-0.5" y1="5" x2="7" y2="5" stroke="#333333" stroke-width="0.04" />
+  <line x1="0" y1="5.5" x2="0" y2="-0.5" stroke="#333333" stroke-width="0.04" />
+
+  <!-- 平行四边形 -->
+  <polygon points="0,5 3,4 5,0 2,1" fill="#FFEBEE" fill-opacity="0.6" stroke="#C62828" stroke-width="0.04" />
+
+  <!-- 向量 -->
+  <line x1="0" y1="5" x2="3" y2="4" stroke="#1E88E5" stroke-width="0.08" marker-end="url(#arrow-blue4)" />
+  <line x1="0" y1="5" x2="2" y2="1" stroke="#E53935" stroke-width="0.08" marker-end="url(#arrow-red4)" />
+
+  <!-- 原序：r1 到 r2（逆时针，正） -->
+  <path d="M 1.8 4.4 A 1.8 1.8 0 0 0 1.1 3.2" fill="none" stroke="#1E88E5" stroke-width="0.05" marker-end="url(#arc-arrow)" />
+  <text x="2.0" y="3.8" font-size="0.32" fill="#1E88E5">原顺序：r₁ → r₂ (逆时针, +)</text>
+
+  <!-- 新序：新第一行r2到新第二行r1（顺时针，负） -->
+  <path d="M 0.7 3.5 A 1.3 1.3 0 0 1 1.4 4.5" fill="none" stroke="#D50000" stroke-width="0.05" marker-end="url(#arc-arrow)" />
+  <text x="0.2" y="2.5" font-size="0.32" fill="#D50000">新顺序：r₂ → r₁ (顺时针, -)</text>
+
+  <!-- 标签 -->
+  <text x="3.1" y="4.2" font-size="0.38" font-weight="bold" fill="#1E88E5">r₁</text>
+  <text x="1.5" y="0.8" font-size="0.38" font-weight="bold" fill="#E53935">r₂</text>
+  <text x="3.0" y="1.5" font-size="0.45" fill="#C62828" font-weight="bold">det = -10</text>
+</svg>

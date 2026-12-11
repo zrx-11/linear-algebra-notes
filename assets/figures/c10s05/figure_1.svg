@@ -1,0 +1,46 @@
+<svg width="520" height="420" viewBox="0 0 520 420" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="bl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f6fb2"/>
+    </marker>
+    <marker id="gr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2b7a78"/>
+    </marker>
+    <marker id="rd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#c0392b"/>
+    </marker>
+  </defs>
+
+  <rect width="520" height="420" fill="#ffffff"/>
+
+  <!-- 列空间平面 -->
+  <path d="M120,300 L320,240 L420,330 L220,390 Z" fill="#e8f1f8" stroke="#7fa8c9" stroke-width="1.8"/>
+  <text x="300" y="378" font-size="14" fill="#3d6b8e">col(X) 列空间</text>
+
+  <!-- 原点 -->
+  <circle cx="120" cy="300" r="4" fill="#333"/>
+  <text x="100" y="318" font-size="14" fill="#333">0</text>
+
+  <!-- 投影向量 p -->
+  <line x1="120" y1="300" x2="240" y2="312" stroke="#2b7a78" stroke-width="2.6" marker-end="url(#gr)"/>
+  <circle cx="240" cy="312" r="4.5" fill="#2b7a78"/>
+  <text x="250" y="330" font-size="14" fill="#2b7a78">Xβ̂ 投影</text>
+
+  <!-- y 向量 -->
+  <line x1="120" y1="300" x2="240" y2="140" stroke="#1f6fb2" stroke-width="2.6" marker-end="url(#bl)"/>
+  <circle cx="240" cy="140" r="4.5" fill="#1f6fb2"/>
+  <text x="228" y="128" font-size="14" fill="#1f6fb2">y</text>
+
+  <!-- 残差 -->
+  <line x1="240" y1="312" x2="240" y2="140" stroke="#c0392b" stroke-width="2.6" marker-end="url(#rd)"/>
+  <text x="216" y="230" font-size="14" fill="#c0392b">r</text>
+
+  <!-- 直角标记 -->
+  <path d="M240,300 L251.5,296.6 L251.5,308.6" fill="none" stroke="#c0392b" stroke-width="1.6"/>
+
+  <!-- 平面上的其他候选点 -->
+  <circle cx="330" cy="290" r="3.5" fill="#7fa8c9"/>
+  <circle cx="180" cy="350" r="3.5" fill="#7fa8c9"/>
+  <circle cx="360" cy="320" r="3.5" fill="#7fa8c9"/>
+  <text x="336" y="282" font-size="12" fill="#6b8ea8">别的 Xβ</text>
+</svg>

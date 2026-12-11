@@ -1,0 +1,59 @@
+<svg viewBox="0 0 700 520" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13">
+  <defs>
+    <marker id="arr1" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect x="80" y="60" width="400" height="400" fill="#fcfcfc" stroke="#e5e5e5"/>
+  <g stroke="#ececec" stroke-width="1">
+    <line x1="180" y1="60" x2="180" y2="460"/>
+    <line x1="280" y1="60" x2="280" y2="460"/>
+    <line x1="380" y1="60" x2="380" y2="460"/>
+    <line x1="80" y1="360" x2="480" y2="360"/>
+    <line x1="80" y1="260" x2="480" y2="260"/>
+    <line x1="80" y1="160" x2="480" y2="160"/>
+    <line x1="80" y1="60" x2="480" y2="60"/>
+  </g>
+  <line x1="80" y1="460" x2="530" y2="460" stroke="#333" stroke-width="1.5" marker-end="url(#arr1)"/>
+  <line x1="80" y1="460" x2="80" y2="35" stroke="#333" stroke-width="1.5" marker-end="url(#arr1)"/>
+  <g fill="#444" text-anchor="middle">
+    <text x="80" y="480">150</text>
+    <text x="180" y="480">160</text>
+    <text x="280" y="480">170</text>
+    <text x="380" y="480">180</text>
+    <text x="480" y="480">190</text>
+  </g>
+  <text x="540" y="465" fill="#333">身高 (cm)</text>
+  <g fill="#444" text-anchor="end">
+    <text x="72" y="465">45</text>
+    <text x="72" y="365">55</text>
+    <text x="72" y="265">65</text>
+    <text x="72" y="165">75</text>
+    <text x="72" y="65">85</text>
+  </g>
+  <text x="85" y="25" fill="#333">体重 (kg)</text>
+  <ellipse cx="268.3" cy="286.7" rx="82.5" ry="25.3" transform="rotate(-35.85, 268.3, 286.7)" fill="#5b8ff9" fill-opacity="0.08" stroke="#5b8ff9" stroke-dasharray="5 4" stroke-width="1.2"/>
+  <g fill="#3b5bdb">
+    <circle cx="180" cy="360" r="4"/>
+    <circle cx="230" cy="290" r="4"/>
+    <circle cx="260" cy="330" r="4"/>
+    <circle cx="280" cy="250" r="4"/>
+    <circle cx="300" cy="290" r="4"/>
+    <circle cx="330" cy="210" r="4"/>
+    <circle cx="360" cy="260" r="4"/>
+    <circle cx="200" cy="330" r="4"/>
+    <circle cx="380" cy="190" r="4"/>
+    <circle cx="240" cy="260" r="4"/>
+    <circle cx="310" cy="310" r="4"/>
+    <circle cx="150" cy="360" r="4"/>
+  </g>
+  <circle cx="268.3" cy="286.7" r="6" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+  <g font-size="12">
+    <circle cx="530" cy="120" r="4" fill="#3b5bdb"/>
+    <text x="545" y="125" fill="#333">一个样本</text>
+    <circle cx="530" cy="145" r="6" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+    <text x="545" y="150" fill="#333">特征均值</text>
+    <ellipse cx="530" cy="170" rx="12" ry="5" transform="rotate(-20, 530, 170)" fill="#5b8ff9" fill-opacity="0.15" stroke="#5b8ff9" stroke-dasharray="4 3"/>
+    <text x="545" y="175" fill="#333">1σ 散布椭圆</text>
+  </g>
+</svg>

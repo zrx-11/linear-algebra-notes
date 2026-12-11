@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 600 410">
+  <defs>
+    <marker id="b1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#15966b"/></marker>
+    <marker id="b2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#2563eb"/></marker>
+  </defs>
+  <rect width="600" height="410" fill="white"/>
+  <g stroke="#e9edf2" stroke-width="1">
+    <path d="M40 40 V370 M100 40 V370 M160 40 V370 M220 40 V370 M280 40 V370 M340 40 V370 M400 40 V370 M460 40 V370 M520 40 V370"/>
+    <path d="M40 70 H520 M40 120 H520 M40 170 H520 M40 220 H520 M40 270 H520 M40 320 H520 M40 370 H520"/>
+  </g>
+  <g stroke="#555" stroke-width="1.8">
+    <path d="M30 220 H550"/>
+    <path d="M100 385 V25"/>
+  </g>
+  <g font-size="13" fill="#444">
+    <text x="555" y="224">x</text>
+    <text x="110" y="24">y</text>
+    <text x="83" y="240">O</text>
+  </g>
+  <path d="M40 195 L460 370" stroke="#2563eb" stroke-width="2.8" fill="none"/>
+  <path d="M40 120 L460 295" stroke="#15966b" stroke-width="3" fill="none"/>
+  <text x="390" y="365" font-size="14" fill="#2563eb">x + 2y = 0</text>
+  <text x="395" y="286" font-size="14" fill="#15966b">x + 2y = 3</text>
+  <circle cx="100" cy="220" r="4" fill="#333"/>
+  <path d="M100 220 L280 220" stroke="#dc8a22" stroke-width="3" marker-end="url(#b1)"/>
+  <circle cx="280" cy="220" r="5" fill="#dc8a22"/>
+  <text x="205" y="245" font-size="14" fill="#dc8a22">特解 xₚ = (3, 0)</text>
+  <path d="M280 220 L160 170" stroke="#15966b" stroke-width="3" marker-end="url(#b2)"/>
+  <circle cx="160" cy="170" r="4" fill="#15966b"/>
+  <text x="165" y="155" font-size="14" fill="#15966b">方向 (-2, 1)</text>
+  <text x="35" y="398" font-size="12" fill="#666">两条平行直线：齐次方程的解空间与非齐次方程的解集</text>
+</svg>

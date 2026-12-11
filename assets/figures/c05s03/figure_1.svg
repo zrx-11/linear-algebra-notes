@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410">
+  <defs>
+    <marker id="karr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#334155" stroke-width="1.2"/></marker>
+    <marker id="bluearr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#2563eb" stroke-width="1.2"/></marker>
+    <marker id="redarr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#dc2626" stroke-width="1.2"/></marker>
+  </defs>
+  <rect x="0" y="0" width="720" height="410" rx="10" fill="#ffffff"/>
+  <polygon points="190,300 385,246 469,310 274,364" fill="#dbeafe" fill-opacity="0.72" stroke="#60a5fa" stroke-width="1.5"/>
+  <g stroke="#94a3b8" stroke-width="1.2" fill="none" stroke-dasharray="4 4">
+    <path d="M190 300 L385 246"/>
+    <path d="M190 300 L274 364"/>
+  </g>
+  <g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#karr)">
+    <path d="M190 300 L445 229"/>
+    <path d="M190 300 L350 361"/>
+    <path d="M190 300 L190 55"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#334155">
+    <text x="452" y="225">x</text>
+    <text x="353" y="380">y</text>
+    <text x="202" y="60">z</text>
+    <text x="167" y="319">O</text>
+  </g>
+  <g stroke="#dc2626" stroke-width="3" fill="none" marker-end="url(#redarr)">
+    <path d="M190 300 L190 100"/>
+  </g>
+  <text x="207" y="104" font-size="14" fill="#dc2626" font-weight="bold">核：z 轴</text>
+  <text x="207" y="123" font-size="12" fill="#dc2626">所有高度方向的向量都映射为 0</text>
+  <g stroke="#2563eb" stroke-width="2.8" fill="none" marker-end="url(#bluearr)">
+    <path d="M190 300 L362 166"/>
+  </g>
+  <circle cx="362" cy="166" r="5" fill="#2563eb"/>
+  <text x="372" y="157" font-size="14" fill="#2563eb" font-weight="bold">P = (2,1,2)</text>
+  <g stroke="#2563eb" stroke-width="2.2" stroke-dasharray="6 4" fill="none">
+    <path d="M362 166 L362 296"/>
+  </g>
+  <path d="M362 166 L362 290" stroke="#2563eb" stroke-width="2" marker-end="url(#bluearr)" fill="none"/>
+  <circle cx="362" cy="296" r="5" fill="#2563eb"/>
+  <text x="375" y="292" font-size="14" fill="#2563eb">Q = (2,1,0)</text>
+  <text x="375" y="312" font-size="12" fill="#2563eb">T(P) = (2,1)</text>
+  <text x="285" y="337" font-size="15" fill="#1d4ed8" font-weight="bold">xy 平面 = 像</text>
+  <text x="25" y="395" font-size="12" fill="#64748b">示意图：三维空间中的点沿 z 方向投影到 xy 平面。</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 720 290">
+<defs>
+<marker id="isoArrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#26966b"/></marker>
+<marker id="isoAxis" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#555"/></marker>
+</defs>
+<text x="165" y="25" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">二维向量空间 R²</text>
+<text x="555" y="25" font-size="17" font-weight="bold" text-anchor="middle" fill="#333">多项式空间 P₁</text>
+<g stroke="#888" stroke-width="1.5" fill="none">
+<path d="M55 220 H295" marker-end="url(#isoAxis)"/>
+<path d="M100 250 V50" marker-end="url(#isoAxis)"/>
+<path d="M425 220 H665" marker-end="url(#isoAxis)"/>
+<path d="M470 250 V50" marker-end="url(#isoAxis)"/>
+</g>
+<g fill="#555" font-size="13">
+<text x="298" y="225">x</text><text x="108" y="50">y</text>
+<text x="668" y="225">a</text><text x="478" y="50">b</text>
+</g>
+<g stroke="#9256b5" stroke-width="3" fill="none">
+<path d="M100 220 L180 100"/>
+<path d="M470 220 L550 100"/>
+</g>
+<g fill="#9256b5">
+<circle cx="180" cy="100" r="5"/>
+<circle cx="550" cy="100" r="5"/>
+</g>
+<g fill="#9256b5" font-size="14">
+<text x="188" y="92">(2,3)</text>
+<text x="558" y="92">(2,3)</text>
+</g>
+<g fill="#333" font-size="13">
+<text x="165" y="275" text-anchor="middle">向量 (x,y)</text>
+<text x="555" y="275" text-anchor="middle">多项式 a+bt</text>
+</g>
+<path d="M310 135 H405" stroke="#26966b" stroke-width="3" fill="none" marker-end="url(#isoArrow)"/>
+<text x="358" y="110" font-size="14" text-anchor="middle" fill="#26966b">对应</text>
+<text x="358" y="158" font-size="13" text-anchor="middle" fill="#26966b">T(x,y)=x+yt</text>
+<text x="358" y="188" font-size="12" text-anchor="middle" fill="#666">反向取系数</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <!-- 背景网格定义 -->
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2c3e50" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2980b9" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#c0392b" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#27ae60" />
+    </marker>
+  </defs>
+
+  <!-- 水平子空间 V1 灰色平面 (平行四边形透视) -->
+  <polygon points="120,240 380,240 480,180 220,180" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="1.5" />
+  <text x="440" y="230" font-family="sans-serif" font-size="14" font-weight="bold" fill="#7f8c8d">子空间 V₁ (xy平面)</text>
+
+  <!-- 坐标轴 -->
+  <!-- x轴 -->
+  <line x1="260" y1="210" x2="380" y2="240" stroke="#2c3e50" stroke-width="1.5" marker-end="url(#arrow)" />
+  <text x="385" y="245" font-family="sans-serif" font-size="12" fill="#2c3e50">e₁</text>
+  <!-- y轴 -->
+  <line x1="260" y1="210" x2="360" y2="185" stroke="#2c3e50" stroke-width="1.5" marker-end="url(#arrow)" />
+  <text x="365" y="185" font-family="sans-serif" font-size="12" fill="#2c3e50">e₂</text>
+  <!-- z轴 (子空间 V2) -->
+  <line x1="260" y1="210" x2="260" y2="50" stroke="#c0392b" stroke-width="2" marker-end="url(#arrow-red)" />
+  <text x="240" y="55" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c0392b">V₂ (e₃ 轴)</text>
+
+  <!-- 向量 v 及其分解 -->
+  <!-- v1 在平面上的合成 -->
+  <line x1="260" y1="210" x2="350" y2="225" stroke="#2980b9" stroke-width="2.5" marker-end="url(#arrow-blue)" />
+  <text x="355" y="235" font-family="sans-serif" font-size="14" font-weight="bold" fill="#2980b9">v₁ ∈ V₁</text>
+
+  <!-- 虚线投影结构 -->
+  <line x1="350" y1="225" x2="350" y2="105" stroke="#7f8c8d" stroke-dasharray="4" stroke-width="1.5" />
+  <line x1="260" y1="90" x2="350" y2="105" stroke="#7f8c8d" stroke-dasharray="4" stroke-width="1.5" />
+
+  <!-- v2 沿 z 轴的分量 -->
+  <line x1="260" y1="210" x2="260" y2="90" stroke="#c0392b" stroke-width="2.5" marker-end="url(#arrow-red)" />
+  <text x="225" y="145" font-family="sans-serif" font-size="14" font-weight="bold" fill="#c0392b">v₂ ∈ V₂</text>
+
+  <!-- 总体向量 v -->
+  <line x1="260" y1="210" x2="350" y2="105" stroke="#27ae60" stroke-width="3" marker-end="url(#arrow-green)" />
+  <text x="360" y="105" font-family="sans-serif" font-size="16" font-weight="bold" fill="#27ae60">v = [v₁ ; v₂]</text>
+</svg>

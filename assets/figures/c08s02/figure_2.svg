@@ -1,0 +1,33 @@
+<svg viewBox="0 0 430 380" xmlns="http://www.w3.org/2000/svg">
+  <!-- axes -->
+  <line x1="200" y1="320" x2="410" y2="320" stroke="#ccc" stroke-width="1"/>
+  <line x1="200" y1="320" x2="200" y2="40" stroke="#ccc" stroke-width="1"/>
+
+  <!-- projection component 1 (behind x) -->
+  <line x1="200" y1="320" x2="375" y2="145" stroke="#e67e22" stroke-width="1.5" opacity="0.55"/>
+  <!-- projection component 2 (behind x) -->
+  <line x1="200" y1="320" x2="175" y2="295" stroke="#8e44ad" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- parallelogram dashes -->
+  <line x1="375" y1="145" x2="350" y2="120" stroke="#e67e22" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="175" y1="295" x2="350" y2="120" stroke="#8e44ad" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- u1 -->
+  <line x1="200" y1="320" x2="235" y2="285" stroke="#e67e22" stroke-width="2.5"/>
+  <polygon points="235,285 226,289 230,294" fill="#e67e22"/>
+  <text x="240" y="292" font-size="14" fill="#e67e22">u₁</text>
+
+  <!-- u2 -->
+  <line x1="200" y1="320" x2="165" y2="285" stroke="#8e44ad" stroke-width="2.5"/>
+  <polygon points="165,285 175,289 169,295" fill="#8e44ad"/>
+  <text x="138" y="292" font-size="14" fill="#8e44ad">u₂</text>
+
+  <!-- x vector -->
+  <line x1="200" y1="320" x2="350" y2="120" stroke="#c0392b" stroke-width="3"/>
+  <polygon points="350,120 349,131 340,125" fill="#c0392b"/>
+  <text x="358" y="118" font-size="14" fill="#c0392b">x</text>
+
+  <!-- labels -->
+  <text x="345" y="152" font-size="12" fill="#e67e22">⟨x,u₁⟩u₁</text>
+  <text x="210" y="272" font-size="12" fill="#8e44ad">⟨x,u₂⟩u₂</text>
+</svg>

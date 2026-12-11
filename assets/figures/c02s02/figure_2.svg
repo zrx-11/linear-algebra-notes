@@ -1,0 +1,39 @@
+<svg viewBox="0 0 700 300" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <text x="340" y="25" text-anchor="middle" font-size="16" font-weight="bold">索引 a₂₃ 表示第 2 行、第 3 列</text>
+
+  <text x="230" y="52" text-anchor="middle" font-size="12" fill="#555">第 1 列</text>
+  <text x="290" y="52" text-anchor="middle" font-size="12" fill="#555">第 2 列</text>
+  <text x="350" y="52" text-anchor="middle" font-size="12" fill="#555">第 3 列</text>
+  <text x="410" y="52" text-anchor="middle" font-size="12" fill="#555">第 4 列</text>
+
+  <rect x="200" y="60" width="240" height="135" fill="none" stroke="#333" stroke-width="2"/>
+  <line x1="260" y1="60" x2="260" y2="195" stroke="#333" stroke-width="1"/>
+  <line x1="320" y1="60" x2="320" y2="195" stroke="#333" stroke-width="1"/>
+  <line x1="380" y1="60" x2="380" y2="195" stroke="#333" stroke-width="1"/>
+  <line x1="200" y1="105" x2="440" y2="105" stroke="#333" stroke-width="1"/>
+  <line x1="200" y1="150" x2="440" y2="150" stroke="#333" stroke-width="1"/>
+
+  <rect x="320" y="105" width="60" height="45" fill="#f9e79f" stroke="#e67e22" stroke-width="3"/>
+
+  <text x="230" y="87" text-anchor="middle" font-size="18" fill="#222">1</text>
+  <text x="290" y="87" text-anchor="middle" font-size="18" fill="#222">2</text>
+  <text x="350" y="87" text-anchor="middle" font-size="18" fill="#222">3</text>
+  <text x="410" y="87" text-anchor="middle" font-size="18" fill="#222">4</text>
+  <text x="230" y="132" text-anchor="middle" font-size="18" fill="#222">5</text>
+  <text x="290" y="132" text-anchor="middle" font-size="18" fill="#222">6</text>
+  <text x="350" y="132" text-anchor="middle" font-size="20" font-weight="bold" fill="#c0392b">7</text>
+  <text x="410" y="132" text-anchor="middle" font-size="18" fill="#222">8</text>
+  <text x="230" y="177" text-anchor="middle" font-size="18" fill="#222">9</text>
+  <text x="290" y="177" text-anchor="middle" font-size="18" fill="#222">10</text>
+  <text x="350" y="177" text-anchor="middle" font-size="18" fill="#222">11</text>
+  <text x="410" y="177" text-anchor="middle" font-size="18" fill="#222">12</text>
+
+  <text x="190" y="87" text-anchor="end" font-size="12" fill="#555">第 1 行</text>
+  <text x="190" y="132" text-anchor="end" font-size="12" fill="#555">第 2 行</text>
+  <text x="190" y="177" text-anchor="end" font-size="12" fill="#555">第 3 行</text>
+
+  <line x1="480" y1="150" x2="388" y2="132" stroke="#c0392b" stroke-width="2"/>
+  <circle cx="480" cy="150" r="3" fill="#c0392b"/>
+  <text x="490" y="145" text-anchor="start" font-size="14" fill="#c0392b">a₂₃ = 7</text>
+  <text x="490" y="165" text-anchor="start" font-size="12" fill="#555">（第 2 行第 3 列）</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg viewBox="-1.2 -0.8 4.2 2.6" width="600" height="370" xmlns="http://www.w3.org/2000/svg">
+  <!-- 坐标轴 -->
+  <line x1="-1.1" y1="0" x2="2.8" y2="0" stroke="#94a3b8" stroke-width="0.02" />
+  <line x1="0" y1="-0.7" x2="0" y2="1.8" stroke="#94a3b8" stroke-width="0.02" />
+
+  <!-- 原始单位正方形 -->
+  <polygon points="0,0 1,0 1,1 0,1" fill="#64748b" fill-opacity="0.15" stroke="#64748b" stroke-width="0.025" stroke-dasharray="0.04,0.04" />
+  <text x="0.25" y="0.55" font-size="0.11" fill="#64748b" font-family="sans-serif">原始正方形</text>
+
+  <!-- 旋转 45 度后的图形 (绿色) -->
+  <!-- O(0,0), A(cos45, sin45)≈(0.707, 0.707), B(0, 2*cos45)≈(0, 1.414), C(-cos45, sin45)≈(-0.707, 0.707) -->
+  <polygon points="0,0 0.707,0.707 0,1.414 -0.707,0.707" fill="#10b981" fill-opacity="0.25" stroke="#10b981" stroke-width="0.03" />
+  <text x="-0.65" y="1.1" font-size="0.11" fill="#047857" font-weight="bold" font-family="sans-serif">旋转 45°</text>
+
+  <!-- 剪切 k=1 后的图形 (蓝色) -->
+  <!-- O(0,0), A(1,0), B(2,1), C(1,1) -->
+  <polygon points="0,0 1,0 2,1 1,1" fill="#3b82f6" fill-opacity="0.2" stroke="#3b82f6" stroke-width="0.03" />
+  <text x="1.4" y="0.55" font-size="0.11" fill="#1d4ed8" font-weight="bold" font-family="sans-serif">剪切 k=1</text>
+  
+  <!-- 标注关键特征 -->
+  <circle cx="0" cy="1.414" r="0.03" fill="#10b981" />
+  <text x="-0.45" y="1.45" font-size="0.1" fill="#047857" font-family="sans-serif">(0, √2)</text>
+  <circle cx="2" cy="1" r="0.03" fill="#3b82f6" />
+  <text x="2.05" y="0.95" font-size="0.1" fill="#1d4ed8" font-family="sans-serif">(2, 1)</text>
+</svg>

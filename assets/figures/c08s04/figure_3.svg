@@ -1,0 +1,39 @@
+<svg width="480" height="400" viewBox="0 0 480 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="mR3" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#d62728"/>
+    </marker>
+    <marker id="mG3" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#2ca02c"/>
+    </marker>
+    <marker id="mB3" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#6a3d9a"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="330" x2="440" y2="330" stroke="#9aa0a6" stroke-width="1.2"/>
+  <line x1="60" y1="330" x2="60" y2="70" stroke="#9aa0a6" stroke-width="1.2"/>
+
+  <!-- 直线 -->
+  <line x1="14" y1="353" x2="360" y2="180" stroke="#1f77b4" stroke-width="1.5" stroke-dasharray="7 5"/>
+
+  <!-- 向量 -->
+  <line x1="60" y1="330" x2="197" y2="155" stroke="#d62728" stroke-width="3" marker-end="url(#mR3)"/>
+  <line x1="60" y1="330" x2="236" y2="242" stroke="#2ca02c" stroke-width="3" marker-end="url(#mG3)"/>
+  <line x1="60" y1="330" x2="126" y2="297" stroke="#6a3d9a" stroke-width="3" marker-end="url(#mB3)"/>
+
+  <!-- 虚线 -->
+  <line x1="197" y1="155" x2="236" y2="242" stroke="#ff7f0e" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="197" y1="155" x2="126" y2="297" stroke="#ff7f0e" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- 直角标记 -->
+  <path d="M 230.7 230.1 L 219.1 235.9 L 224.4 247.8" fill="none" stroke="#333" stroke-width="1.5"/>
+
+  <!-- 文字 -->
+  <text x="44" y="348" font-size="13" fill="#5f6368">O</text>
+  <text x="200" y="146" font-size="15" fill="#d62728">x</text>
+  <text x="243" y="258" font-size="14" fill="#2ca02c">Px</text>
+  <text x="108" y="318" font-size="14" fill="#6a3d9a">y</text>
+  <text x="270" y="120" font-size="13" fill="#444">|x − y| ≥ |x − Px|</text>
+</svg>

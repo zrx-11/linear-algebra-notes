@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-40 -40 440 440" width="100%" height="380">
+  <defs>
+    <marker id="arrow-sm" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#333" />
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="0" y1="350" x2="380" y2="350" stroke="#333" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <line x1="50" y1="400" x2="50" y2="20" stroke="#333" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="370" y="375" font-family="sans-serif" font-size="13" fill="#333">a</text>
+  <text x="25" y="25" font-family="sans-serif" font-size="13" fill="#333">b</text>
+
+  <!-- 原点与刻度 -->
+  <!-- 尺度：1单位 = 260px. (50, 350)为原点 -->
+  <!-- (1,0) -> (310, 350); (0,1) -> (50, 90) -->
+  <circle cx="310" cy="350" r="4" fill="#94a3b8" />
+  <circle cx="50" cy="90" r="4" fill="#94a3b8" />
+  <text x="305" y="370" font-family="sans-serif" font-size="11" fill="#64748b">x₀ = (1, 0)</text>
+
+  <!-- 原始单纯形线段 S0 -->
+  <line x1="50" y1="90" x2="310" y2="350" stroke="#cbd5e1" stroke-width="3" />
+
+  <!-- 稳态点 v1 = (4/7, 3/7) -> a=0.5714, b=0.4286 -->
+  <!-- 像素位置: x = 50 + 0.5714*260 = 198.56; y = 350 - 0.4286*260 = 238.56 -->
+  
+  <!-- 变换1次后的线段 S1 = M(S0): 
+       (1,0) -> (0.7, 0.3) -> x = 50 + 0.7*260 = 232, y = 350 - 0.3*260 = 272
+       (0,1) -> (0.4, 0.6) -> x = 50 + 0.4*260 = 154, y = 350 - 0.6*260 = 194
+  -->
+  <line x1="154" y1="194" x2="232" y2="272" stroke="#60a5fa" stroke-width="4.5" />
+
+  <!-- 变换2次后的线段 S2 = M^2(S0):
+       端点差值缩小至 0.3 倍: 0.3 * (0.7-0.4) = 0.09
+       (0.7, 0.3) -> (0.7*0.7+0.4*0.3, 0.3*0.7+0.6*0.3) = (0.61, 0.39) -> x = 208.6, y = 248.6
+       (0.4, 0.6) -> (0.7*0.4+0.4*0.6, 0.3*0.4+0.6*0.6) = (0.52, 0.48) -> x = 185.2, y = 225.2
+  -->
+  <line x1="185" y1="225" x2="209" y2="249" stroke="#1d4ed8" stroke-width="5.5" />
+
+  <!-- 稳态不动点 -->
+  <circle cx="198.6" cy="238.6" r="6" fill="#dc2626" />
+  <text x="212" y="235" font-family="sans-serif" font-size="13" fill="#dc2626" font-weight="bold">稳态点 v₁ (4/7, 3/7)</text>
+
+  <!-- 收敛收缩轨迹箭头 -->
+  <!-- 从 (1,0) 沿着线段跳向稳态点 -->
+  <!-- 点0: (310, 350) -> 点1: (232, 272) -> 点2: (209, 249) -->
+  <path d="M 305 345 Q 265 295 235 275" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arrow-sm)" />
+  <path d="M 230 270 Q 218 255 210 250" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,3" marker-end="url(#arrow-sm)" />
+
+  <text x="240" y="315" font-family="sans-serif" font-size="11" fill="#dc2626">x₁ = M x₀</text>
+  <text x="215" y="278" font-family="sans-serif" font-size="11" fill="#dc2626">x₂ = M² x₀</text>
+
+  <!-- 图例说明 -->
+  <rect x="55" y="260" width="130" height="75" rx="5" fill="#f8fafc" stroke="#e2e8f0" />
+  <line x1="65" y1="275" x2="85" y2="275" stroke="#cbd5e1" stroke-width="3" />
+  <text x="92" y="279" font-family="sans-serif" font-size="11" fill="#475569">初始线段 S₀</text>
+  <line x1="65" y1="295" x2="85" y2="295" stroke="#60a5fa" stroke-width="4" />
+  <text x="92" y="299" font-family="sans-serif" font-size="11" fill="#475569">1 次转移后的线段 S₁</text>
+  <line x1="65" y1="315" x2="85" y2="315" stroke="#1d4ed8" stroke-width="5" />
+  <text x="92" y="319" font-family="sans-serif" font-size="11" fill="#475569">2 次转移后的线段 S₂</text>
+</svg>

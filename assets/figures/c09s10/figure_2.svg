@@ -1,0 +1,31 @@
+<svg viewBox="0 0 500 260" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="260" fill="#fafafa"/>
+  
+  <!-- 坐标轴 -->
+  <line x1="60" y1="200" x2="440" y2="200" stroke="#888" stroke-width="1"/>
+  <line x1="60" y1="220" x2="60" y2="40" stroke="#888" stroke-width="1"/>
+  
+  <text x="445" y="205" font-size="12" fill="#555">方向 1</text>
+  <text x="62" y="35" font-size="12" fill="#555">方向 2</text>
+  
+  <!-- 第一个向量 -->
+  <line x1="60" y1="200" x2="280" y2="200" stroke="#e63946" stroke-width="3"/>
+  <text x="170" y="218" font-size="13" fill="#e63946" font-weight="bold">q₁</text>
+  
+  <!-- 第二个向量原始 -->
+  <line x1="60" y1="200" x2="350" y2="80" stroke="#264653" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="358" y="78" font-size="12" fill="#264653">a₂</text>
+  
+  <!-- 第二个向量在 q1 上的投影分量 -->
+  <line x1="60" y1="200" x2="280" y2="200" stroke="#2a9d8f" stroke-width="8" opacity="0.35"/>
+  
+  <!-- 剩余垂直分量 -->
+  <line x1="280" y1="200" x2="350" y2="80" stroke="#f4a261" stroke-width="2.5"/>
+  <line x1="280" y1="200" x2="280" y2="200" stroke="#f4a261" stroke-width="3"/>
+  
+  <!-- 垂直标记 -->
+  <rect x="268" y="188" width="12" height="12" fill="none" stroke="#f4a261" stroke-width="1"/>
+  
+  <text x="300" y="155" font-size="12" fill="#f4a261">剩余长度 = r₂₂</text>
+  <text x="130" y="190" font-size="11" fill="#2a9d8f">投影 = r₁₂</text>
+</svg>

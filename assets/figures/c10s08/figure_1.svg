@@ -1,0 +1,30 @@
+<svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="500" height="400" fill="#fafafa"/>
+
+  <!-- 边 1->2 -->
+  <line x1="180" y1="290" x2="318" y2="290" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 边 2->3 (向左弯) -->
+  <path d="M 336 258 Q 285 170 265 122" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 边 3->2 (向右弯) -->
+  <path d="M 270 120 Q 315 190 336 262" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 边 3->1 -->
+  <path d="M 230 118 Q 180 180 165 262" fill="none" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 节点 -->
+  <circle cx="150" cy="290" r="30" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="150" y="296" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold" fill="#1e40af">1</text>
+
+  <circle cx="350" cy="290" r="30" fill="#fef3c7" stroke="#d97706" stroke-width="2.5"/>
+  <text x="350" y="296" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold" fill="#92400e">2</text>
+
+  <circle cx="250" cy="90" r="30" fill="#dcfce7" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="250" y="96" text-anchor="middle" font-size="18" font-family="sans-serif" font-weight="bold" fill="#15803d">3</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="100%" role="img" aria-label="次数不超过二的多项式与三个系数坐标之间的对应关系">
+  <rect x="30" y="15" width="600" height="310" rx="8" fill="#f8fafc" />
+  <g stroke="#cbd5e1" stroke-width="1.5" fill="none">
+    <path d="M105 245 L300 245 L245 280 L50 280 Z" />
+    <path d="M105 245 L105 85 L300 85 L300 245" />
+    <path d="M105 85 L50 120 L50 280" />
+    <path d="M300 245 L245 280" />
+  </g>
+  <g stroke-width="2.5" fill="none">
+    <path d="M105 245 L260 245" stroke="#2563eb" />
+    <path d="M105 245 L50 275" stroke="#16a34a" />
+    <path d="M105 245 L105 70" stroke="#dc7c20" />
+  </g>
+  <g fill="#334155" font-size="13">
+    <text x="265" y="248">a</text>
+    <text x="34" y="292">b</text>
+    <text x="112" y="72">c</text>
+    <text x="89" y="263">O</text>
+  </g>
+  <path d="M105 245 L210 125" stroke="#9333ea" stroke-width="3" fill="none" />
+  <circle cx="210" cy="125" r="5" fill="#9333ea" />
+  <text x="220" y="116" font-size="13" fill="#9333ea" font-weight="600">(2, 3, -1)</text>
+  <g transform="translate(345,0)">
+    <text x="0" y="85" font-size="16" fill="#334155" font-weight="600">p(x) = 2 + 3x - x²</text>
+    <path d="M0 105 H265" stroke="#cbd5e1" />
+    <text x="0" y="145" font-size="14" fill="#2563eb">常数项：a = 2</text>
+    <text x="0" y="180" font-size="14" fill="#16a34a">一次项：b = 3</text>
+    <text x="0" y="215" font-size="14" fill="#dc7c20">二次项：c = -1</text>
+    <text x="0" y="265" font-size="14" fill="#64748b">三个系数对应三个独立方向</text>
+    <text x="0" y="290" font-size="14" fill="#64748b">所以多项式空间的维数为 3</text>
+  </g>
+</svg>

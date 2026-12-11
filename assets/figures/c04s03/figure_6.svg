@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="320" viewBox="0 0 680 320">
+  <defs>
+    <marker id="red-6" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="blue-6" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="green-6" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#059669"/>
+    </marker>
+  </defs>
+
+  <rect width="680" height="320" fill="white"/>
+
+  <g stroke="#e5e7eb">
+    <path d="M50 50 H500 M50 90 H500 M50 130 H500 M50 170 H500 M50 210 H500 M50 250 H500 M50 290 H500"/>
+    <path d="M70 30 V300 M110 30 V300 M150 30 V300 M190 30 V300 M230 30 V300 M270 30 V300 M310 30 V300 M350 30 V300 M390 30 V300 M430 30 V300 M470 30 V300"/>
+  </g>
+
+  <path d="M45 250 H520" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M520 250 l-9 -5 v10 Z" fill="#64748b"/>
+  <path d="M150 300 V20" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M150 20 l-5 9 h10 Z" fill="#64748b"/>
+
+  <polygon points="150,250 270,250 270,130 150,130" fill="#dbeafe" opacity=".5"/>
+
+  <line x1="150" y1="130" x2="270" y2="130" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="270" y1="250" x2="270" y2="130" stroke="#059669" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <line x1="150" y1="250" x2="270" y2="250" stroke="#2563eb" stroke-width="3.5" marker-end="url(#blue-6)"/>
+  <line x1="150" y1="250" x2="150" y2="130" stroke="#059669" stroke-width="3.5" marker-end="url(#green-6)"/>
+  <line x1="150" y1="250" x2="270" y2="130" stroke="#dc2626" stroke-width="3.5" marker-end="url(#red-6)"/>
+
+  <circle cx="150" cy="250" r="4" fill="#111827"/>
+
+  <g font-family="Arial,sans-serif" font-size="15">
+    <text x="278" y="254" fill="#2563eb">e₁</text>
+    <text x="129" y="112" fill="#059669">e₂</text>
+    <text x="275" y="126" fill="#dc2626">e₃ = e₁ + e₂</text>
+    <text x="535" y="94" fill="#334155">红色向量</text>
+    <text x="535" y="120" fill="#334155">已经可以由</text>
+    <text x="535" y="146" fill="#2563eb">蓝色</text>
+    <text x="579" y="146" fill="#334155">和</text>
+    <text x="604" y="146" fill="#059669">绿色</text>
+    <text x="535" y="172" fill="#334155">向量生成</text>
+    <text x="535" y="220" fill="#dc2626">因此是冗余的</text>
+  </g>
+</svg>

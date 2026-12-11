@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="100%" style="max-width:560px">
+  <defs>
+    <pattern id="grid4" width="50" height="50" patternUnits="userSpaceOnUse" x="90" y="350">
+      <path d="M 0 0 L 50 0 M 0 0 L 0 50" fill="none" stroke="#e6e6e6" stroke-width="1"/>
+    </pattern>
+    <marker id="axis4" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+    <marker id="u4a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#1f77b4"/>
+    </marker>
+    <marker id="v4a" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#ff7f0e"/>
+    </marker>
+    <marker id="sum4" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#d62728"/>
+    </marker>
+  </defs>
+  <rect x="40" y="40" width="460" height="420" fill="url(#grid4)"/>
+  <line x1="40" y1="350" x2="530" y2="350" stroke="#333" stroke-width="1.5" marker-end="url(#axis4)"/>
+  <line x1="90" y1="450" x2="90" y2="40" stroke="#333" stroke-width="1.5" marker-end="url(#axis4)"/>
+  <text x="535" y="355" font-size="14" fill="#333">x</text>
+  <text x="75" y="35" font-size="14" fill="#333">y</text>
+  <g font-size="12" fill="#555" text-anchor="middle">
+    <text x="140" y="370">1</text>
+    <text x="190" y="370">2</text>
+    <text x="240" y="370">3</text>
+    <text x="290" y="370">4</text>
+    <text x="340" y="370">5</text>
+    <text x="390" y="370">6</text>
+    <text x="440" y="370">7</text>
+    <text x="80" y="305">1</text>
+    <text x="80" y="255">2</text>
+    <text x="80" y="205">3</text>
+    <text x="80" y="155">4</text>
+    <text x="80" y="105">5</text>
+  </g>
+  <line x1="90" y1="350" x2="240" y2="300" stroke="#1f77b4" stroke-width="3" marker-end="url(#u4a)"/>
+  <line x1="240" y1="300" x2="340" y2="200" stroke="#ff7f0e" stroke-width="3" marker-end="url(#v4a)"/>
+  <line x1="90" y1="350" x2="190" y2="250" stroke="#ff7f0e" stroke-width="2" stroke-dasharray="7,5"/>
+  <line x1="190" y1="250" x2="340" y2="200" stroke="#1f77b4" stroke-width="2" stroke-dasharray="7,5"/>
+  <line x1="90" y1="350" x2="340" y2="200" stroke="#d62728" stroke-width="2" stroke-dasharray="3,3" marker-end="url(#sum4)"/>
+  <text x="248" y="298" font-size="15" fill="#1f77b4" font-weight="bold">u</text>
+  <text x="300" y="245" font-size="15" fill="#ff7f0e" font-weight="bold">v</text>
+  <text x="130" y="295" font-size="14" fill="#ff7f0e">先 v 后 u</text>
+  <text x="200" y="190" font-size="16" fill="#d62728" font-weight="bold">u+v = v+u</text>
+  <circle cx="90" cy="350" r="3" fill="#333"/>
+  <text x="72" y="365" font-size="14" fill="#333">O</text>
+</svg>

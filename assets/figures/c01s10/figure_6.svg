@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="fig5a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2471a3"/>
+    </marker>
+    <marker id="fig5b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="fig5c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/>
+    </marker>
+  </defs>
+  <rect width="520" height="380" fill="#ffffff"/>
+  <line x1="180" y1="300" x2="330" y2="150" stroke="#2471a3" stroke-width="3" marker-end="url(#fig5a)"/>
+  <line x1="330" y1="150" x2="380" y2="200" stroke="#c0392b" stroke-width="3" marker-end="url(#fig5b)"/>
+  <line x1="180" y1="300" x2="376" y2="204" stroke="#2c3e50" stroke-width="3" marker-end="url(#fig5c)"/>
+  <path d="M342.7,137.3 L355.4,150 L342.7,162.7" fill="none" stroke="#333" stroke-width="2"/>
+  <circle cx="180" cy="300" r="3.5" fill="#333"/>
+  <circle cx="330" cy="150" r="3.5" fill="#2471a3"/>
+  <text x="228" y="248" font-size="16" fill="#2471a3">c₁u₁</text>
+  <text x="352" y="170" font-size="16" fill="#c0392b">c₂u₂</text>
+  <text x="290" y="272" font-size="16" fill="#2c3e50">w</text>
+</svg>

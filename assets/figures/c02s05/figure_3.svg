@@ -1,0 +1,36 @@
+<svg viewBox="0 0 700 400" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="14">
+  <defs>
+    <marker id="arr-red2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#e03131"/>
+    </marker>
+    <marker id="arr-blue2" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#1c7ed6"/>
+    </marker>
+  </defs>
+
+  <!-- left: AB -->
+  <g>
+    <line x1="100" y1="240" x2="300" y2="240" stroke="#bbb" stroke-width="1"/>
+    <line x1="200" y1="140" x2="200" y2="340" stroke="#bbb" stroke-width="1"/>
+    <polygon points="200,240 200,200 120,200 120,240" fill="#b2f2bb" fill-opacity="0.45" stroke="#2f9e44" stroke-width="1.5"/>
+    <line x1="200" y1="240" x2="200" y2="200" stroke="#e03131" stroke-width="2.5" marker-end="url(#arr-red2)"/>
+    <line x1="200" y1="240" x2="120" y2="240" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-blue2)"/>
+    <text x="206" y="194" fill="#e03131">(AB)e₁</text>
+    <text x="80" y="246" fill="#1c7ed6">(AB)e₂</text>
+    <text x="200" y="380" text-anchor="middle" fill="#444">\(AB\)：先旋转，后拉伸</text>
+    <text x="200" y="365" text-anchor="middle" fill="#888" font-size="12">宽 2、高 1 的矩形</text>
+  </g>
+
+  <!-- right: BA -->
+  <g>
+    <line x1="420" y1="240" x2="620" y2="240" stroke="#bbb" stroke-width="1"/>
+    <line x1="520" y1="140" x2="520" y2="340" stroke="#bbb" stroke-width="1"/>
+    <polygon points="520,240 520,160 480,160 480,240" fill="#ffd8a8" fill-opacity="0.55" stroke="#e8590c" stroke-width="1.5"/>
+    <line x1="520" y1="240" x2="520" y2="160" stroke="#e03131" stroke-width="2.5" marker-end="url(#arr-red2)"/>
+    <line x1="520" y1="240" x2="480" y2="240" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arr-blue2)"/>
+    <text x="526" y="154" fill="#e03131">(BA)e₁</text>
+    <text x="440" y="246" fill="#1c7ed6">(BA)e₂</text>
+    <text x="520" y="380" text-anchor="middle" fill="#444">\(BA\)：先拉伸，后旋转</text>
+    <text x="520" y="365" text-anchor="middle" fill="#888" font-size="12">宽 1、高 2 的矩形</text>
+  </g>
+</svg>

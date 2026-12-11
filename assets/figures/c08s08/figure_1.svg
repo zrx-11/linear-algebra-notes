@@ -1,0 +1,22 @@
+<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="ax" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L0,10 L10,5 z" fill="#aaa"/>
+    </marker>
+  </defs>
+  <line x1="40" y1="260" x2="300" y2="260" stroke="#aaa" stroke-width="1" marker-end="url(#ax)"/>
+  <line x1="160" y1="50" x2="160" y2="320" stroke="#aaa" stroke-width="1" marker-end="url(#ax)"/>
+  <text x="305" y="265" font-size="12" fill="#666">x</text>
+  <text x="165" y="48" font-size="12" fill="#666">y</text>
+  <polygon points="160,260 220,260 220,244 176,244 176,200 160,200" fill="none" stroke="#1f77b4" stroke-width="2" stroke-dasharray="5 3"/>
+  <polygon points="160,260 212,230 204,216 166,238 144,200 130,208" fill="none" stroke="#ff7f0e" stroke-width="2.5"/>
+  <text x="60" y="335" font-size="13" fill="#333">旋转：形状不变（全等）</text>
+
+  <line x1="360" y1="260" x2="620" y2="260" stroke="#aaa" stroke-width="1" marker-end="url(#ax)"/>
+  <line x1="480" y1="50" x2="480" y2="320" stroke="#aaa" stroke-width="1" marker-end="url(#ax)"/>
+  <text x="625" y="265" font-size="12" fill="#666">x</text>
+  <text x="485" y="48" font-size="12" fill="#666">y</text>
+  <polygon points="480,260 540,260 540,244 496,244 496,200 480,200" fill="none" stroke="#1f77b4" stroke-width="2" stroke-dasharray="5 3"/>
+  <polygon points="480,260 600,260 600,248.8 512,248.8 512,218 480,218" fill="none" stroke="#d62728" stroke-width="2.5"/>
+  <text x="380" y="335" font-size="13" fill="#333">拉伸：形状被扭曲</text>
+</svg>

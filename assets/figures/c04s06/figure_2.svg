@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="100%" role="img" aria-label="三维坐标系中的三个独立方向">
+&#x20; <defs>
+&#x20;   <marker id="d46x" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#2563eb"/></marker>
+&#x20;   <marker id="d46y" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#16a34a"/></marker>
+&#x20;   <marker id="d46z" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="#dc7c20"/></marker>
+&#x20; </defs>
+&#x20; <rect x="35" y="15" width="590" height="290" rx="8" fill="#f8fafc"/>
+&#x20; <g stroke="#cbd5e1" stroke-width="1.3" fill="none">
+&#x20;   <path d="M300 230 L510 230 L400 285 L190 285 Z"/>
+&#x20;   <path d="M300 230 L300 65 L510 65 L510 230"/>
+&#x20;   <path d="M300 65 L190 120 L190 285"/>
+&#x20;   <path d="M510 230 L400 285"/>
+&#x20;   <path d="M400 285 L400 120 L510 65"/>
+&#x20; </g>
+&#x20; <g stroke-width="3.5" fill="none">
+&#x20;   <path d="M300 230 L510 230" stroke="#2563eb" marker-end="url(#d46x)"/>
+&#x20;   <path d="M300 230 L190 285" stroke="#16a34a" marker-end="url(#d46y)"/>
+&#x20;   <path d="M300 230 L300 50" stroke="#dc7c20" marker-end="url(#d46z)"/>
+&#x20; </g>
+&#x20; <g font-size="15" font-weight="600">
+&#x20;   <text x="520" y="235" fill="#2563eb">e₁（x）</text>
+&#x20;   <text x="145" y="300" fill="#16a34a">e₂（y）</text>
+&#x20;   <text x="313" y="53" fill="#dc7c20">e₃（z）</text>
+&#x20;   <text x="280" y="249" fill="#475569">O</text>
+&#x20; </g>
+&#x20; <text x="330" y="27" font-size="13" text-anchor="middle" fill="#64748b">三个相互独立的方向共同确定三维空间</text>
+</svg>

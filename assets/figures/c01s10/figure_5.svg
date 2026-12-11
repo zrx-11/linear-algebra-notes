@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="fig4a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2471a3"/>
+    </marker>
+    <marker id="fig4b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="fig4c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2c3e50"/>
+    </marker>
+  </defs>
+  <rect width="520" height="380" fill="#ffffff"/>
+  <line x1="40" y1="300" x2="480" y2="300" stroke="#c8c8c8" stroke-width="1.5"/>
+  <line x1="180" y1="370" x2="180" y2="40" stroke="#c8c8c8" stroke-width="1.5"/>
+  <line x1="380" y1="200" x2="330" y2="150" stroke="#9aa0a6" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <line x1="380" y1="200" x2="230" y2="350" stroke="#9aa0a6" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <line x1="180" y1="300" x2="243" y2="237" stroke="#2471a3" stroke-width="3" marker-end="url(#fig4a)"/>
+  <line x1="180" y1="300" x2="117" y2="237" stroke="#c0392b" stroke-width="3" marker-end="url(#fig4b)"/>
+  <line x1="180" y1="300" x2="374" y2="206" stroke="#2c3e50" stroke-width="3" marker-end="url(#fig4c)"/>
+  <circle cx="180" cy="300" r="3.5" fill="#333"/>
+  <circle cx="330" cy="150" r="3.5" fill="#9aa0a6"/>
+  <circle cx="230" cy="350" r="3.5" fill="#9aa0a6"/>
+  <text x="244" y="232" font-size="16" fill="#2471a3">u₁</text>
+  <text x="98" y="232" font-size="16" fill="#c0392b">u₂</text>
+  <text x="386" y="200" font-size="16" fill="#2c3e50">w = (2, 1)</text>
+</svg>

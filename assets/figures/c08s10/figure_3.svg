@@ -1,0 +1,40 @@
+<svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrowRed" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#c0392b"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#2980b9"/>
+    </marker>
+    <marker id="arrowGray" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#888"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="250" y1="260" x2="354" y2="320" stroke="#888" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+  <line x1="250" y1="260" x2="146" y2="320" stroke="#888" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+  <line x1="250" y1="260" x2="250" y2="130" stroke="#888" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+  <text x="360" y="330" font-size="12" fill="#888">特征 1</text>
+  <text x="110" y="330" font-size="12" fill="#888">特征 2</text>
+  <text x="256" y="125" font-size="12" fill="#888">特征 3</text>
+
+  <!-- 列空间（平行四边形） -->
+  <polygon points="250,260 354,320 250,380 146,320" fill="#d6eaf8" fill-opacity="0.55" stroke="#2980b9" stroke-width="1.8"/>
+  <text x="215" y="365" font-size="14" fill="#2980b9" font-weight="bold">列空间</text>
+
+  <!-- 向量 y -->
+  <line x1="250" y1="260" x2="260.4" y2="134" stroke="#c0392b" stroke-width="2.8" marker-end="url(#arrowRed)"/>
+  <text x="268" y="140" font-size="15" fill="#c0392b" font-weight="bold">y</text>
+
+  <!-- 投影 p -->
+  <line x1="250" y1="260" x2="260.4" y2="314" stroke="#2980b9" stroke-width="2.8" marker-end="url(#arrowBlue)"/>
+  <text x="268" y="312" font-size="15" fill="#2980b9" font-weight="bold">p = Aβ̂</text>
+
+  <!-- 残差 e -->
+  <line x1="260.4" y1="314" x2="260.4" y2="134" stroke="#27ae60" stroke-width="2.2" stroke-dasharray="5,4"/>
+  <text x="268" y="230" font-size="14" fill="#27ae60" font-weight="bold">e = y − p</text>
+
+  <!-- 直角标记 -->
+  <path d="M260.4,304 L270.4,304 L270.4,314" fill="none" stroke="#27ae60" stroke-width="1.5"/>
+</svg>

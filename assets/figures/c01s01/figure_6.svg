@@ -1,0 +1,66 @@
+<svg viewBox="0 0 460 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="axis3d" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#333"/>
+    </marker>
+    <marker id="vec3d" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#e63946"/>
+    </marker>
+  </defs>
+
+  <!-- x 轴 -->
+  <line x1="120" y1="340" x2="400" y2="340" stroke="#333" stroke-width="2" marker-end="url(#axis3d)"/>
+  <text x="406" y="345" font-size="15" fill="#333" font-style="italic">x</text>
+
+  <!-- y 轴（指向屏幕里，透视画成右上方） -->
+  <line x1="120" y1="340" x2="270" y2="220" stroke="#333" stroke-width="2" marker-end="url(#axis3d)"/>
+  <text x="278" y="216" font-size="15" fill="#333" font-style="italic">y</text>
+
+  <!-- z 轴 -->
+  <line x1="120" y1="340" x2="120" y2="80" stroke="#333" stroke-width="2" marker-end="url(#axis3d)"/>
+  <text x="125" y="72" font-size="15" fill="#333" font-style="italic">z</text>
+
+  <!-- 原点 -->
+  <text x="100" y="360" font-size="14" fill="#555">O</text>
+
+  <!-- x 轴刻度 -->
+  <g font-size="12" text-anchor="middle" fill="#666">
+    <line x1="190" y1="335" x2="190" y2="345" stroke="#999"/>
+    <text x="190" y="360">1</text>
+    <line x1="260" y1="335" x2="260" y2="345" stroke="#999"/>
+    <text x="260" y="360">2</text>
+    <line x1="330" y1="335" x2="330" y2="345" stroke="#999"/>
+    <text x="330" y="360">3</text>
+  </g>
+
+  <!-- z 轴刻度 -->
+  <g font-size="12" text-anchor="middle" fill="#666">
+    <line x1="115" y1="270" x2="125" y2="270" stroke="#999"/>
+    <text x="105" y="274">1</text>
+    <line x1="115" y1="200" x2="125" y2="200" stroke="#999"/>
+    <text x="105" y="204">2</text>
+    <line x1="115" y1="130" x2="125" y2="130" stroke="#999"/>
+    <text x="105" y="134">3</text>
+  </g>
+
+  <!-- 向量 (2, 3, 2) 的虚线路径 -->
+  <!-- 沿 x 走 2：到 (260, 340) -->
+  <line x1="120" y1="340" x2="260" y2="340" stroke="#bbb" stroke-dasharray="5,4" stroke-width="1.5"/>
+  <!-- 沿 y 走 3：到 (260+3*35*0.707, 340-3*35*0.707) = (334, 266) -->
+  <line x1="260" y1="340" x2="334" y2="266" stroke="#bbb" stroke-dasharray="5,4" stroke-width="1.5"/>
+  <!-- 沿 z 走 2：到 (334, 266-2*35) = (334, 196) -->
+  <line x1="334" y1="266" x2="334" y2="196" stroke="#bbb" stroke-dasharray="5,4" stroke-width="1.5"/>
+
+  <!-- 向量 (2, 3, 2) -->
+  <line x1="120" y1="340" x2="334" y2="196" stroke="#e63946" stroke-width="3" marker-end="url(#vec3d)"/>
+
+  <!-- 向量标签 -->
+  <text x="342" y="188" font-size="15" fill="#e63946" font-weight="bold">(2, 3, 2)</text>
+
+  <!-- 分量标注 -->
+  <text x="260" y="362" font-size="12" fill="#666" text-anchor="middle">2</text>
+  <text x="305" y="298" font-size="12" fill="#666" text-anchor="middle">3</text>
+  <text x="346" y="230" font-size="12" fill="#666" text-anchor="middle">2</text>
+
+  <text x="300" y="400" font-size="13" fill="#888">三维坐标系（透视画法）</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="600" height="355" viewBox="0 0 600 355" role="img" aria-label="三个向量u=(2,1)、v=(1,2)、w=(3,3)，其中w等于u加v">\
+\<defs>\
+\<marker id="threeb" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#2563eb"/>\</marker>\
+\<marker id="threeo" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#e87928"/>\</marker>\
+\<marker id="threer" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#dc2626"/>\</marker>\
+\</defs>\
+\<rect width="600" height="355" fill="white"/>\
+\<g stroke="#e2e8f0">\
+\<path d="M85 25 V320 M135 25 V320 M185 25 V320 M235 25 V320 M285 25 V320 M335 25 V320 M385 25 V320 M435 25 V320 M485 25 V320"/>\
+\<path d="M45 50 H535 M45 100 H535 M45 150 H535 M45 200 H535 M45 250 H535 M45 300 H535"/>\
+\</g>\
+\<path d="M45 300 H540 M85 330 V20" stroke="#64748b" stroke-width="1.5"/>\
+\<path d="M85 300 L185 250" stroke="#2563eb" stroke-width="4" marker-end="url(#threeb)"/>\
+\<path d="M85 300 L135 200" stroke="#e87928" stroke-width="4" marker-end="url(#threeo)"/>\
+\<path d="M185 250 L235 150" stroke="#e87928" stroke-width="2.5" stroke-dasharray="6 5"/>\
+\<path d="M135 200 L235 150" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6 5"/>\
+\<path d="M85 300 L235 150" stroke="#dc2626" stroke-width="4" marker-end="url(#threer)"/>\
+\<g font-family="Arial,sans-serif" font-size="17" font-weight="600">\
+\<text x="163" y="275" fill="#2563eb">u\</text>\
+\<text x="101" y="197" fill="#e87928">v\</text>\
+\<text x="247" y="143" fill="#dc2626">w = u + v\</text>\
+\</g>\
+\<g font-family="Arial,sans-serif" font-size="14" fill="#475569">\
+\<text x="68" y="319">O\</text>\
+\<text x="545" y="307">x\</text>\<text x="73" y="19">y\</text>\
+\<text x="328" y="215">红色向量可以通过\</text>\
+\<text x="328" y="240">蓝色与橙色向量相加得到\</text>\
+\</g>\
+\</svg>

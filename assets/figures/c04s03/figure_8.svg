@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="315" viewBox="0 0 680 315">
+  <defs>
+    <marker id="green-9" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#059669"/>
+    </marker>
+    <marker id="red-9" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="680" height="315" fill="white"/>
+
+  <g stroke="#e5e7eb" stroke-width="1">
+    <path d="M45 40 H530 M45 80 H530 M45 120 H530 M45 160 H530 M45 200 H530 M45 240 H530 M45 280 H530"/>
+    <path d="M70 25 V290 M110 25 V290 M150 25 V290 M190 25 V290 M230 25 V290 M270 25 V290 M310 25 V290 M350 25 V290 M390 25 V290 M430 25 V290 M470 25 V290 M510 25 V290"/>
+  </g>
+
+  <path d="M40 240 H550" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M550 240 l-9 -5 v10 Z" fill="#64748b"/>
+  <path d="M150 293 V20" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M150 20 l-5 9 h10 Z" fill="#64748b"/>
+
+  <line x1="45" y1="240" x2="535" y2="240" stroke="#60a5fa" stroke-width="5" opacity=".35"/>
+
+  <line x1="150" y1="240" x2="390" y2="240" stroke="#059669" stroke-width="3.5" marker-end="url(#green-9)"/>
+  <line x1="150" y1="240" x2="230" y2="80" stroke="#dc2626" stroke-width="3.5" marker-end="url(#red-9)"/>
+
+  <circle cx="390" cy="240" r="5" fill="#059669"/>
+  <circle cx="230" cy="80" r="5" fill="#dc2626"/>
+
+  <line x1="230" y1="80" x2="230" y2="240" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5 4" opacity=".6"/>
+
+  <g font-family="Arial,sans-serif" font-size="15" fill="#334155">
+    <text x="555" y="235">x</text>
+    <text x="160" y="23">y</text>
+    <text x="133" y="260">O</text>
+    <text x="395" y="231" fill="#059669">b₁ = (3,0)</text>
+    <text x="244" y="78" fill="#dc2626">b₂ = (1,2)</text>
+    <text x="555" y="83" fill="#dc2626">b₂ 不在列空间</text>
+    <text x="555" y="107" fill="#dc2626">方程无解</text>
+    <text x="555" y="208" fill="#059669">b₁ 在列空间</text>
+    <text x="555" y="231" fill="#059669">方程有解</text>
+    <text x="310" y="281" fill="#2563eb">蓝色直线 = Col(B)</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="100%" viewBox="0 0 550 270" role="img" aria-label="LU分解总结：A由下三角矩阵L和上三角矩阵U相乘得到；L记录消元倍数，U记录消元结果。">\
+&#x20;\<rect width="550" height="270" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>\
+&#x20;\<text x="275" y="37" text-anchor="middle" fill="#0f172a" font-size="22" font-weight="600">A = L U\</text>\
+&#x20;\<g stroke="#334155" stroke-width="2.2" fill="none">\
+&#x20; \<path d="M38 84 H28 V180 H38 M139 84 H149 V180 H139"/>\
+&#x20; \<path d="M222 84 H212 V180 H222 M323 84 H333 V180 H323"/>\
+&#x20; \<path d="M411 84 H401 V180 H411 M512 84 H522 V180 H512"/>\
+&#x20;\</g>\
+&#x20;\<g font-size="18" text-anchor="middle" dominant-baseline="middle">\
+&#x20; \<text x="61" y="104" fill="#334155">2\</text>\<text x="112" y="104" fill="#334155">3\</text>\
+&#x20; \<text x="61" y="157" fill="#334155">4\</text>\<text x="112" y="157" fill="#334155">7\</text>\
+&#x20; \<text x="245" y="104" fill="#2563eb">1\</text>\<text x="296" y="104" fill="#94a3b8">0\</text>\
+&#x20; \<text x="245" y="157" fill="#16a34a" font-weight="600">2\</text>\<text x="296" y="157" fill="#2563eb">1\</text>\
+&#x20; \<text x="434" y="104" fill="#dc2626">2\</text>\<text x="485" y="104" fill="#dc2626">3\</text>\
+&#x20; \<text x="434" y="157" fill="#94a3b8">0\</text>\<text x="485" y="157" fill="#dc2626">1\</text>\
+&#x20;\</g>\
+&#x20;\<text x="180" y="139" fill="#334155" font-size="23" text-anchor="middle">=\</text>\
+&#x20;\<text x="369" y="139" fill="#334155" font-size="23" text-anchor="middle">×\</text>\
+&#x20;\<text x="88" y="215" fill="#334155" font-size="15" font-weight="600" text-anchor="middle">原矩阵 A\</text>\
+&#x20;\<text x="272" y="215" fill="#2563eb" font-size="15" font-weight="600" text-anchor="middle">下三角矩阵 L\</text>\
+&#x20;\<text x="462" y="215" fill="#dc2626" font-size="15" font-weight="600" text-anchor="middle">上三角矩阵 U\</text>\
+&#x20;\<text x="272" y="242" fill="#475569" font-size="13" text-anchor="middle">记录消元倍数\</text>\
+&#x20;\<text x="462" y="242" fill="#475569" font-size="13" text-anchor="middle">记录消元结果\</text>\
+&#x20;\</svg>

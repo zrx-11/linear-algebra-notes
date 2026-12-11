@@ -1,0 +1,44 @@
+<svg viewBox="-40 -200 440 400" width="100%" height="360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#9ca3af" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#16a34a" />
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#9333ea" />
+    </marker>
+  </defs>
+
+  <!-- 网格与坐标轴 -->
+  <line x1="0" y1="0" x2="360" y2="0" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <line x1="60" y1="160" x2="60" y2="-180" stroke="#9ca3af" stroke-width="1.5" marker-end="url(#arrow-gray)" />
+  <text x="365" y="5" font-size="13" fill="#6b7280" font-family="sans-serif">x</text>
+  <text x="65" y="-175" font-size="13" fill="#6b7280" font-family="sans-serif">y</text>
+
+  <!-- 不变方向的特征直线 (y = x) -->
+  <line x1="-20" y1="80" x2="260" y2="-200" stroke="#cbd5e1" stroke-dasharray="5,5" stroke-width="1.5" />
+  <text x="265" y="-180" font-size="12" fill="#64748b" font-family="sans-serif">特征直线 y = x</text>
+
+  <!-- 普通向量 u 与变换后的 Au -->
+  <!-- 尺度：原点在(60, 0)，单位长50px -->
+  <line x1="60" y1="0" x2="110" y2="0" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-blue)" />
+  <text x="85" y="20" font-size="13" fill="#2563eb" font-weight="bold" font-family="sans-serif">u (1, 0)</text>
+
+  <line x1="60" y1="0" x2="210" y2="-50" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow-red)" />
+  <text x="215" y="-55" font-size="13" fill="#dc2626" font-weight="bold" font-family="sans-serif">Au (3, 1) [方向发生偏转]</text>
+
+  <!-- 特征向量 v1 与变换后的 Av1 -->
+  <line x1="60" y1="0" x2="110" y2="-50" stroke="#16a34a" stroke-width="3" marker-end="url(#arrow-green)" />
+  <text x="65" y="-60" font-size="13" fill="#16a34a" font-weight="bold" font-family="sans-serif">v₁ (1, 1)</text>
+
+  <line x1="60" y1="0" x2="260" y2="-200" stroke="#9333ea" stroke-width="2.5" marker-end="url(#arrow-purple)" />
+  <text x="175" y="-140" font-size="13" fill="#9333ea" font-weight="bold" font-family="sans-serif">Av₁ = 4v₁ (4, 4) [仅拉伸，不偏转]</text>
+</svg>

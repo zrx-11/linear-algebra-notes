@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="100%" height="220">
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.1" />
+    </filter>
+  </defs>
+
+  <!-- 矩阵外框 -->
+  <rect x="30" y="30" width="180" height="160" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" filter="url(#shadow)" />
+  
+  <!-- 矩阵括号 -->
+  <path d="M 45 45 L 38 45 L 38 175 L 45 175" fill="none" stroke="#334155" stroke-width="2.5" />
+  <path d="M 195 45 L 202 45 L 202 175 L 195 175" fill="none" stroke="#334155" stroke-width="2.5" />
+
+  <!-- 被删除的第一行与第一列的遮罩高亮 -->
+  <rect x="42" y="55" width="156" height="30" fill="#fee2e2" opacity="0.6" />
+  <rect x="50" y="48" width="35" height="124" fill="#fee2e2" opacity="0.6" />
+
+  <!-- 矩阵元素 -->
+  <!-- Row 1 -->
+  <text x="67" y="75" font-family="monospace" font-size="16" fill="#dc2626" font-weight="bold" text-anchor="middle">a11</text>
+  <text x="120" y="75" font-family="monospace" font-size="16" fill="#94a3b8" text-anchor="middle">a12</text>
+  <text x="172" y="75" font-family="monospace" font-size="16" fill="#94a3b8" text-anchor="middle">a13</text>
+  <!-- Row 2 -->
+  <text x="67" y="118" font-family="monospace" font-size="16" fill="#94a3b8" text-anchor="middle">a21</text>
+  <text x="120" y="118" font-family="monospace" font-size="16" fill="#1e293b" font-weight="bold" text-anchor="middle">a22</text>
+  <text x="172" y="118" font-family="monospace" font-size="16" fill="#1e293b" font-weight="bold" text-anchor="middle">a23</text>
+  <!-- Row 3 -->
+  <text x="67" y="158" font-family="monospace" font-size="16" fill="#94a3b8" text-anchor="middle">a31</text>
+  <text x="120" y="158" font-family="monospace" font-size="16" fill="#1e293b" font-weight="bold" text-anchor="middle">a32</text>
+  <text x="172" y="158" font-family="monospace" font-size="16" fill="#1e293b" font-weight="bold" text-anchor="middle">a33</text>
+
+  <!-- 箭头与说明 -->
+  <path d="M 225 110 L 265 110" fill="none" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="245" y="98" font-family="sans-serif" font-size="12" fill="#64748b" text-anchor="middle">划去行 1 和列 1</text>
+
+  <!-- 子式结果 -->
+  <rect x="285" y="60" width="145" height="100" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="2" />
+  <text x="357" y="86" font-family="sans-serif" font-size="13" fill="#1d4ed8" font-weight="bold" text-anchor="middle">子式 M₁₁</text>
+  
+  <!-- 2x2 坚线 -->
+  <line x1="320" y1="98" x2="320" y2="148" stroke="#1e293b" stroke-width="1.5" />
+  <line x1="395" y1="98" x2="395" y2="148" stroke="#1e293b" stroke-width="1.5" />
+  <text x="340" y="118" font-family="monospace" font-size="15" fill="#1e293b" text-anchor="middle">a22</text>
+  <text x="375" y="118" font-family="monospace" font-size="15" fill="#1e293b" text-anchor="middle">a23</text>
+  <text x="340" y="142" font-family="monospace" font-size="15" fill="#1e293b" text-anchor="middle">a32</text>
+  <text x="375" y="142" font-family="monospace" font-size="15" fill="#1e293b" text-anchor="middle">a33</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+  <defs>
+    <marker id="m3blue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+    <marker id="m3orange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f97316"/>
+    </marker>
+  </defs>
+  <rect width="760" height="340" fill="#ffffff"/>
+  <line x1="380" y1="40" x2="380" y2="310" stroke="#e2e8f0" stroke-width="2"/>
+
+  <!-- 左图 -->
+  <line x1="60" y1="180" x2="320" y2="180" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="180" y1="50" x2="180" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="325" y="185" font-size="14" fill="#64748b">x</text>
+  <text x="185" y="45" font-size="14" fill="#64748b">y</text>
+  <text x="162" y="198" font-size="13" fill="#64748b">O</text>
+
+  <line x1="60" y1="180" x2="320" y2="180" stroke="#93c5fd" stroke-width="9" stroke-linecap="round"/>
+  <line x1="180" y1="180" x2="220" y2="180" stroke="#2563eb" stroke-width="2.5" marker-end="url(#m3blue)"/>
+  <text x="225" y="198" font-size="15" fill="#2563eb" font-style="italic">u=(1,0)</text>
+  <text x="110" y="330" font-size="14" fill="#1e40af">Span{(1,0)}：整条 x 轴</text>
+
+  <!-- 右图 -->
+  <line x1="440" y1="180" x2="700" y2="180" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="560" y1="40" x2="560" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="705" y="185" font-size="14" fill="#64748b">x</text>
+  <text x="565" y="35" font-size="14" fill="#64748b">y</text>
+  <text x="542" y="198" font-size="13" fill="#64748b">O</text>
+
+  <line x1="500" y1="300" x2="650" y2="0" stroke="#c4b5fd" stroke-width="9" stroke-linecap="round"/>
+  <line x1="560" y1="180" x2="590" y2="120" stroke="#2563eb" stroke-width="2.5" marker-end="url(#m3blue)"/>
+  <line x1="560" y1="180" x2="620" y2="60" stroke="#f97316" stroke-width="2.5" marker-end="url(#m3orange)"/>
+  <text x="596" y="132" font-size="15" fill="#2563eb" font-style="italic">p=(1,2)</text>
+  <text x="628" y="54" font-size="15" fill="#f97316" font-style="italic">q=2p</text>
+  <text x="490" y="330" font-size="14" fill="#6d28d9">Span{(1,2),(2,4)}：只是这一条斜线</text>
+</svg>

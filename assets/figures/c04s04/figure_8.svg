@@ -1,0 +1,27 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="620" height="355" viewBox="0 0 620 355" role="img" aria-label="三维空间中三个向量都在xy平面内，其中c=a+b，因此线性相关">\
+\<defs>\
+\<marker id="copb" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#2563eb"/>\</marker>\
+\<marker id="copo" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#e87928"/>\</marker>\
+\<marker id="copr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#dc2626"/>\</marker>\
+\</defs>\
+\<rect width="620" height="355" fill="white"/>\
+\<polygon points="130,238 365,296 510,190 275,132" fill="#dbeafe" fill-opacity=".5" stroke="#94a3b8" stroke-width="1.5"/>\
+\<path d="M130 238 L410 308 M130 238 L355 76 M130 238 V35" stroke="#64748b" stroke-width="1.5"/>\
+\<path d="M130 238 L247 267" stroke="#2563eb" stroke-width="4" marker-end="url(#copb)"/>\
+\<path d="M130 238 L226 169" stroke="#e87928" stroke-width="4" marker-end="url(#copo)"/>\
+\<path d="M247 267 L343 198" stroke="#e87928" stroke-width="2" stroke-dasharray="6 4"/>\
+\<path d="M226 169 L343 198" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4"/>\
+\<path d="M130 238 L343 198" stroke="#dc2626" stroke-width="4" marker-end="url(#copr)"/>\
+\<g font-family="Arial,sans-serif" font-size="16" font-weight="600">\
+\<text x="243" y="291" fill="#2563eb">a\</text>\
+\<text x="223" y="155" fill="#e87928">b\</text>\
+\<text x="344" y="188" fill="#dc2626">c = a + b\</text>\
+\</g>\
+\<g font-family="Arial,sans-serif" font-size="15" fill="#475569">\
+\<text x="416" y="321">x\</text>\<text x="359" y="70">y\</text>\<text x="117" y="28">z\</text>\
+\<text x="111" y="256">O\</text>\
+\<text x="375" y="245">xy 平面\</text>\
+\<text x="360" y="55">三个向量都没有\</text>\
+\<text x="360" y="78">离开 xy 平面\</text>\
+\</g>\
+\</svg>

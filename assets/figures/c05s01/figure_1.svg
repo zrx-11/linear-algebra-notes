@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="365" viewBox="0 0 900 365">
+  <defs>
+    <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#2675C8"/></marker>
+    <marker id="arrOrange" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#E58A2B"/></marker>
+    <marker id="arrDark" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#333F50"/></marker>
+    <marker id="axisArrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L5 3 L0 6 Z" fill="#666"/></marker>
+  </defs>
+  <rect width="900" height="365" fill="white"/>
+  <text x="205" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#263648">变换前</text>
+  <text x="665" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#263648">变换后：T(x,y) = (2x,y)</text>
+  <g stroke="#E6EAF0" stroke-width="1">
+    <path d="M75 90 V315 M120 90 V315 M165 90 V315 M210 90 V315 M255 90 V315 M75 135 H300 M75 180 H300 M75 225 H300 M75 270 H300 M75 315 H300"/>
+    <path d="M455 90 V315 M500 90 V315 M545 90 V315 M590 90 V315 M635 90 V315 M680 90 V315 M725 90 V315 M770 90 V315 M455 135 H800 M455 180 H800 M455 225 H800 M455 270 H800 M455 315 H800"/>
+  </g>
+  <g stroke="#777" stroke-width="1.5" fill="none" marker-end="url(#axisArrow)">
+    <path d="M65 270 H310"/>
+    <path d="M120 325 V65"/>
+    <path d="M445 270 H810"/>
+    <path d="M500 325 V65"/>
+  </g>
+  <g fill="#555" font-size="12">
+    <text x="306" y="289">x</text><text x="128" y="72">y</text><text x="806" y="289">x</text><text x="508" y="72">y</text>
+    <text x="108" y="286">O</text><text x="488" y="286">O</text>
+  </g>
+  <g stroke="#9AA6B2" stroke-width="1.5" stroke-dasharray="5 4" fill="none">
+    <path d="M165 225 L210 225 L165 270"/>
+    <path d="M590 225 L680 225 L590 270"/>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M120 270 L165 225" stroke="#2675C8" marker-end="url(#arrBlue)"/>
+    <path d="M120 270 L165 270" stroke="#E58A2B" marker-end="url(#arrOrange)"/>
+    <path d="M120 270 L210 225" stroke="#333F50" marker-end="url(#arrDark)"/>
+    <path d="M500 270 L590 225" stroke="#2675C8" marker-end="url(#arrBlue)"/>
+    <path d="M500 270 L590 270" stroke="#E58A2B" marker-end="url(#arrOrange)"/>
+    <path d="M500 270 L680 225" stroke="#333F50" marker-end="url(#arrDark)"/>
+  </g>
+  <g font-size="14" font-weight="bold">
+    <text x="153" y="207" fill="#2675C8">u=(1,1)</text>
+    <text x="165" y="292" fill="#E58A2B">v=(1,0)</text>
+    <text x="210" y="207" fill="#333F50">u+v=(2,1)</text>
+    <text x="575" y="207" fill="#2675C8">T(u)=(2,1)</text>
+    <text x="592" y="292" fill="#E58A2B">T(v)=(2,0)</text>
+    <text x="680" y="207" fill="#333F50">T(u+v)=(4,1)</text>
+  </g>
+  <text x="450" y="350" text-anchor="middle" font-size="13" fill="#596579">观察：两边的平行四边形加法关系保持不变。</text>
+</svg>

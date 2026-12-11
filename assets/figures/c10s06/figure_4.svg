@@ -1,0 +1,14 @@
+<svg viewBox="0 0 520 300" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <line x1="80" y1="240" x2="460" y2="240" stroke="#333" stroke-width="2"/>
+  <line x1="80" y1="240" x2="80" y2="40" stroke="#333" stroke-width="2"/>
+  <text x="430" y="265" font-size="14" fill="#333">主成分</text>
+  <text x="30" y="45" font-size="14" fill="#333">方差</text>
+  <rect x="150" y="60" width="50" height="180" fill="#e53e3e"/>
+  <rect x="260" y="235" width="50" height="5" fill="#38a169"/>
+  <text x="160" y="50" font-size="14" fill="#e53e3e">λ1≈7.55</text>
+  <text x="260" y="230" font-size="14" fill="#38a169">λ2≈0.01</text>
+  <text x="135" y="270" font-size="14" fill="#333">第 1 个</text>
+  <text x="245" y="270" font-size="14" fill="#333">第 2 个</text>
+  <text x="330" y="120" font-size="15" fill="#333">EVR(1)≈99.8%</text>
+  <text x="330" y="145" font-size="14" fill="#666">第一个成分几乎保留全部方差</text>
+</svg>

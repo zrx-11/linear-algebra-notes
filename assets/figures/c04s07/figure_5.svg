@@ -1,0 +1,28 @@
+<svg width="100%" viewBox="0 0 620 320" xmlns="http\://www\.w3.org/2000/svg" role="img" aria-label="二维平面中第三个列向量是前两个列向量之和">\
+&#x20; \<defs>\
+&#x20;   \<marker id="axis-5" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6" stroke="#64748b" fill="none"/>\</marker>\
+&#x20;   \<marker id="v1-5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6" stroke="#2563eb" fill="none" stroke-width="1.5"/>\</marker>\
+&#x20;   \<marker id="v2-5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6" stroke="#059669" fill="none" stroke-width="1.5"/>\</marker>\
+&#x20;   \<marker id="v3-5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6" stroke="#ea580c" fill="none" stroke-width="1.5"/>\</marker>\
+&#x20; \</defs>\
+&#x20; \<g stroke="#e2e8f0">\
+&#x20;   \<path d="M70 55 H535 M70 105 H535 M70 155 H535 M70 205 H535 M70 255 H535"/>\
+&#x20;   \<path d="M100 45 V265 M150 45 V265 M200 45 V265 M250 45 V265 M300 45 V265 M350 45 V265 M400 45 V265 M450 45 V265 M500 45 V265"/>\
+&#x20; \</g>\
+&#x20; \<g stroke="#64748b" stroke-width="1.8" marker-end="url(#axis-5)">\
+&#x20;   \<line x1="73" y1="255" x2="554" y2="255"/>\
+&#x20;   \<line x1="150" y1="283" x2="150" y2="37"/>\
+&#x20; \</g>\
+&#x20; \<text x="560" y="265" font-size="15" fill="#475569">x\</text>\
+&#x20; \<text x="135" y="31" font-size="15" fill="#475569">y\</text>\
+&#x20; \<text x="132" y="273" font-size="14" fill="#475569">O\</text>\
+&#x20; \<line x1="150" y1="255" x2="300" y2="255" stroke="#2563eb" stroke-width="3.5" marker-end="url(#v1-5)"/>\
+&#x20; \<line x1="150" y1="255" x2="150" y2="105" stroke="#059669" stroke-width="3.5" marker-end="url(#v2-5)"/>\
+&#x20; \<line x1="150" y1="255" x2="300" y2="105" stroke="#ea580c" stroke-width="3.5" marker-end="url(#v3-5)"/>\
+&#x20; \<line x1="300" y1="255" x2="300" y2="105" stroke="#059669" stroke-width="2" stroke-dasharray="5 5"/>\
+&#x20; \<line x1="150" y1="105" x2="300" y2="105" stroke="#2563eb" stroke-width="2" stroke-dasharray="5 5"/>\
+&#x20; \<text x="306" y="273" font-size="16" fill="#2563eb">a₁\</text>\
+&#x20; \<text x="113" y="102" font-size="16" fill="#059669">a₂\</text>\
+&#x20; \<text x="309" y="99" font-size="16" fill="#c2410c">a₃ = a₁ + a₂\</text>\
+&#x20; \<text x="310" y="304" text-anchor="middle" font-size="14" fill="#475569">第三个方向可以由前两个方向组合得到\</text>\
+\</svg>

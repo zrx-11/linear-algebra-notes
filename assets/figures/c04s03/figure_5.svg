@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="315" viewBox="0 0 680 315">
+  <defs>
+    <marker id="g-blue-5" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="g-orange-5" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#ea580c"/>
+    </marker>
+  </defs>
+
+  <rect width="680" height="315" fill="white"/>
+
+  <rect x="28" y="38" width="290" height="235" fill="#dbeafe" opacity=".35"/>
+  <rect x="362" y="38" width="290" height="235" fill="#dbeafe" opacity=".35"/>
+
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M48 70 H298 M48 110 H298 M48 150 H298 M48 190 H298 M48 230 H298"/>
+    <path d="M78 48 V263 M118 48 V263 M158 48 V263 M198 48 V263 M238 48 V263 M278 48 V263"/>
+    <path d="M382 70 H632 M382 110 H632 M382 150 H632 M382 190 H632 M382 230 H632"/>
+    <path d="M412 48 V263 M452 48 V263 M492 48 V263 M532 48 V263 M572 48 V263 M612 48 V263"/>
+  </g>
+
+  <g stroke="#64748b" stroke-width="1.5">
+    <path d="M40 190 H305 M110 265 V45"/>
+    <path d="M374 190 H639 M444 265 V45"/>
+  </g>
+
+  <line x1="110" y1="190" x2="190" y2="190" stroke="#2563eb" stroke-width="3.5" marker-end="url(#g-blue-5)"/>
+  <line x1="110" y1="190" x2="110" y2="110" stroke="#ea580c" stroke-width="3.5" marker-end="url(#g-orange-5)"/>
+
+  <line x1="444" y1="190" x2="564" y2="150" stroke="#2563eb" stroke-width="3.5" marker-end="url(#g-blue-5)"/>
+  <line x1="444" y1="190" x2="484" y2="70" stroke="#ea580c" stroke-width="3.5" marker-end="url(#g-orange-5)"/>
+
+  <g font-family="Arial,sans-serif" font-size="15" fill="#334155">
+    <text x="88" y="20" font-weight="bold">生成集 S₁</text>
+    <text x="423" y="20" font-weight="bold">生成集 S₂</text>
+    <text x="194" y="182" fill="#2563eb">e₁</text>
+    <text x="119" y="108" fill="#ea580c">e₂</text>
+    <text x="565" y="143" fill="#2563eb">v₁</text>
+    <text x="492" y="68" fill="#ea580c">v₂</text>
+    <text x="117" y="282" fill="#64748b">span(S₁) = R²</text>
+    <text x="455" y="282" fill="#64748b">span(S₂) = R²</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="100%" viewBox="0 0 565 385" role="img" aria-label="向量(1,1)先经过U到达(5,1)，再经过L到达(5,11)，并标出水平与竖直坐标变化。">\
+&#x20;\<defs>\
+&#x20; \<marker id="lu-vaxis" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6 Z" fill="#64748b"/>\</marker>\
+&#x20; \<marker id="lu-v1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\<path d="M0 0 L8 4 L0 8 Z" fill="#2563eb"/>\</marker>\
+&#x20; \<marker id="lu-v2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\<path d="M0 0 L8 4 L0 8 Z" fill="#16a34a"/>\</marker>\
+&#x20; \<marker id="lu-v3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\<path d="M0 0 L8 4 L0 8 Z" fill="#dc2626"/>\</marker>\
+&#x20;\</defs>\
+&#x20;\<rect width="565" height="385" rx="10" fill="#fff"/>\
+&#x20;\<g stroke="#e2e8f0" stroke-width="1">\
+&#x20; \<path d="M95 28 V330 M145 28 V330 M195 28 V330 M245 28 V330 M295 28 V330 M345 28 V330 M395 28 V330"/>\
+&#x20; \<path d="M55 320 H430 M55 295 H430 M55 270 H430 M55 245 H430 M55 220 H430 M55 195 H430 M55 170 H430 M55 145 H430 M55 120 H430 M55 95 H430 M55 70 H430 M55 45 H430"/>\
+&#x20;\</g>\
+&#x20;\<line x1="55" y1="320" x2="440" y2="320" stroke="#64748b" stroke-width="1.7" marker-end="url(#lu-vaxis)"/>\
+&#x20;\<line x1="95" y1="334" x2="95" y2="17" stroke="#64748b" stroke-width="1.7" marker-end="url(#lu-vaxis)"/>\
+&#x20;\<g fill="#64748b" font-size="12" text-anchor="middle">\
+&#x20; \<text x="145" y="339">1\</text>\<text x="195" y="339">2\</text>\<text x="245" y="339">3\</text>\<text x="295" y="339">4\</text>\<text x="345" y="339">5\</text>\<text x="395" y="339">6\</text>\
+&#x20; \<text x="80" y="299">1\</text>\<text x="80" y="249">3\</text>\<text x="80" y="199">5\</text>\<text x="80" y="149">7\</text>\<text x="80" y="99">9\</text>\<text x="76" y="49">11\</text>\
+&#x20;\</g>\
+&#x20;\<text x="447" y="325" font-size="14" fill="#475569">x\</text>\<text x="99" y="16" font-size="14" fill="#475569">y\</text>\<text x="80" y="335" fill="#475569" font-size="12">O\</text>\
+&#x20;\<line x1="95" y1="320" x2="145" y2="295" stroke="#2563eb" stroke-width="3" marker-end="url(#lu-v1)"/>\
+&#x20;\<line x1="95" y1="320" x2="345" y2="295" stroke="#16a34a" stroke-width="3" marker-end="url(#lu-v2)"/>\
+&#x20;\<line x1="95" y1="320" x2="345" y2="45" stroke="#dc2626" stroke-width="3" marker-end="url(#lu-v3)"/>\
+&#x20;\<line x1="145" y1="295" x2="345" y2="295" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="7 4"/>\
+&#x20;\<line x1="345" y1="295" x2="345" y2="45" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 4"/>\
+&#x20;\<circle cx="145" cy="295" r="4.5" fill="#2563eb"/>\
+&#x20;\<circle cx="345" cy="295" r="4.5" fill="#16a34a"/>\
+&#x20;\<circle cx="345" cy="45" r="4.5" fill="#dc2626"/>\
+&#x20;\<text x="151" y="278" font-size="15" font-weight="600" fill="#2563eb">v=(1,1)\</text>\
+&#x20;\<text x="350" y="286" font-size="15" fill="#15803d">Uv=(5,1)\</text>\
+&#x20;\<text x="353" y="43" font-size="15" font-weight="600" fill="#dc2626">Av=(5,11)\</text>\
+&#x20;\<text x="222" y="286" font-size="13" fill="#15803d">横坐标 +4\</text>\
+&#x20;\<text x="352" y="175" font-size="13" fill="#b91c1c">纵坐标 +10\</text>\
+&#x20;\<g font-size="12" fill="#475569">\
+&#x20; \<text x="95" y="370">蓝色：原向量\</text>\
+&#x20; \<text x="230" y="370">绿色：经过 U\</text>\
+&#x20; \<text x="375" y="370">红色：再经过 L\</text>\
+&#x20;\</g>\
+&#x20;\</svg>

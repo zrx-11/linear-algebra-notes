@@ -1,0 +1,40 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="660" height="355" viewBox="0 0 660 355">\
+&#x20; \<defs>\
+&#x20;   \<marker id="null-axis" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0L6 3L0 6Z" fill="#64748b"/>\
+&#x20;   \</marker>\
+&#x20;   \<marker id="null-blue" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0L7 3L0 6Z" fill="#2563eb"/>\
+&#x20;   \</marker>\
+&#x20; \</defs>\
+&#x20; \<rect width="660" height="355" fill="white"/>\
+&#x20; \<text x="24" y="28" font-size="18" font-weight="bold" fill="#0f172a">输入平面中的零空间\</text>\
+&#x20; \<g stroke="#e2e8f0" stroke-width="1">\
+&#x20;   \<path d="M50 60V310 M100 60V310 M150 60V310 M200 60V310 M250 60V310 M300 60V310 M350 60V310 M400 60V310"/>\
+&#x20;   \<path d="M30 85H420 M30 135H420 M30 185H420 M30 235H420 M30 285H420"/>\
+&#x20; \</g>\
+&#x20; \<g stroke="#64748b" stroke-width="1.5" marker-end="url(#null-axis)">\
+&#x20;   \<path d="M30 185H425"/>\
+&#x20;   \<path d="M225 323V43"/>\
+&#x20; \</g>\
+&#x20; \<text x="429" y="190" font-size="16">x\</text>\
+&#x20; \<text x="235" y="45" font-size="16">y\</text>\
+&#x20; \<text x="209" y="204" font-size="14">O\</text>\
+&#x20; \<path d="M30 87.5L420 282.5" stroke="#2563eb" stroke-width="4"/>\
+&#x20; \<path d="M225 185L125 135" stroke="#2563eb" stroke-width="3" marker-end="url(#null-blue)"/>\
+&#x20; \<circle cx="125" cy="135" r="5" fill="#2563eb"/>\
+&#x20; \<circle cx="325" cy="235" r="5" fill="#2563eb"/>\
+&#x20; \<circle cx="225" cy="185" r="5" fill="#0f172a"/>\
+&#x20; \<text x="47" y="122" font-size="15" fill="#1d4ed8">(-2, 1)\</text>\
+&#x20; \<text x="335" y="252" font-size="15" fill="#1d4ed8">(2, -1)\</text>\
+&#x20; \<path d="M125 135L125 185" stroke="#94a3b8" stroke-dasharray="4 4"/>\
+&#x20; \<path d="M125 135L225 135" stroke="#94a3b8" stroke-dasharray="4 4"/>\
+&#x20; \<g fill="#1e293b">\
+&#x20;   \<text x="458" y="99" font-size="16" font-weight="bold">蓝色直线：\</text>\
+&#x20;   \<text x="458" y="126" font-size="17" fill="#2563eb">x + 2y = 0\</text>\
+&#x20;   \<text x="458" y="175" font-size="15">线上任意输入：\</text>\
+&#x20;   \<text x="458" y="204" font-size="16">(-2t, t)\</text>\
+&#x20;   \<text x="458" y="253" font-size="15">对应的输出：\</text>\
+&#x20;   \<text x="458" y="282" font-size="16" fill="#15803d">(0, 0, 0)\</text>\
+&#x20; \</g>\
+\</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13">
+  <defs>
+    <marker id="arr1" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 z" fill="#7a4fa3"/>
+    </marker>
+  </defs>
+  <line x1="40" y1="320" x2="460" y2="320" stroke="#999" stroke-width="1"/>
+  <line x1="100" y1="355" x2="100" y2="30" stroke="#999" stroke-width="1"/>
+  <polygon points="460,320 452,316 452,324" fill="#999"/>
+  <polygon points="100,30 96,38 104,38" fill="#999"/>
+  <text x="464" y="325" fill="#666">x</text>
+  <text x="106" y="38" fill="#666">y</text>
+
+  <polygon points="125,295 200,295 200,220 125,220" fill="#4a7ebb" fill-opacity="0.22" stroke="#2b5d9a" stroke-width="2"/>
+  <text x="118" y="312" fill="#2b5d9a" font-size="12">原图形</text>
+
+  <polygon points="225,220 300,220 300,145 225,145" fill="#3a9e6f" fill-opacity="0.22" stroke="#217a4c" stroke-width="2"/>
+  <text x="305" y="150" fill="#217a4c" font-size="12">平移后的图形</text>
+
+  <line x1="125" y1="295" x2="223" y2="222" stroke="#7a4fa3" stroke-width="2" marker-end="url(#arr1)"/>
+  <line x1="100" y1="320" x2="198" y2="247" stroke="#7a4fa3" stroke-width="2" marker-end="url(#arr1)"/>
+
+  <circle cx="100" cy="320" r="4" fill="#111"/>
+  <text x="86" y="337" font-weight="bold" fill="#111">O</text>
+  <circle cx="200" cy="245" r="4" fill="#7a4fa3"/>
+  <text x="205" y="242" fill="#7a4fa3">O + b</text>
+  <text x="228" y="188" fill="#7a4fa3" font-size="12">每个点都移动同一个 b</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg viewBox="0 0 480 400" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="14">
+  <defs>
+    <marker id="f1-ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#475569"/>
+    </marker>
+    <marker id="f1-bl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="f1-gr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <line x1="60" y1="320" x2="455" y2="320" stroke="#475569" stroke-width="1.5" marker-end="url(#f1-ax)"/>
+  <line x1="140" y1="380" x2="140" y2="45" stroke="#475569" stroke-width="1.5" marker-end="url(#f1-ax)"/>
+  <text x="458" y="338" fill="#475569">x</text>
+  <text x="122" y="50" fill="#475569">y</text>
+
+  <line x1="140" y1="320" x2="180" y2="320" stroke="#16a34a" stroke-width="3" marker-end="url(#f1-gr)"/>
+  <line x1="140" y1="320" x2="140" y2="280" stroke="#16a34a" stroke-width="3" marker-end="url(#f1-gr)"/>
+  <text x="152" y="345" fill="#16a34a">I 的第一列 (1,0)</text>
+  <text x="148" y="268" fill="#16a34a">I 的第二列 (0,1)</text>
+
+  <line x1="140" y1="320" x2="220" y2="280" stroke="#2563eb" stroke-width="3" marker-end="url(#f1-bl)"/>
+  <text x="228" y="276" fill="#2563eb">v = (2,1)</text>
+  <text x="228" y="296" fill="#2563eb">Iv 与它完全重合</text>
+</svg>

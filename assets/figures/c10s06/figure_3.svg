@@ -1,0 +1,22 @@
+<svg viewBox="0 0 520 360" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="arrow3" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  <line x1="80" y1="180" x2="430" y2="180" stroke="#333" stroke-width="2" marker-end="url(#arrow3)"/>
+  <line x1="250" y1="320" x2="250" y2="50" stroke="#333" stroke-width="2" marker-end="url(#arrow3)"/>
+  <ellipse cx="250" cy="180" rx="150" ry="25" fill="#edf2f7" stroke="#718096" stroke-width="2" transform="rotate(-43 250 180)"/>
+  <line x1="250" y1="180" x2="350" y2="80" stroke="#e53e3e" stroke-width="4" marker-end="url(#arrow3)"/>
+  <line x1="250" y1="180" x2="150" y2="80" stroke="#38a169" stroke-width="4" marker-end="url(#arrow3)"/>
+  <text x="355" y="75" font-size="15" fill="#e53e3e">u1：大方差方向</text>
+  <text x="70" y="75" font-size="15" fill="#38a169">u2：小方差方向</text>
+  <circle cx="130" cy="292" r="5" fill="#2b6cb0"/>
+  <circle cx="170" cy="256" r="5" fill="#2b6cb0"/>
+  <circle cx="210" cy="224" r="5" fill="#2b6cb0"/>
+  <circle cx="250" cy="176" r="5" fill="#2b6cb0"/>
+  <circle cx="290" cy="140" r="5" fill="#2b6cb0"/>
+  <circle cx="330" cy="100" r="5" fill="#2b6cb0"/>
+  <circle cx="370" cy="72" r="5" fill="#2b6cb0"/>
+  <text x="275" y="285" font-size="14" fill="#666">椭圆的长短和方向由 Σ 决定</text>
+</svg>

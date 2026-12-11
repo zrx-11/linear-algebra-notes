@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="300" viewBox="0 0 610 300">
+  <defs>
+    <marker id="a7blue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#2563eb"/>
+    </marker>
+    <marker id="a7red" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0 0L6 3L0 6Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="610" height="300" fill="white"/>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <path d="M60 30V270 M100 30V270 M140 30V270 M180 30V270 M220 30V270 M260 30V270 M300 30V270 M340 30V270"/>
+    <path d="M40 50H360 M40 90H360 M40 130H360 M40 170H360 M40 210H360 M40 250H360"/>
+  </g>
+  <g stroke="#666" stroke-width="1.4">
+    <path d="M40 250H370"/>
+    <path d="M100 275V20"/>
+  </g>
+  <path d="M90 270L210 30" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M100 250L140 170" stroke="#2563eb" stroke-width="4" marker-end="url(#a7blue)"/>
+  <path d="M100 250L220 10" stroke="#dc2626" stroke-width="3" marker-end="url(#a7red)"/>
+  <g font-family="Arial, sans-serif" font-size="16">
+    <text x="84" y="268" fill="#444">O</text>
+    <text x="145" y="166" fill="#2563eb">b=(1,2)</text>
+    <text x="225" y="32" fill="#dc2626">v=(3,6)</text>
+    <text x="405" y="85" fill="#333" font-weight="bold">直线 L：y=2x</text>
+    <text x="405" y="130" fill="#2563eb">基：{(1,2)}</text>
+    <text x="405" y="165" fill="#dc2626">v=3b</text>
+    <text x="405" y="200" fill="#333">坐标：(3)</text>
+  </g>
+</svg>

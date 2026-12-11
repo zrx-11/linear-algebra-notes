@@ -1,0 +1,26 @@
+<svg viewBox="0 0 440 320" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif" font-size="13">
+  <defs>
+    <marker id="f2-gray" markerWidth="9" markerHeight="9" refX="8" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#94a3b8"/></marker>
+    <marker id="f2-orange" markerWidth="9" markerHeight="9" refX="8" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#ea580c"/></marker>
+    <marker id="f2-green" markerWidth="9" markerHeight="9" refX="8" refY="3.5" orient="auto"><path d="M0,0 L8,3.5 L0,7 Z" fill="#0d9488"/></marker>
+  </defs>
+
+  <line x1="30" y1="270" x2="425" y2="270" stroke="#cbd5e1" stroke-width="1.5" marker-end="url(#f2-gray)"/>
+  <line x1="80" y1="315" x2="80" y2="25" stroke="#cbd5e1" stroke-width="1.5" marker-end="url(#f2-gray)"/>
+  <text x="418" y="260" fill="#94a3b8" text-anchor="end">x</text>
+  <text x="90" y="34" fill="#94a3b8">y</text>
+
+  <line x1="50" y1="300" x2="325" y2="25" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="300" y="60" fill="#94a3b8" font-size="12">y = x</text>
+
+  <rect x="80" y="220" width="50" height="50" fill="#e2e8f0" fill-opacity="0.5" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <path d="M80,270 L180,220 L230,120 L130,170 Z" fill="#ede9fe" fill-opacity="0.8" stroke="#7c3aed" stroke-width="2"/>
+
+  <line x1="80" y1="270" x2="176" y2="223" stroke="#ea580c" stroke-width="2.5" marker-end="url(#f2-orange)"/>
+  <line x1="80" y1="270" x2="126" y2="173" stroke="#0d9488" stroke-width="2.5" marker-end="url(#f2-green)"/>
+
+  <text x="186" y="232" fill="#ea580c">Ae<tspan font-size="10" dy="3">1</tspan></text>
+  <text x="118" y="158" fill="#0d9488" text-anchor="end">Ae<tspan font-size="10" dy="3">2</tspan></text>
+  <text x="238" y="128" fill="#7c3aed" font-size="12">像</text>
+</svg>

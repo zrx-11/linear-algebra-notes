@@ -1,0 +1,29 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="660" height="335" viewBox="0 0 660 335">\
+&#x20; \<defs>\
+&#x20;   \<marker id="plane-axis" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0L6 3L0 6Z" fill="#64748b"/>\
+&#x20;   \</marker>\
+&#x20;   \<marker id="plane-blue" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0L7 3L0 6Z" fill="#2563eb"/>\
+&#x20;   \</marker>\
+&#x20; \</defs>\
+&#x20; \<rect width="660" height="335" fill="white"/>\
+&#x20; \<text x="28" y="29" font-size="18" font-weight="bold">矩阵 B 的列空间是三维空间中的一个平面\</text>\
+&#x20; \<polygon points="130,176 366,116 506,226 270,286" fill="#bfdbfe" fill-opacity=".7" stroke="#2563eb" stroke-width="2"/>\
+&#x20; \<g stroke="#64748b" stroke-width="1.7" marker-end="url(#plane-axis)">\
+&#x20;   \<path d="M306 202L526 260"/>\
+&#x20;   \<path d="M306 202L160 300"/>\
+&#x20;   \<path d="M306 202V48"/>\
+&#x20; \</g>\
+&#x20; \<text x="532" y="266" font-size="16">x\</text>\
+&#x20; \<text x="145" y="310" font-size="16">y\</text>\
+&#x20; \<text x="314" y="46" font-size="16">z\</text>\
+&#x20; \<circle cx="306" cy="202" r="5" fill="#0f172a"/>\
+&#x20; \<text x="314" y="221" font-size="14">O\</text>\
+&#x20; \<path d="M306 202L402 227" stroke="#2563eb" stroke-width="3" marker-end="url(#plane-blue)"/>\
+&#x20; \<path d="M306 202L242 245" stroke="#16a34a" stroke-width="3"/>\
+&#x20; \<text x="405" y="213" font-size="15" fill="#1d4ed8">(1,0,0)\</text>\
+&#x20; \<text x="164" y="248" font-size="15" fill="#15803d">(0,1,0)\</text>\
+&#x20; \<text x="470" y="115" font-size="18" fill="#1d4ed8">z = 0\</text>\
+&#x20; \<text x="460" y="148" font-size="14" fill="#475569">蓝色平面是 C(B)\</text>\
+\</svg>

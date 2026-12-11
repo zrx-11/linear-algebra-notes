@@ -1,0 +1,45 @@
+<svg viewBox="0 0 520 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景 -->
+  <rect width="520" height="400" fill="#fafafa"/>
+  
+  <!-- 坐标轴（透视表现三维） -->
+  <line x1="100" y1="340" x2="460" y2="340" stroke="#888" stroke-width="1.5"/>
+  <line x1="100" y1="340" x2="100" y2="40" stroke="#888" stroke-width="1.5"/>
+  <line x1="100" y1="340" x2="20" y2="270" stroke="#888" stroke-width="1.5"/>
+  
+  <text x="468" y="345" font-size="13" fill="#555">x</text>
+  <text x="100" y="32" font-size="13" fill="#555">z</text>
+  <text x="8" y="268" font-size="13" fill="#555">y</text>
+  
+  <!-- 三个列向量方向 -->
+  <!-- 第一列 (1,1,1) -->
+  <line x1="100" y1="340" x2="220" y2="220" stroke="#e63946" stroke-width="3" marker-end="url(#arrowRed)"/>
+  <circle cx="220" cy="220" r="4" fill="#e63946"/>
+  <text x="228" y="215" font-size="13" fill="#e63946" font-weight="bold">a₁</text>
+  
+  <!-- 第二列 (1,1.0001,2) 近似第一列但z方向高一点 -->
+  <line x1="100" y1="340" x2="235" y2="185" stroke="#2a9d8f" stroke-width="3" marker-end="url(#arrowGreen)"/>
+  <circle cx="235" cy="185" r="4" fill="#2a9d8f"/>
+  <text x="243" y="180" font-size="13" fill="#2a9d8f" font-weight="bold">a₂</text>
+  
+  <!-- 第三列 (1,2,3) -->
+  <line x1="100" y1="340" x2="300" y2="130" stroke="#264653" stroke-width="3" marker-end="url(#arrowBlue)"/>
+  <circle cx="300" cy="130" r="4" fill="#264653"/>
+  <text x="308" y="125" font-size="13" fill="#264653" font-weight="bold">a₃</text>
+  
+  <!-- 箭头定义 -->
+  <defs>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#e63946"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2a9d8f"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#264653"/>
+    </marker>
+  </defs>
+  
+  <!-- 标注 -->
+  <text x="180" y="375" font-size="12" fill="#555" text-anchor="middle">a₁ 与 a₂ 几乎重合，a₃ 也靠近它们的张成平面</text>
+</svg>

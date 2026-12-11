@@ -1,0 +1,39 @@
+<svg viewBox="-140 -140 680 280" width="100%" height="240" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="deg-arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#1E88E5" />
+    </marker>
+    <marker id="map-arrow2" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 8 5 L 0 8 z" fill="#333333" />
+    </marker>
+  </defs>
+
+  <!-- 左图：满秩圆 -->
+  <g transform="translate(0, 0)">
+    <line x1="-100" y1="0" x2="100" y2="0" stroke="#cccccc" stroke-width="1.5" />
+    <line x1="0" y1="100" x2="0" y2="-100" stroke="#cccccc" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="70" fill="#E3F2FD" fill-opacity="0.5" stroke="#1E88E5" stroke-width="2" />
+    <text x="0" y="115" text-anchor="middle" font-size="14" font-weight="bold">二维单位圆 (面积 > 0)</text>
+  </g>
+
+  <!-- 映射箭头 -->
+  <g transform="translate(140, 0)">
+    <path d="M 0 -15 Q 30 -30 60 -15" fill="none" stroke="#333333" stroke-width="2" marker-end="url(#map-arrow2)" />
+    <text x="30" y="-35" text-anchor="middle" font-size="14" font-weight="bold" fill="#333333">σ₂ = 0 压平</text>
+  </g>
+
+  <!-- 右图：退化为线段 -->
+  <g transform="translate(380, 0)">
+    <line x1="-120" y1="0" x2="120" y2="0" stroke="#cccccc" stroke-width="1.5" />
+    <line x1="0" y1="100" x2="0" y2="-100" stroke="#cccccc" stroke-width="1.5" />
+
+    <!-- 扁平化后的一维线段（沿 u1 方向倾斜） -->
+    <g transform="rotate(-30)">
+      <!-- 厚线段表示被压扁的椭圆 -->
+      <line x1="-100" y1="0" x2="100" y2="0" stroke="#1E88E5" stroke-width="5" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="100" y2="0" stroke="#D81B60" stroke-width="2.5" marker-end="url(#deg-arr)" />
+      <text x="105" y="5" fill="#D81B60" font-size="14" font-weight="bold">σ₁u₁</text>
+    </g>
+    <text x="0" y="115" text-anchor="middle" font-size="14" font-weight="bold">退化为一维线段 (秩 = 1)</text>
+  </g>
+</svg>

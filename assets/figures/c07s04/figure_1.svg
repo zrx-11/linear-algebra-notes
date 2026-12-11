@@ -1,0 +1,49 @@
+<svg viewBox="-1 -1 6 5" width="100%" height="320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- 箭头标记 -->
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#4B5563" />
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2563EB" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#DC2626" />
+    </marker>
+    <!-- 背景网格图案 -->
+    <pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse">
+      <path d="M 1 0 L 0 0 0 1" fill="none" stroke="#E5E7EB" stroke-width="0.04" />
+    </pattern>
+  </defs>
+
+  <g transform="translate(0, 4) scale(1, -1)">
+    <!-- 基础背景网格 -->
+    <rect x="-1" y="-1" width="7" height="6" fill="url(#grid)" />
+
+    <!-- 坐标轴 -->
+    <line x1="-0.8" y1="0" x2="5.2" y2="0" stroke="#9CA3AF" stroke-width="0.04" marker-end="url(#arrow)" />
+    <line x1="0" y1="-0.8" x2="0" y2="4.2" stroke="#9CA3AF" stroke-width="0.04" marker-end="url(#arrow)" />
+
+    <!-- 变换前的正方形 -->
+    <polygon points="0,0 1,0 1,1 0,1" fill="#93C5FD" fill-opacity="0.35" stroke="#3B82F6" stroke-width="0.04" stroke-dasharray="0.1,0.1" />
+
+    <!-- 变换后的平行四边形：顶点 (0,0), (4,1), (4,4), (0,3) -->
+    <polygon points="0,0 4,1 4,4 0,3" fill="#FCA5A5" fill-opacity="0.35" stroke="#EF4444" stroke-width="0.05" />
+
+    <!-- 变换前基向量 e1, e2 -->
+    <line x1="0" y1="0" x2="1" y2="0" stroke="#2563EB" stroke-width="0.07" stroke-dasharray="0.08,0.08" marker-end="url(#arrow-blue)" />
+    <line x1="0" y1="0" x2="0" y2="1" stroke="#2563EB" stroke-width="0.07" stroke-dasharray="0.08,0.08" marker-end="url(#arrow-blue)" />
+
+    <!-- 变换后向量 A*e1, A*e2 -->
+    <line x1="0" y1="0" x2="4" y2="1" stroke="#DC2626" stroke-width="0.08" marker-end="url(#arrow-red)" />
+    <line x1="0" y1="0" x2="0" y2="3" stroke="#DC2626" stroke-width="0.08" marker-end="url(#arrow-red)" />
+  </g>
+
+  <!-- 文字标注（SVG 屏幕坐标系） -->
+  <text x="50" y="275" font-family="sans-serif" font-size="12" fill="#2563EB" font-weight="bold">e₁</text>
+  <text x="15" y="235" font-family="sans-serif" font-size="12" fill="#2563EB" font-weight="bold">e₂</text>
+  <text x="335" y="225" font-family="sans-serif" font-size="13" fill="#DC2626" font-weight="bold">A e₁ = [4, 1]ᵀ</text>
+  <text x="12" y="90" font-family="sans-serif" font-size="13" fill="#DC2626" font-weight="bold">A e₂ = [0, 3]ᵀ</text>
+  <text x="400" y="305" font-family="sans-serif" font-size="12" fill="#6B7280">x 轴</text>
+  <text x="12" y="20" font-family="sans-serif" font-size="12" fill="#6B7280">y 轴</text>
+</svg>

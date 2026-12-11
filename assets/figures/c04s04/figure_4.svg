@@ -1,0 +1,32 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="600" height="355" viewBox="0 0 600 355" role="img" aria-label="沿u、v、负w移动，组成闭合三角形，回到原点">\
+\<defs>\
+\<marker id="loopb" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#2563eb"/>\</marker>\
+\<marker id="loopo" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#e87928"/>\</marker>\
+\<marker id="loopr" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#dc2626"/>\</marker>\
+\</defs>\
+\<rect width="600" height="355" fill="white"/>\
+\<g stroke="#e2e8f0">\
+\<path d="M90 30 V320 M140 30 V320 M190 30 V320 M240 30 V320 M290 30 V320 M340 30 V320 M390 30 V320 M440 30 V320 M490 30 V320"/>\
+\<path d="M50 50 H535 M50 100 H535 M50 150 H535 M50 200 H535 M50 250 H535 M50 300 H535"/>\
+\</g>\
+\<path d="M50 300 H540 M90 330 V20" stroke="#64748b" stroke-width="1.5"/>\
+\<path d="M90 300 L190 250" stroke="#2563eb" stroke-width="4" marker-end="url(#loopb)"/>\
+\<path d="M190 250 L240 150" stroke="#e87928" stroke-width="4" marker-end="url(#loopo)"/>\
+\<path d="M240 150 L90 300" stroke="#dc2626" stroke-width="4" marker-end="url(#loopr)"/>\
+\<circle cx="90" cy="300" r="5" fill="#1e293b"/>\
+\<circle cx="190" cy="250" r="4" fill="#2563eb"/>\
+\<circle cx="240" cy="150" r="4" fill="#e87928"/>\
+\<g font-family="Arial,sans-serif" font-size="17" font-weight="600">\
+\<text x="143" y="295" fill="#2563eb">u\</text>\
+\<text x="213" y="215" fill="#e87928">v\</text>\
+\<text x="130" y="195" fill="#dc2626">−w\</text>\
+\</g>\
+\<g font-family="Arial,sans-serif" fill="#475569" font-size="14">\
+\<text x="69" y="321">O\</text>\
+\<text x="545" y="305">x\</text>\<text x="78" y="20">y\</text>\
+\<text x="325" y="110">第一步：沿 u 移动\</text>\
+\<text x="325" y="140">第二步：沿 v 移动\</text>\
+\<text x="325" y="170">第三步：沿 −w 返回原点\</text>\
+\<text x="325" y="220" font-weight="600">总位移为零\</text>\
+\</g>\
+\</svg>

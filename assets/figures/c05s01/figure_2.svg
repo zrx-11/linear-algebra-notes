@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="270" viewBox="0 0 640 270">
+  <defs>
+    <marker id="shiftArrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#D97732"/></marker>
+    <marker id="shiftAxis" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 L5 3 L0 6 Z" fill="#666"/></marker>
+  </defs>
+  <rect width="640" height="270" fill="white"/>
+  <g stroke="#DCE3EA" stroke-width="1">
+    <path d="M80 35 V225 M130 35 V225 M180 35 V225 M230 35 V225 M280 35 V225 M330 35 V225 M380 35 V225 M430 35 V225 M480 35 V225 M530 35 V225"/>
+    <path d="M50 75 H570 M50 125 H570 M50 175 H570 M50 225 H570"/>
+  </g>
+  <g stroke="#666" stroke-width="1.5" fill="none" marker-end="url(#shiftAxis)">
+    <path d="M40 175 H590"/>
+    <path d="M130 240 V25"/>
+  </g>
+  <g fill="#555" font-size="13">
+    <text x="585" y="193">x</text><text x="141" y="32">y</text>
+    <text x="114" y="194">O</text>
+  </g>
+  <circle cx="130" cy="175" r="5" fill="#2675C8"/>
+  <circle cx="180" cy="175" r="5" fill="#D97732"/>
+  <path d="M136 175 H173" stroke="#D97732" stroke-width="2.5" marker-end="url(#shiftArrow)"/>
+  <path d="M180 175 L230 125" stroke="#D97732" stroke-width="3" fill="none" marker-end="url(#shiftArrow)"/>
+  <g fill="#2675C8" font-size="14" font-weight="bold">
+    <text x="85" y="160">原点 (0,0)</text>
+  </g>
+  <g fill="#D97732" font-size="14" font-weight="bold">
+    <text x="190" y="202">T(0,0)=(1,0)</text>
+    <text x="240" y="116">T(1,1)=(2,1)</text>
+  </g>
+  <text x="350" y="65" fill="#596579" font-size="15">所有点向右移动 1 个单位</text>
+  <text x="350" y="91" fill="#596579" font-size="14">原点也发生了移动</text>
+  <text x="320" y="245" fill="#596579" font-size="13" text-anchor="middle">原点未保持不动，因此该变换不是线性变换。</text>
+</svg>

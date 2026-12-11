@@ -1,0 +1,46 @@
+<svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" width="100%" viewBox="0 0 520 410" role="img" aria-label="两条互相平行且没有交点的直线">\
+&#x20; \<defs>\
+&#x20;   \<marker id="arrx36" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">\<path d="M0,0 L6,3 L0,6" fill="#64748b"/>\</marker>\
+&#x20; \</defs>\
+&#x20; \<rect x="0" y="0" width="520" height="410" rx="10" fill="#ffffff"/>\
+&#x20; \<g stroke="#e5e7eb" stroke-width="1">\
+&#x20;   \<path d="M60 50 V370 M115 50 V370 M170 50 V370 M225 50 V370 M280 50 V370 M335 50 V370 M390 50 V370 M445 50 V370"/>\
+&#x20;   \<path d="M40 90 H470 M40 145 H470 M40 200 H470 M40 255 H470 M40 310 H470 M40 365 H470"/>\
+&#x20; \</g>\
+&#x20; \<g stroke="#64748b" stroke-width="1.8" fill="none">\
+&#x20;   \<path d="M35 310 H475" marker-end="url(#arrx36)"/>\
+&#x20;   \<path d="M120 385 V30" marker-end="url(#arrx36)"/>\
+&#x20; \</g>\
+&#x20; \<g font-size="13" fill="#475569">\
+&#x20;   \<text x="478" y="314">x\</text>\
+&#x20;   \<text x="130" y="30">y\</text>\
+&#x20;   \<text x="103" y="328">O\</text>\
+&#x20;   \<text x="170" y="328">1\</text>\
+&#x20;   \<text x="225" y="328">2\</text>\
+&#x20;   \<text x="280" y="328">3\</text>\
+&#x20;   \<text x="335" y="328">4\</text>\
+&#x20;   \<text x="100" y="259">1\</text>\
+&#x20;   \<text x="100" y="204">2\</text>\
+&#x20;   \<text x="100" y="149">3\</text>\
+&#x20; \</g>\
+&#x20; \<g stroke="#2563eb" stroke-width="3.5" fill="none">\
+&#x20;   \<path d="M60 145 L335 365"/>\
+&#x20; \</g>\
+&#x20; \<g stroke="#e28a24" stroke-width="3.5" fill="none">\
+&#x20;   \<path d="M60 117.5 L362.5 365"/>\
+&#x20; \</g>\
+&#x20; \<g fill="#2563eb" font-size="14" font-weight="600">\
+&#x20;   \<text x="342" y="350">x + y = 2\</text>\
+&#x20; \</g>\
+&#x20; \<g fill="#c47718" font-size="14" font-weight="600">\
+&#x20;   \<text x="350" y="375">x + y = 2.5\</text>\
+&#x20; \</g>\
+&#x20; \<g stroke="#94a3b8" stroke-dasharray="5 5" stroke-width="1.5">\
+&#x20;   \<path d="M225 200 L225 172.5"/>\
+&#x20; \</g>\
+&#x20; \<g fill="#64748b" font-size="12">\
+&#x20;   \<text x="237" y="190">两条直线之间\</text>\
+&#x20;   \<text x="237" y="205">始终存在间隔\</text>\
+&#x20; \</g>\
+&#x20; \<text x="260" y="398" text-anchor="middle" font-size="12" fill="#64748b">示意图：两条直线方向相同，但位置不同\</text>\
+\</svg>

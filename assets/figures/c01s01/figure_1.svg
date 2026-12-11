@@ -1,0 +1,47 @@
+<svg viewBox="0 0 420 110" xmlns="http://www.w3.org/2000/svg">
+  <!-- 标题 -->
+  <text x="210" y="20" text-anchor="middle" font-size="14" fill="#333" font-weight="bold">标量：数轴上的一个点</text>
+
+  <!-- 数轴线 -->
+  <line x1="30" y1="65" x2="390" y2="65" stroke="#333" stroke-width="2"/>
+  <polygon points="390,65 380,60 380,70" fill="#333"/>
+
+  <!-- 刻度和标签 -->
+  <g font-size="13" text-anchor="middle" fill="#555">
+    <line x1="60" y1="60" x2="60" y2="70" stroke="#333"/>
+    <text x="60" y="88">-3</text>
+
+    <line x1="100" y1="60" x2="100" y2="70" stroke="#333"/>
+    <text x="100" y="88">-2</text>
+
+    <line x1="140" y1="60" x2="140" y2="70" stroke="#333"/>
+    <text x="140" y="88">-1</text>
+
+    <line x1="180" y1="60" x2="180" y2="70" stroke="#333"/>
+    <text x="180" y="88">0</text>
+
+    <line x1="220" y1="60" x2="220" y2="70" stroke="#333"/>
+    <text x="220" y="88">1</text>
+
+    <line x1="260" y1="60" x2="260" y2="70" stroke="#333"/>
+    <text x="260" y="88">2</text>
+
+    <line x1="300" y1="60" x2="300" y2="70" stroke="#333"/>
+    <text x="300" y="88">3</text>
+
+    <line x1="340" y1="60" x2="340" y2="70" stroke="#333"/>
+    <text x="340" y="88">4</text>
+
+    <line x1="380" y1="60" x2="380" y2="70" stroke="#333"/>
+    <text x="380" y="88">5</text>
+  </g>
+
+  <!-- 标出 3 和 -2 -->
+  <circle cx="300" cy="65" r="5" fill="#e63946"/>
+  <text x="300" y="48" text-anchor="middle" font-size="14" fill="#e63946" font-weight="bold">3</text>
+
+  <circle cx="100" cy="65" r="5" fill="#457b9d"/>
+  <text x="100" y="48" text-anchor="middle" font-size="14" fill="#457b9d" font-weight="bold">-2</text>
+
+  <text x="350" y="35" font-size="12" fill="#888">数轴（一维）</text>
+</svg>

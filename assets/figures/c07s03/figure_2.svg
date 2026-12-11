@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="100%" height="320">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#2563eb" />
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <!-- 左图：原始网格 -->
+  <g transform="translate(40, 20)">
+    <text x="110" y="20" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b" text-anchor="middle">变换前：基向量与单位方块</text>
+    <line x1="20" y1="220" x2="220" y2="220" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="30" y1="230" x2="30" y2="30" stroke="#94a3b8" stroke-width="1.5" />
+    <polygon points="30,220 110,220 110,140 30,140" fill="#fbcfe8" fill-opacity="0.3" stroke="#ec4899" stroke-dasharray="4 4" />
+    <line x1="30" y1="220" x2="110" y2="220" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr-blue)" />
+    <line x1="30" y1="220" x2="30" y2="140" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arr-red)" />
+    <text x="70" y="240" font-family="sans-serif" font-size="12" fill="#2563eb">e₁</text>
+    <text x="15" y="180" font-family="sans-serif" font-size="12" fill="#dc2626">e₂</text>
+  </g>
+
+  <!-- 右图：矩阵 A 作用后 -->
+  <g transform="translate(360, 20)">
+    <text x="110" y="20" font-family="sans-serif" font-size="14" font-weight="bold" fill="#1e293b" text-anchor="middle">矩阵 A 作用后：伴随剪切，只保留一条特征线</text>
+    <line x1="20" y1="220" x2="220" y2="220" stroke="#94a3b8" stroke-width="1.5" />
+    <line x1="30" y1="230" x2="30" y2="30" stroke="#94a3b8" stroke-width="1.5" />
+    <!-- 平行四边形 -->
+    <polygon points="30,220 190,220 270,60 110,60" fill="#fbcfe8" fill-opacity="0.4" stroke="#ec4899" stroke-width="1.5" />
+    <!-- Ae1 在 x 轴上 -->
+    <line x1="30" y1="220" x2="190" y2="220" stroke="#2563eb" stroke-width="3" marker-end="url(#arr-blue)" />
+    <!-- Ae2 倾斜到了 (1, 2) -->
+    <line x1="30" y1="220" x2="110" y2="60" stroke="#dc2626" stroke-width="3" marker-end="url(#arr-red)" />
+    <!-- 标出特征直线 -->
+    <line x1="10" y1="220" x2="250" y2="220" stroke="#2563eb" stroke-width="1" stroke-dasharray="4 2" />
+    <text x="120" y="240" font-family="sans-serif" font-size="12" fill="#2563eb">A e₁ = 2 e₁（保持同向）</text>
+    <text x="115" y="80" font-family="sans-serif" font-size="12" fill="#dc2626">A e₂ = e₁ + 2 e₂（偏离原方向）</text>
+    <text x="115" y="205" font-family="sans-serif" font-size="11" fill="#475569">唯一的特征子空间：x 轴（1 维直线）</text>
+  </g>
+</svg>

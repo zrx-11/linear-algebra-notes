@@ -1,0 +1,34 @@
+<svg width="500" height="180" viewBox="0 0 500 180" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="180" fill="#fdfdfd"/>
+  <text x="30" y="22" font-size="14" fill="#333" font-weight="bold">简化行阶梯形（RREF）</text>
+  <!-- row 0 -->
+  <rect x="30" y="30" width="38" height="38" rx="4" fill="#E67E22" stroke="#b35a10" stroke-width="1.2"/>
+  <text x="49" y="55" font-size="16" fill="#fff" text-anchor="middle" font-family="monospace">1</text>
+  <rect x="72" y="30" width="38" height="38" rx="4" fill="#D5DBDB" stroke="#aab" stroke-width="1.2"/>
+  <text x="91" y="55" font-size="16" fill="#666" text-anchor="middle" font-family="monospace">0</text>
+  <rect x="114" y="30" width="38" height="38" rx="4" fill="#D5DBDB" stroke="#aab" stroke-width="1.2"/>
+  <text x="133" y="55" font-size="16" fill="#666" text-anchor="middle" font-family="monospace">0</text>
+  <rect x="166" y="30" width="38" height="38" rx="4" fill="#fff" stroke="#bbb" stroke-width="1.2"/>
+  <text x="185" y="55" font-size="16" fill="#333" text-anchor="middle" font-family="monospace">0</text>
+  <!-- row 1 -->
+  <rect x="30" y="72" width="38" height="38" rx="4" fill="#D5DBDB" stroke="#aab" stroke-width="1.2"/>
+  <text x="49" y="97" font-size="16" fill="#666" text-anchor="middle" font-family="monospace">0</text>
+  <rect x="72" y="72" width="38" height="38" rx="4" fill="#E67E22" stroke="#b35a10" stroke-width="1.2"/>
+  <text x="91" y="97" font-size="16" fill="#fff" text-anchor="middle" font-family="monospace">1</text>
+  <rect x="114" y="72" width="38" height="38" rx="4" fill="#D5DBDB" stroke="#aab" stroke-width="1.2"/>
+  <text x="133" y="97" font-size="16" fill="#666" text-anchor="middle" font-family="monospace">0</text>
+  <rect x="166" y="72" width="38" height="38" rx="4" fill="#fff" stroke="#bbb" stroke-width="1.2"/>
+  <text x="185" y="97" font-size="16" fill="#333" text-anchor="middle" font-family="monospace">1</text>
+  <!-- row 2 -->
+  <rect x="30" y="114" width="38" height="38" rx="4" fill="#D5DBDB" stroke="#aab" stroke-width="1.2"/>
+  <text x="49" y="139" font-size="16" fill="#666" text-anchor="middle" font-family="monospace">0</text>
+  <rect x="72" y="114" width="38" height="38" rx="4" fill="#D5DBDB" stroke="#aab" stroke-width="1.2"/>
+  <text x="91" y="139" font-size="16" fill="#666" text-anchor="middle" font-family="monospace">0</text>
+  <rect x="114" y="114" width="38" height="38" rx="4" fill="#E67E22" stroke="#b35a10" stroke-width="1.2"/>
+  <text x="133" y="139" font-size="16" fill="#fff" text-anchor="middle" font-family="monospace">1</text>
+  <rect x="166" y="114" width="38" height="38" rx="4" fill="#fff" stroke="#bbb" stroke-width="1.2"/>
+  <text x="185" y="139" font-size="16" fill="#333" text-anchor="middle" font-family="monospace">2</text>
+  <text x="230" y="55" font-size="12" fill="#888">主元都是 1</text>
+  <text x="230" y="97" font-size="12" fill="#888">主元所在列其余全是 0</text>
+  <text x="230" y="139" font-size="12" fill="#888">最右侧一列就是解的值</text>
+</svg>

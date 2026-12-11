@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 245" width="100%" role="img" aria-label="二乘二矩阵的四个独立元素">
+  <rect x="25" y="10" width="610" height="225" rx="8" fill="#f8fafc" />
+  <g transform="translate(75,35)">
+    <g fill="#dbeafe" stroke="#2563eb" stroke-width="1.5">
+      <rect x="0" y="0" width="75" height="65" rx="5" />
+      <rect x="85" y="0" width="75" height="65" rx="5" />
+      <rect x="0" y="75" width="75" height="65" rx="5" />
+      <rect x="85" y="75" width="75" height="65" rx="5" />
+    </g>
+    <g fill="#1e3a8a" font-size="20" text-anchor="middle">
+      <text x="37" y="40">a</text><text x="122" y="40">b</text>
+      <text x="37" y="115">c</text><text x="122" y="115">d</text>
+    </g>
+  </g>
+  <path d="M270 105 H330" stroke="#64748b" stroke-width="2" />
+  <path d="M322 98 L330 105 L322 112" fill="none" stroke="#64748b" stroke-width="2" />
+  <g transform="translate(365,35)">
+    <text x="0" y="35" font-size="17" fill="#334155" font-weight="600">四个独立的位置</text>
+    <text x="0" y="75" font-size="14" fill="#64748b">每个位置都可以单独变化</text>
+    <text x="0" y="110" font-size="14" fill="#64748b">四个位置共同确定整个矩阵</text>
+    <text x="0" y="155" font-size="17" fill="#2563eb" font-weight="600">维数 = 4</text>
+  </g>
+  <text x="155" y="207" text-anchor="middle" font-size="13" fill="#64748b">2 × 2 矩阵</text>
+</svg>

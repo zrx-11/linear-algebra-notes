@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 480 340">
+  <defs>
+    <marker id="m1blue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+    <marker id="m1orange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f97316"/>
+    </marker>
+    <marker id="m1purple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9333ea"/>
+    </marker>
+    <marker id="m1green" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <rect width="480" height="340" fill="#ffffff"/>
+  <line x1="60" y1="170" x2="420" y2="170" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="240" y1="30" x2="240" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="425" y="175" font-size="14" fill="#64748b">x</text>
+  <text x="245" y="25" font-size="14" fill="#64748b">y</text>
+  <text x="222" y="188" font-size="13" fill="#64748b">O</text>
+
+  <line x1="115" y1="295" x2="365" y2="45" stroke="#bfdbfe" stroke-width="7" stroke-linecap="round"/>
+
+  <line x1="240" y1="170" x2="290" y2="120" stroke="#2563eb" stroke-width="2.5" marker-end="url(#m1blue)"/>
+  <line x1="240" y1="170" x2="340" y2="70" stroke="#f97316" stroke-width="2.5" marker-end="url(#m1orange)"/>
+  <line x1="240" y1="170" x2="190" y2="220" stroke="#9333ea" stroke-width="2.5" marker-end="url(#m1purple)"/>
+  <line x1="240" y1="170" x2="265" y2="145" stroke="#16a34a" stroke-width="2.5" marker-end="url(#m1green)"/>
+
+  <circle cx="240" cy="170" r="3" fill="#334155"/>
+  <circle cx="290" cy="120" r="3" fill="#2563eb"/>
+  <circle cx="340" cy="70" r="3" fill="#f97316"/>
+  <circle cx="190" cy="220" r="3" fill="#9333ea"/>
+  <circle cx="265" cy="145" r="3" fill="#16a34a"/>
+
+  <text x="296" y="112" font-size="15" fill="#2563eb" font-style="italic">p</text>
+  <text x="346" y="62" font-size="15" fill="#f97316" font-style="italic">2p</text>
+  <text x="174" y="226" font-size="15" fill="#9333ea" font-style="italic">-p</text>
+  <text x="268" y="138" font-size="15" fill="#16a34a" font-style="italic">0.5p</text>
+</svg>

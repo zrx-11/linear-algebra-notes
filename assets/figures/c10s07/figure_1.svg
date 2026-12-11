@@ -1,0 +1,63 @@
+<svg width="760" height="420" viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <text x="150" y="45" font-size="17" fill="#1e293b">用户–物品矩阵 R</text>
+  <text x="546" y="45" font-size="14" fill="#64748b" text-anchor="end">n = 6 部电影</text>
+  <text x="70" y="205" font-size="14" fill="#64748b" text-anchor="middle" transform="rotate(-90 70 205)">m = 5 位用户</text>
+
+  <!-- 列标签 -->
+  <text x="183" y="72" font-size="13" fill="#475569" text-anchor="middle">M1</text>
+  <text x="249" y="72" font-size="13" fill="#475569" text-anchor="middle">M2</text>
+  <text x="315" y="72" font-size="13" fill="#475569" text-anchor="middle">M3</text>
+  <text x="381" y="72" font-size="13" fill="#475569" text-anchor="middle">M4</text>
+  <text x="447" y="72" font-size="13" fill="#475569" text-anchor="middle">M5</text>
+  <text x="513" y="72" font-size="13" fill="#475569" text-anchor="middle">M6</text>
+
+  <!-- 行标签 -->
+  <text x="140" y="110" font-size="13" fill="#475569" text-anchor="end">U1</text>
+  <text x="140" y="160" font-size="13" fill="#475569" text-anchor="end">U2</text>
+  <text x="140" y="210" font-size="13" fill="#475569" text-anchor="end">U3</text>
+  <text x="140" y="260" font-size="13" fill="#475569" text-anchor="end">U4</text>
+  <text x="140" y="310" font-size="13" fill="#475569" text-anchor="end">U5</text>
+
+  <!-- 第1行 -->
+  <rect x="150" y="80" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="183" y="111" font-size="18" fill="#1d4ed8" text-anchor="middle">5</text>
+  <rect x="216" y="80" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="249" y="111" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="282" y="80" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="315" y="111" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="348" y="80" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="381" y="111" font-size="18" fill="#1d4ed8" text-anchor="middle">4</text>
+  <rect x="414" y="80" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="447" y="111" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="480" y="80" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="513" y="111" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+
+  <!-- 第2行 -->
+  <rect x="150" y="130" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="183" y="161" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="216" y="130" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="249" y="161" font-size="18" fill="#1d4ed8" text-anchor="middle">4</text>
+  <rect x="282" y="130" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="315" y="161" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="348" y="130" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="381" y="161" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="414" y="130" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="447" y="161" font-size="18" fill="#1d4ed8" text-anchor="middle">3</text>
+  <rect x="480" y="130" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="513" y="161" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+
+  <!-- 第3行 -->
+  <rect x="150" y="180" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="183" y="211" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="216" y="180" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="249" y="211" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="282" y="180" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="315" y="211" font-size="18" fill="#1d4ed8" text-anchor="middle">2</text>
+  <rect x="348" y="180" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="381" y="211" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="414" y="180" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="447" y="211" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="480" y="180" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="513" y="211" font-size="18" fill="#1d4ed8" text-anchor="middle">5</text>
+
+  <!-- 第4行 -->
+  <rect x="150" y="230" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="183" y="261" font-size="18" fill="#1d4ed8" text-anchor="middle">4</text>
+  <rect x="216" y="230" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="249" y="261" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="282" y="230" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="315" y="261" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="348" y="230" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="381" y="261" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="414" y="230" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="447" y="261" font-size="18" fill="#1d4ed8" text-anchor="middle">2</text>
+  <rect x="480" y="230" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="513" y="261" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+
+  <!-- 第5行 -->
+  <rect x="150" y="280" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="183" y="311" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="216" y="280" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="249" y="311" font-size="18" fill="#1d4ed8" text-anchor="middle">3</text>
+  <rect x="282" y="280" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="315" y="311" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="348" y="280" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="381" y="311" font-size="18" fill="#1d4ed8" text-anchor="middle">5</text>
+  <rect x="414" y="280" width="66" height="50" fill="#f1f5f9" stroke="#94a3b8"/><text x="447" y="311" font-size="18" fill="#94a3b8" text-anchor="middle">?</text>
+  <rect x="480" y="280" width="66" height="50" fill="#dbeafe" stroke="#94a3b8"/><text x="513" y="311" font-size="18" fill="#1d4ed8" text-anchor="middle">4</text>
+
+  <text x="150" y="365" font-size="13" fill="#64748b">蓝色格子 = 已知评分，灰色 ? = 缺失</text>
+  <text x="150" y="390" font-size="13" fill="#64748b">真实系统中缺失比例通常超过 99%</text>
+</svg>

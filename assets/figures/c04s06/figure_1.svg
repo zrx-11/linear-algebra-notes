@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="100%" role="img" aria-label="二维平面中两个独立方向及其线性组合">
+ <defs>
+   <marker id="d46a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#2563eb" stroke-width="1.2"/></marker>
+   <marker id="d46b" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#16a34a" stroke-width="1.2"/></marker>
+   <marker id="d46c" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6" fill="none" stroke="#dc7c20" stroke-width="1.2"/></marker>
+ </defs>
+ <rect x="45" y="22" width="570" height="300" rx="8" fill="#f8fafc"/>
+ <g stroke="#dbe3ec" stroke-width="1">
+   <path d="M90 275 H590 M90 235 H590 M90 195 H590 M90 155 H590 M90 115 H590 M90 75 H590"/>
+   <path d="M130 35 V295 M170 35 V295 M210 35 V295 M250 35 V295 M290 35 V295 M330 35 V295 M370 35 V295 M410 35 V295 M450 35 V295 M490 35 V295 M530 35 V295"/>
+ </g>
+ <g stroke="#475569" stroke-width="1.7">
+   <path d="M75 195 H595"/>
+   <path d="M330 305 V30"/>
+ </g>
+ <g fill="#475569" font-size="13">
+   <text x="598" y="199">x</text><text x="338" y="27">y</text><text x="340" y="210">O</text>
+ </g>
+ <path d="M330 195 L490 195" stroke="#2563eb" stroke-width="3.5" marker-end="url(#d46a)"/>
+ <path d="M330 195 L330 75" stroke="#16a34a" stroke-width="3.5" marker-end="url(#d46b)"/>
+ <path d="M330 195 L490 75" stroke="#dc7c20" stroke-width="3.5" marker-end="url(#d46c)"/>
+ <path d="M490 195 L490 75" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <path d="M330 75 L490 75" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 4"/>
+ <circle cx="490" cy="75" r="4.5" fill="#dc7c20"/>
+ <g font-size="14" font-weight="600">
+   <text x="415" y="215" fill="#2563eb">v₁：水平方向</text>
+   <text x="342" y="65" fill="#16a34a">v₂：竖直方向</text>
+   <text x="500" y="112" fill="#dc7c20">v = v₁ + v₂</text>
+ </g>
+ <text x="330" y="345" text-anchor="middle" font-size="13" fill="#64748b">两个独立方向，可以组合出平面中的任意位置</text>
+</svg>

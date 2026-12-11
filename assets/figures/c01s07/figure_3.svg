@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 380" width="460" height="380">
+  <defs>
+    <marker id="arrGray3" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L9,4 L0,8 Z" fill="#868e96"/>
+    </marker>
+    <marker id="arrPink3" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L9,4 L0,8 Z" fill="#d6336c"/>
+    </marker>
+    <marker id="arrBlue3" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L9,4 L0,8 Z" fill="#1c7ed6"/>
+    </marker>
+  </defs>
+
+  <line x1="110" y1="330" x2="345" y2="330" stroke="#868e96" stroke-width="1.5" marker-end="url(#arrGray3)"/>
+  <line x1="110" y1="330" x2="110" y2="75" stroke="#868e96" stroke-width="1.5" marker-end="url(#arrGray3)"/>
+  <line x1="110" y1="330" x2="238" y2="244" stroke="#868e96" stroke-width="1.5" marker-end="url(#arrGray3)"/>
+
+  <text x="352" y="336" font-size="15" fill="#868e96" font-family="Georgia, serif">x</text>
+  <text x="96" y="66" font-size="15" fill="#868e96" font-family="Georgia, serif">y</text>
+  <text x="245" y="242" font-size="15" fill="#868e96" font-family="Georgia, serif">z</text>
+
+  <line x1="110" y1="330" x2="270" y2="330" stroke="#1c7ed6" stroke-width="2.5" marker-end="url(#arrBlue3)"/>
+  <line x1="110" y1="330" x2="230" y2="222" stroke="#d6336c" stroke-width="2.5" marker-end="url(#arrPink3)"/>
+
+  <circle cx="110" cy="330" r="3" fill="#495057"/>
+
+  <text x="278" y="352" font-size="16" fill="#1c7ed6" font-family="Georgia, serif">v = (2, 0, 0)</text>
+  <text x="236" y="214" font-size="16" fill="#d6336c" font-family="Georgia, serif">u = (1, 1, 1)</text>
+</svg>

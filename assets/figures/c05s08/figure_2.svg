@@ -1,0 +1,38 @@
+<svg viewBox="-0.5 -0.5 3 2" width="460" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- 网格背景 -->
+  <defs>
+    <pattern id="grid" width="0.5" height="0.5" patternUnits="userSpaceOnUse">
+      <path d="M 0.5 0 L 0 0 0 0.5" fill="none" stroke="#f1f5f9" stroke-width="0.02" />
+    </pattern>
+  </defs>
+  <rect x="-0.5" y="-0.5" width="3" height="2" fill="url(#grid)" />
+
+  <!-- 坐标轴 -->
+  <line x1="-0.4" y1="0" x2="2.6" y2="0" stroke="#94a3b8" stroke-width="0.02" />
+  <line x1="0" y1="-0.4" x2="0" y2="1.6" stroke="#94a3b8" stroke-width="0.02" />
+
+  <!-- 原始单位正方形 -->
+  <rect x="0" y="0" width="1" height="1" fill="#94a3b8" fill-opacity="0.15" stroke="#94a3b8" stroke-width="0.02" stroke-dasharray="0.05,0.05" />
+  <text x="0.25" y="0.55" font-size="0.11" fill="#64748b" font-family="sans-serif">原正方形</text>
+
+  <!-- 剪切后的平行四边形: (0,0), (1,0), (2,1), (1,1) -->
+  <polygon points="0,0 1,0 2,1 1,1" fill="#0284c7" fill-opacity="0.2" stroke="#0284c7" stroke-width="0.03" />
+
+  <!-- 剪切后的基向量 -->
+  <!-- T(e1) = (1, 0) -->
+  <line x1="0" y1="0" x2="1" y2="0" stroke="#10b981" stroke-width="0.04" />
+  <polygon points="1,0 0.93,-0.04 0.93,0.04" fill="#10b981" />
+  <text x="0.5" y="-0.08" font-size="0.11" fill="#10b981" font-weight="bold" font-family="sans-serif">T(e₁)=(1,0)</text>
+
+  <!-- T(e2) = (1, 1) -->
+  <line x1="0" y1="0" x2="1" y2="1" stroke="#0284c7" stroke-width="0.04" />
+  <polygon points="1,1 0.91,0.98 0.98,0.91" fill="#0284c7" />
+  <text x="0.4" y="0.9" font-size="0.11" fill="#0284c7" font-weight="bold" font-family="sans-serif">T(e₂)=(k,1)</text>
+
+  <!-- 滑动位移标注 -->
+  <line x1="0" y1="1" x2="1" y2="1" stroke="#ef4444" stroke-width="0.02" stroke-dasharray="0.03,0.03" />
+  <text x="0.45" y="1.15" font-size="0.11" fill="#ef4444" font-family="sans-serif">滑移量 k=1</text>
+  <circle cx="1" cy="1" r="0.03" fill="#0284c7" />
+  <circle cx="2" cy="1" r="0.03" fill="#0284c7" />
+  <text x="2.05" y="1.05" font-size="0.11" fill="#0284c7" font-family="sans-serif">(1+k, 1)</text>
+</svg>

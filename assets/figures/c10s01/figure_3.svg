@@ -1,0 +1,23 @@
+<svg width="600" height="420" viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="ar1" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#aaa"/>
+    </marker>
+  </defs>
+  <line x1="40" y1="280" x2="560" y2="280" stroke="#ccc"/>
+  <line x1="120" y1="360" x2="120" y2="40" stroke="#ccc"/>
+  <text x="566" y="285" font-size="13" fill="#888">x</text>
+  <text x="112" y="34" font-size="13" fill="#888">y</text>
+  <text x="104" y="296" font-size="13" fill="#888">O</text>
+
+  <polygon points="80,240 160,240 160,320 80,320" fill="#ececec" stroke="#999" stroke-width="1.5"/>
+  <text x="60" y="335" font-size="12" fill="#888">原始方块</text>
+
+  <polygon points="269.3,130.7 349.3,269.3 210.7,349.3 130.7,210.7" fill="#cfe3ff" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="300" y="125" font-size="12" fill="#2b6cb0">缩放 2 倍 → 转 30° → 平移 (3, 1)</text>
+
+  <line x1="160" y1="240" x2="266" y2="136" stroke="#aaa" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ar1)"/>
+  <line x1="80" y1="240" x2="128" y2="214" stroke="#aaa" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ar1)"/>
+  <line x1="160" y1="320" x2="345" y2="271" stroke="#aaa" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ar1)"/>
+  <line x1="80" y1="320" x2="207" y2="345" stroke="#aaa" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ar1)"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg width="780" height="320" viewBox="0 0 780 320" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <rect x="50" y="80" width="170" height="170" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+  <text x="135" y="160" font-size="26" fill="#1e40af" text-anchor="middle">R</text>
+  <text x="135" y="190" font-size="15" fill="#1e40af" text-anchor="middle">m × n</text>
+  <text x="135" y="275" font-size="13" fill="#475569" text-anchor="middle">庞大的评分表</text>
+
+  <text x="245" y="178" font-size="32" fill="#334155">=</text>
+
+  <rect x="285" y="80" width="52" height="170" fill="#fed7aa" stroke="#ea580c" stroke-width="2"/>
+  <text x="311" y="160" font-size="22" fill="#9a3412" text-anchor="middle">P</text>
+  <text x="311" y="185" font-size="13" fill="#9a3412" text-anchor="middle">m×k</text>
+  <text x="311" y="275" font-size="13" fill="#475569" text-anchor="middle">用户因子</text>
+  <text x="311" y="68" font-size="13" fill="#9a3412" text-anchor="middle">k 很窄</text>
+
+  <text x="352" y="175" font-size="26" fill="#334155">×</text>
+
+  <rect x="380" y="80" width="180" height="52" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
+  <text x="470" y="112" font-size="22" fill="#166534" text-anchor="middle">Qᵀ</text>
+  <text x="470" y="152" font-size="13" fill="#166534" text-anchor="middle">k × n</text>
+  <text x="470" y="275" font-size="13" fill="#475569" text-anchor="middle">电影因子</text>
+
+  <text x="600" y="105" font-size="13" fill="#475569">k ≪ m, n</text>
+  <text x="600" y="135" font-size="13" fill="#475569">两片“细长条”</text>
+  <text x="600" y="160" font-size="13" fill="#475569">相乘，就得到</text>
+  <text x="600" y="185" font-size="13" fill="#475569">整张大表</text>
+</svg>

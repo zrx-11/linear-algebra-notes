@@ -1,0 +1,36 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="100%" viewBox="0 0 540 255" role="img" aria-label="三阶下三角矩阵L，主对角线上的1和下方三个消元系数2、-1、-1的位置。">\
+&#x20;\<rect width="540" height="255" rx="10" fill="#fff"/>\
+&#x20;\<text x="270" y="27" fill="#334155" font-size="16" font-weight="600" text-anchor="middle">L 保存消元时使用的倍数\</text>\
+&#x20;\<path d="M170 62 H158 V201 H170 M355 62 H367 V201 H355" fill="none" stroke="#334155" stroke-width="2.5"/>\
+&#x20;\<g fill="#eff6ff">\
+&#x20; \<rect x="178" y="67" width="52" height="38" rx="5"/>\
+&#x20; \<rect x="239" y="115" width="52" height="38" rx="5"/>\
+&#x20; \<rect x="300" y="163" width="52" height="38" rx="5"/>\
+&#x20;\</g>\
+&#x20;\<g fill="#dcfce7">\
+&#x20; \<rect x="178" y="115" width="52" height="38" rx="5"/>\
+&#x20; \<rect x="178" y="163" width="52" height="38" rx="5"/>\
+&#x20; \<rect x="239" y="163" width="52" height="38" rx="5"/>\
+&#x20;\</g>\
+&#x20;\<g font-size="22" text-anchor="middle" dominant-baseline="middle">\
+&#x20; \<text x="204" y="86" fill="#2563eb" font-weight="600">1\</text>\
+&#x20; \<text x="265" y="86" fill="#94a3b8">0\</text>\
+&#x20; \<text x="326" y="86" fill="#94a3b8">0\</text>\
+&#x20; \<text x="204" y="134" fill="#15803d" font-weight="600">2\</text>\
+&#x20; \<text x="265" y="134" fill="#2563eb" font-weight="600">1\</text>\
+&#x20; \<text x="326" y="134" fill="#94a3b8">0\</text>\
+&#x20; \<text x="204" y="182" fill="#15803d" font-weight="600">−1\</text>\
+&#x20; \<text x="265" y="182" fill="#15803d" font-weight="600">−1\</text>\
+&#x20; \<text x="326" y="182" fill="#2563eb" font-weight="600">1\</text>\
+&#x20;\</g>\
+&#x20;\<g fill="none" stroke="#16a34a" stroke-width="1.5">\
+&#x20; \<path d="M178 134 L116 134 L116 97"/>\
+&#x20; \<path d="M178 182 L92 182 L92 210"/>\
+&#x20; \<path d="M291 182 L389 182 L389 211"/>\
+&#x20;\</g>\
+&#x20;\<g font-size="13" fill="#166534">\
+&#x20; \<text x="58" y="90">m₂₁=2\</text>\
+&#x20; \<text x="44" y="229">m₃₁=−1\</text>\
+&#x20; \<text x="389" y="229">m₃₂=−1\</text>\
+&#x20;\</g>\
+&#x20;\</svg>

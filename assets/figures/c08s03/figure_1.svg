@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" width="100%" height="320">
+  <defs>
+    <!-- 箭头定义 -->
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb" />
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a" />
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+  </defs>
+
+  <!-- 背景轴网/基线 -->
+  <line x1="40" y1="260" x2="480" y2="260" stroke="#e2e8f0" stroke-width="1.5" />
+  <line x1="80" y1="290" x2="80" y2="30" stroke="#e2e8f0" stroke-width="1.5" />
+
+  <!-- u1 方向的参考虚线 -->
+  <line x1="30" y1="310" x2="450" y2="-110" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <!-- 原点标注 -->
+  <circle cx="80" cy="260" r="4" fill="#0f172a" />
+  <text x="65" y="280" font-family="sans-serif" font-size="14" fill="#334155">O</text>
+
+  <!-- 投影辅助线 (从 v2 顶点垂直连到投影点) -->
+  <line x1="320" y1="260" x2="240" y2="100" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4" />
+
+  <!-- 投影向量: <v2, u1> u1 (在 u1 延伸线上) -->
+  <line x1="80" y1="260" x2="240" y2="100" stroke="#64748b" stroke-width="3" marker-end="url(#arrow-gray)" />
+  <text x="140" y="165" font-family="sans-serif" font-size="13" fill="#475569" transform="rotate(-45, 140, 165)">投影分量 ⟨v₂, u₁⟩u₁</text>
+
+  <!-- 向量 v2 -->
+  <line x1="80" y1="260" x2="320" y2="260" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-blue)" />
+  <text x="315" y="290" font-family="sans-serif" font-size="15" font-weight="bold" fill="#2563eb">v₂</text>
+
+  <!-- 垂直向量 w2 = v2 - 投影 -->
+  <line x1="240" y1="100" x2="320" y2="260" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow-red)" />
+  <text x="290" y="180" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">w₂</text>
+
+  <!-- 平移到原点的 w2 (方便对比正交关系) -->
+  <line x1="80" y1="260" x2="160" y2="420" stroke="#dc2626" stroke-width="2" stroke-dasharray="2 2" />
+  <line x1="80" y1="260" x2="160" y2="100" stroke="#dc2626" stroke-width="3" marker-end="url(#arrow-red)" />
+  <text x="110" y="85" font-family="sans-serif" font-size="14" font-weight="bold" fill="#dc2626">w₂ (平移至原点)</text>
+
+  <!-- 单位基向量 u1 -->
+  <line x1="80" y1="260" x2="160" y2="180" stroke="#16a34a" stroke-width="3.5" marker-end="url(#arrow-green)" />
+  <text x="135" y="215" font-family="sans-serif" font-size="15" font-weight="bold" fill="#16a34a">u₁</text>
+
+  <!-- 直角标志 (在投影点处) -->
+  <path d="M 233 114 L 247 128 L 254 114" fill="none" stroke="#475569" stroke-width="1.5" />
+</svg>

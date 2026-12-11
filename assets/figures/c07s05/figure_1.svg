@@ -1,0 +1,44 @@
+<svg width="420" height="420" viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid1" x="0" y="0" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#ebebeb" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2a9d8f"/>
+    </marker>
+    <marker id="arrOrange" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f4a261"/>
+    </marker>
+    <marker id="arrPurple" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#9b5de5"/>
+    </marker>
+  </defs>
+
+  <rect width="420" height="420" fill="url(#grid1)"/>
+
+  <line x1="0" y1="210" x2="420" y2="210" stroke="#999" stroke-width="1"/>
+  <line x1="210" y1="0" x2="210" y2="420" stroke="#999" stroke-width="1"/>
+  <text x="405" y="203" font-size="12" fill="#777">x</text>
+  <text x="218" y="14" font-size="12" fill="#777">y</text>
+
+  <line x1="150" y1="270" x2="300" y2="120" stroke="#e63946" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="304" y="114" font-size="13" fill="#e63946">方向 (1,1)</text>
+
+  <line x1="150" y1="150" x2="300" y2="300" stroke="#457b9d" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="296" y="314" font-size="13" fill="#457b9d">方向 (1,-1)</text>
+
+  <line x1="210" y1="210" x2="270" y2="240" stroke="#2a9d8f" stroke-width="2.5" marker-end="url(#arrGreen)"/>
+  <text x="278" y="248" font-size="14" fill="#2a9d8f" font-weight="bold">v₀</text>
+
+  <line x1="210" y1="210" x2="225" y2="195" stroke="#f4a261" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrOrange)"/>
+  <text x="198" y="188" font-size="12" fill="#f4a261">0.5 v₁</text>
+
+  <line x1="225" y1="195" x2="270" y2="240" stroke="#9b5de5" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrPurple)"/>
+  <text x="250" y="208" font-size="12" fill="#9b5de5">1.5 v₂</text>
+
+  <line x1="210" y1="210" x2="255" y2="255" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="255" y1="255" x2="270" y2="240" stroke="#bbbbbb" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <circle cx="210" cy="210" r="3" fill="#333"/>
+  <text x="196" y="228" font-size="12" fill="#555">O</text>
+</svg>

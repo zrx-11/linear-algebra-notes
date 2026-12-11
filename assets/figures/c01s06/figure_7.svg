@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="300" viewBox="0 0 380 300">
+  <defs>
+    <marker id="m7a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="m7b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="380" height="300" fill="#ffffff"/>
+  <line x1="40" y1="255" x2="360" y2="255" stroke="#aaaaaa" stroke-width="2"/>
+  <rect x="90" y="185" width="80" height="70" fill="#f2f2f2" stroke="#555555" stroke-width="1.8"/>
+  <line x1="130" y1="185" x2="190" y2="81" stroke="#c0392b" stroke-width="3" marker-end="url(#m7a)"/>
+  <line x1="130" y1="185" x2="190" y2="185" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6,5"/>
+  <line x1="190" y1="81" x2="190" y2="185" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="6,5"/>
+  <path d="M 175 185 A 45 45 0 0 0 152.5 146" fill="none" stroke="#333333" stroke-width="1.6"/>
+  <line x1="60" y1="282" x2="250" y2="282" stroke="#2e8b57" stroke-width="3" marker-end="url(#m7b)"/>
+  <text x="196" y="76" font-size="16" fill="#c0392b" font-style="italic" font-family="Georgia, serif">F</text>
+  <text x="256" y="288" font-size="16" fill="#2e8b57" font-style="italic" font-family="Georgia, serif">d</text>
+  <text x="183" y="152" font-size="14" fill="#333333">60°</text>
+  <text x="20" y="20" font-size="14" fill="#555555">力只有沿运动方向的分量做功</text>
+</svg>

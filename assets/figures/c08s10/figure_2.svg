@@ -1,0 +1,51 @@
+<svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow2" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="350" x2="480" y2="350" stroke="#555" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <line x1="60" y1="350" x2="60" y2="40" stroke="#555" stroke-width="1.5" marker-end="url(#arrow2)"/>
+  <text x="470" y="370" font-size="14" fill="#555">x</text>
+  <text x="45" y="50" font-size="14" fill="#555">y</text>
+
+  <!-- 刻度 -->
+  <line x1="120" y1="350" x2="120" y2="356" stroke="#555"/>
+  <text x="115" y="372" font-size="13" fill="#555">1</text>
+  <line x1="180" y1="350" x2="180" y2="356" stroke="#555"/>
+  <text x="175" y="372" font-size="13" fill="#555">2</text>
+  <line x1="240" y1="350" x2="240" y2="356" stroke="#555"/>
+  <text x="235" y="372" font-size="13" fill="#555">3</text>
+  <line x1="300" y1="350" x2="300" y2="356" stroke="#555"/>
+  <text x="295" y="372" font-size="13" fill="#555">4</text>
+
+  <line x1="54" y1="310" x2="60" y2="310" stroke="#555"/>
+  <text x="35" y="315" font-size="13" fill="#555">1</text>
+  <line x1="54" y1="270" x2="60" y2="270" stroke="#555"/>
+  <text x="35" y="275" font-size="13" fill="#555">2</text>
+  <line x1="54" y1="230" x2="60" y2="230" stroke="#555"/>
+  <text x="35" y="235" font-size="13" fill="#555">3</text>
+  <line x1="54" y1="190" x2="60" y2="190" stroke="#555"/>
+  <text x="35" y="195" font-size="13" fill="#555">4</text>
+  <line x1="54" y1="150" x2="60" y2="150" stroke="#555"/>
+  <text x="35" y="155" font-size="13" fill="#555">5</text>
+  <line x1="54" y1="110" x2="60" y2="110" stroke="#555"/>
+  <text x="35" y="115" font-size="13" fill="#555">6</text>
+  <line x1="54" y1="70" x2="60" y2="70" stroke="#555"/>
+  <text x="35" y="75" font-size="13" fill="#555">7</text>
+
+  <!-- 二次曲线 y = 0.175 + 0.615x + 0.275x^2 -->
+  <polyline points="90,328 105,318 120,307.4 135,294 150,281.4 165,265 180,249.8 195,231 210,212.8 225,191 240,170.2 255,146 270,122.2 285,96 300,68.6 315,40" 
+            fill="none" stroke="#27ae60" stroke-width="2.5"/>
+
+  <!-- 数据点 -->
+  <circle cx="120" cy="306" r="5" fill="#c0392b"/>
+  <circle cx="180" cy="254" r="5" fill="#c0392b"/>
+  <circle cx="240" cy="166" r="5" fill="#c0392b"/>
+  <circle cx="300" cy="70" r="5" fill="#c0392b"/>
+
+  <!-- 标注 -->
+  <text x="330" y="60" font-size="13" fill="#27ae60">二次拟合</text>
+</svg>

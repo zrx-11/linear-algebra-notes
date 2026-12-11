@@ -1,0 +1,32 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350">\
+&#x20; \<defs>\
+&#x20;   \<marker id="sub-arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">\
+&#x20;     \<path d="M0,0 L6,3 L0,6 Z" fill="#2563eb"/>\
+&#x20;   \</marker>\
+&#x20;   \<marker id="sub-axis" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\
+&#x20;     \<path d="M0,0 L6,3 L0,6 Z" fill="#64748b"/>\
+&#x20;   \</marker>\
+&#x20; \</defs>\
+&#x20; \<rect width="660" height="350" fill="#fff"/>\
+&#x20; \<g stroke="#e2e8f0" stroke-width="1">\
+&#x20;   \<path d="M50 40V310 M90 40V310 M130 40V310 M170 40V310 M210 40V310 M250 40V310 M290 40V310 M330 40V310 M370 40V310 M410 40V310 M450 40V310 M490 40V310 M530 40V310 M570 40V310 M610 40V310"/>\
+&#x20;   \<path d="M50 50H610 M50 90H610 M50 130H610 M50 170H610 M50 210H610 M50 250H610 M50 290H610"/>\
+&#x20; \</g>\
+&#x20; \<g stroke="#64748b" stroke-width="1.7" marker-end="url(#sub-axis)">\
+&#x20;   \<path d="M50 210H620"/>\
+&#x20;   \<path d="M330 310V28"/>\
+&#x20; \</g>\
+&#x20; \<text x="623" y="205" font-size="17" fill="#475569">x\</text>\
+&#x20; \<text x="341" y="31" font-size="17" fill="#475569">y\</text>\
+&#x20; \<text x="316" y="228" font-size="14" fill="#475569">O\</text>\
+&#x20; \<path d="M265 340 L415 40" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>\
+&#x20; \<path d="M330 210L390 90" stroke="#2563eb" stroke-width="3" marker-end="url(#sub-arrow)"/>\
+&#x20; \<path d="M330 210L290 290" stroke="#16a34a" stroke-width="3" marker-end="url(#sub-arrow)"/>\
+&#x20; \<circle cx="330" cy="210" r="4.5" fill="#0f172a"/>\
+&#x20; \<circle cx="390" cy="90" r="5" fill="#2563eb"/>\
+&#x20; \<circle cx="290" cy="290" r="5" fill="#16a34a"/>\
+&#x20; \<text x="399" y="85" font-size="15" fill="#1d4ed8">(1, 2)\</text>\
+&#x20; \<text x="195" y="302" font-size="15" fill="#15803d">(-1, -2)\</text>\
+&#x20; \<text x="422" y="65" font-size="17" font-weight="bold" fill="#1d4ed8">W: y = 2x\</text>\
+&#x20; \<text x="455" y="315" font-size="14" fill="#64748b">整个平面是 R²\</text>\
+\</svg>

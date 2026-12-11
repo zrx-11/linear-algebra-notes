@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <marker id="fig1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/>
+    </marker>
+    <marker id="fig1b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2471a3"/>
+    </marker>
+  </defs>
+  <rect width="520" height="380" fill="#ffffff"/>
+  <line x1="30" y1="300" x2="490" y2="300" stroke="#c8c8c8" stroke-width="1.5"/>
+  <line x1="240" y1="370" x2="240" y2="20" stroke="#c8c8c8" stroke-width="1.5"/>
+  <text x="478" y="320" font-size="15" fill="#888">x</text>
+  <text x="250" y="32" font-size="15" fill="#888">y</text>
+  <line x1="240" y1="300" x2="392" y2="224" stroke="#c0392b" stroke-width="3" marker-end="url(#fig1a)"/>
+  <line x1="240" y1="300" x2="168" y2="148" stroke="#2471a3" stroke-width="3" marker-end="url(#fig1b)"/>
+  <path d="M261.5,289.3 L250.8,267.8 L229.3,278.5" fill="none" stroke="#333" stroke-width="2"/>
+  <circle cx="240" cy="300" r="3.5" fill="#333"/>
+  <text x="410" y="220" font-size="17" fill="#c0392b">a = (2, 1)</text>
+  <text x="60" y="130" font-size="17" fill="#2471a3">b = (−1, 2)</text>
+  <text x="255" y="330" font-size="14" fill="#666">O</text>
+</svg>

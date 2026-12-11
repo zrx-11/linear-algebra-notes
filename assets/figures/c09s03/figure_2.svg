@@ -1,0 +1,26 @@
+<svg viewBox="0 0 600 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrB" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <!-- 三个节点 -->
+  <circle cx="60" cy="80" r="5" fill="#2e8b57"/>
+  <circle cx="230" cy="80" r="5" fill="#c0392b"/>
+  <circle cx="470" cy="80" r="5" fill="#2e8b57"/>
+
+  <!-- 箭头 1 -->
+  <line x1="68" y1="80" x2="218" y2="80" stroke="#555" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="118" y="68" font-size="13" fill="#555">A：长度 ×σ₁</text>
+
+  <!-- 箭头 2 -->
+  <line x1="238" y1="80" x2="458" y2="80" stroke="#555" stroke-width="2" marker-end="url(#arrB)"/>
+  <text x="308" y="68" font-size="13" fill="#555">Aᵀ：长度再 ×σ₁</text>
+
+  <!-- 节点标签 -->
+  <text x="52" y="108" font-size="14" fill="#2e8b57" font-style="italic">v₁</text>
+  <text x="205" y="108" font-size="14" fill="#c0392b" font-style="italic">σ₁u₁</text>
+  <text x="432" y="108" font-size="14" fill="#2e8b57" font-style="italic">σ₁²v₁</text>
+  <text x="432" y="124" font-size="12" fill="#888">= λ₁v₁</text>
+</svg>

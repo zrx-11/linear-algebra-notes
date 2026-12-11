@@ -1,0 +1,31 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="600" height="370" viewBox="0 0 600 370" role="img" aria-label="向量u和v组成平行四边形，展示向量加法u+v=(3,3)">\
+\<defs>\
+\<marker id="addblue" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#2563eb"/>\</marker>\
+\<marker id="addorange" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#e87928"/>\</marker>\
+\<marker id="addgreen" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#16a34a"/>\</marker>\
+\<marker id="addaxis" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">\<path d="M0 0 L7 3 L0 6 Z" fill="#64748b"/>\</marker>\
+\</defs>\
+\<rect width="600" height="370" fill="white"/>\
+\<g stroke="#e2e8f0">\
+\<path d="M90 30 V330 M140 30 V330 M190 30 V330 M240 30 V330 M290 30 V330 M340 30 V330 M390 30 V330 M440 30 V330 M490 30 V330"/>\
+\<path d="M55 60 H535 M55 110 H535 M55 160 H535 M55 210 H535 M55 260 H535 M55 310 H535"/>\
+\</g>\
+\<path d="M55 310 H545 M90 335 V20" stroke="#64748b" stroke-width="1.5" fill="none" marker-end="url(#addaxis)"/>\
+\<path d="M90 310 L190 260 L240 160 L140 210 Z" fill="#16a34a" fill-opacity=".09" stroke="#94a3b8" stroke-dasharray="5 5" stroke-width="1.5"/>\
+\<path d="M90 310 L190 260" stroke="#2563eb" stroke-width="4" marker-end="url(#addblue)"/>\
+\<path d="M90 310 L140 210" stroke="#e87928" stroke-width="4" marker-end="url(#addorange)"/>\
+\<path d="M190 260 L240 160" stroke="#e87928" stroke-width="3" marker-end="url(#addorange)"/>\
+\<path d="M90 310 L240 160" stroke="#16a34a" stroke-width="4" marker-end="url(#addgreen)"/>\
+\<g font-family="Arial,sans-serif" font-size="16" font-weight="600">\
+\<text x="155" y="289" fill="#2563eb">u\</text>\
+\<text x="102" y="200" fill="#e87928">v\</text>\
+\<text x="200" y="225" fill="#e87928">v\</text>\
+\<text x="245" y="150" fill="#16a34a">u + v = (3, 3)\</text>\
+\</g>\
+\<g font-family="Arial,sans-serif" font-size="14" fill="#475569">\
+\<text x="73" y="329">O\</text>\
+\<text x="550" y="317">x\</text>\<text x="76" y="20">y\</text>\
+\<text x="350" y="250">沿 u 走，再沿 v 走\</text>\
+\<text x="350" y="275">等于直接走到 u + v\</text>\
+\</g>\
+\</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320">
+  <defs>
+    <marker id="m2blue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/>
+    </marker>
+    <marker id="m2orange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#f97316"/>
+    </marker>
+    <marker id="m2green" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <rect width="500" height="320" fill="#ffffff"/>
+
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="200" y1="70" x2="200" y2="220"/>
+    <line x1="250" y1="70" x2="250" y2="220"/>
+    <line x1="300" y1="70" x2="300" y2="220"/>
+    <line x1="350" y1="70" x2="350" y2="220"/>
+    <line x1="200" y1="70" x2="350" y2="70"/>
+    <line x1="200" y1="120" x2="350" y2="120"/>
+    <line x1="200" y1="170" x2="350" y2="170"/>
+    <line x1="200" y1="220" x2="350" y2="220"/>
+  </g>
+
+  <line x1="60" y1="170" x2="450" y2="170" stroke="#94a3b8" stroke-width="1.5"/>
+  <line x1="250" y1="30" x2="250" y2="310" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="455" y="175" font-size="14" fill="#64748b">x</text>
+  <text x="255" y="25" font-size="14" fill="#64748b">y</text>
+  <text x="232" y="188" font-size="13" fill="#64748b">O</text>
+
+  <g fill="#22c55e" opacity="0.75">
+    <circle cx="200" cy="220" r="3.5"/><circle cx="200" cy="170" r="3.5"/><circle cx="200" cy="120" r="3.5"/><circle cx="200" cy="70" r="3.5"/>
+    <circle cx="250" cy="220" r="3.5"/><circle cx="250" cy="170" r="3.5"/><circle cx="250" cy="120" r="3.5"/><circle cx="250" cy="70" r="3.5"/>
+    <circle cx="300" cy="220" r="3.5"/><circle cx="300" cy="170" r="3.5"/><circle cx="300" cy="120" r="3.5"/><circle cx="300" cy="70" r="3.5"/>
+    <circle cx="350" cy="220" r="3.5"/><circle cx="350" cy="170" r="3.5"/><circle cx="350" cy="120" r="3.5"/><circle cx="350" cy="70" r="3.5"/>
+  </g>
+
+  <line x1="250" y1="170" x2="300" y2="170" stroke="#2563eb" stroke-width="2.5" marker-end="url(#m2blue)"/>
+  <line x1="250" y1="170" x2="250" y2="120" stroke="#f97316" stroke-width="2.5" marker-end="url(#m2orange)"/>
+
+  <line x1="250" y1="170" x2="350" y2="170" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m2blue)"/>
+  <line x1="350" y1="170" x2="350" y2="120" stroke="#f97316" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m2orange)"/>
+  <line x1="250" y1="170" x2="350" y2="120" stroke="#16a34a" stroke-width="3" marker-end="url(#m2green)"/>
+  <circle cx="350" cy="120" r="5" fill="#16a34a"/>
+
+  <text x="305" y="188" font-size="15" fill="#2563eb" font-style="italic">u=(1,0)</text>
+  <text x="225" y="113" font-size="15" fill="#f97316" font-style="italic">v=(0,1)</text>
+  <text x="358" y="106" font-size="14" fill="#16a34a">2u+1v=(2,1)</text>
+  <text x="70" y="300" font-size="13" fill="#64748b">绿色点：若干线性组合的采样</text>
+</svg>

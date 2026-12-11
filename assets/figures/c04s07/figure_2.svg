@@ -1,0 +1,30 @@
+<svg width="100%" viewBox="0 0 660 300" xmlns="http\://www\.w3.org/2000/svg" role="img" aria-label="两个独立列向量张成整个二维平面，第三列为零向量">\
+&#x20; \<defs>\
+&#x20;   \<marker id="axis-2" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6" stroke="#64748b" fill="none"/>\</marker>\
+&#x20;   \<marker id="blue-2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6" stroke="#2563eb" fill="none" stroke-width="1.5"/>\</marker>\
+&#x20;   \<marker id="green-2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">\<path d="M0 0 L6 3 L0 6" stroke="#059669" fill="none" stroke-width="1.5"/>\</marker>\
+&#x20; \</defs>\
+&#x20; \<rect x="89" y="38" width="391" height="213" rx="8" fill="#dbeafe" opacity=".3"/>\
+&#x20; \<g stroke="#e2e8f0" stroke-width="1">\
+&#x20;   \<path d="M105 50 V250 M150 50 V250 M195 50 V250 M240 50 V250 M285 50 V250 M330 50 V250 M375 50 V250 M420 50 V250 M465 50 V250"/>\
+&#x20;   \<path d="M90 70 H480 M90 115 H480 M90 160 H480 M90 205 H480 M90 250 H480"/>\
+&#x20; \</g>\
+&#x20; \<g stroke="#64748b" stroke-width="1.7" marker-end="url(#axis-2)">\
+&#x20;   \<line x1="92" y1="205" x2="507" y2="205"/>\
+&#x20;   \<line x1="195" y1="267" x2="195" y2="34"/>\
+&#x20; \</g>\
+&#x20; \<text x="512" y="213" fill="#475569" font-size="15">x\</text>\
+&#x20; \<text x="183" y="29" fill="#475569" font-size="15">y\</text>\
+&#x20; \<text x="178" y="222" fill="#475569" font-size="13">O\</text>\
+&#x20; \<line x1="195" y1="205" x2="330" y2="205" stroke="#2563eb" stroke-width="4" marker-end="url(#blue-2)"/>\
+&#x20; \<line x1="195" y1="205" x2="195" y2="70" stroke="#059669" stroke-width="4" marker-end="url(#green-2)"/>\
+&#x20; \<circle cx="195" cy="205" r="5" fill="#ea580c"/>\
+&#x20; \<text x="336" y="195" fill="#2563eb" font-size="16">a₁ = (1,0)\</text>\
+&#x20; \<text x="210" y="78" fill="#059669" font-size="16">a₂ = (0,1)\</text>\
+&#x20; \<path d="M202 212 L245 244" stroke="#ea580c" stroke-width="1.5"/>\
+&#x20; \<text x="252" y="250" fill="#c2410c" font-size="14">a₃ = (0,0)\</text>\
+&#x20; \<text x="530" y="117" fill="#475569" font-size="14">浅蓝色区域：\</text>\
+&#x20; \<text x="530" y="140" fill="#475569" font-size="14">列空间\</text>\
+&#x20; \<text x="530" y="163" fill="#475569" font-size="14">维数 = 2\</text>\
+&#x20; \<text x="330" y="286" text-anchor="middle" font-size="13" fill="#64748b">两个独立列向量可以生成整个二维平面\</text>\
+\</svg>

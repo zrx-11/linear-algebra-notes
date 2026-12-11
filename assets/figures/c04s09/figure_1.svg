@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 920 390">
+  <defs>
+    <marker id="a1" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#64748b"/></marker>
+    <marker id="r1" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6" fill="#dc5555"/></marker>
+    <marker id="b1" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6" fill="#2878c8"/></marker>
+    <marker id="g1" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0 L7 3 L0 6" fill="#15966a"/></marker>
+  </defs>
+  <rect width="920" height="390" rx="12" fill="#fff"/>
+  <text x="225" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#263449">标准基 B</text>
+  <text x="690" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#263449">新基 C</text>
+  <line x1="460" y1="45" x2="460" y2="360" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Left -->
+  <g stroke="#94a3b8" stroke-width="1.6" fill="none">
+    <line x1="65" y1="300" x2="400" y2="300" marker-end="url(#a1)"/>
+    <line x1="110" y1="345" x2="110" y2="65" marker-end="url(#a1)"/>
+  </g>
+  <g fill="#64748b" font-size="13">
+    <text x="405" y="305">x</text><text x="119" y="63">y</text><text x="97" y="318">O</text>
+    <text x="165" y="318">1</text><text x="220" y="318">2</text><text x="275" y="318">3</text>
+    <text x="94" y="249">1</text>
+  </g>
+  <line x1="110" y1="300" x2="275" y2="245" stroke="#dc5555" stroke-width="3.5" marker-end="url(#r1)"/>
+  <line x1="275" y1="300" x2="275" y2="245" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <circle cx="275" cy="245" r="4.5" fill="#dc5555"/>
+  <text x="287" y="235" fill="#dc5555" font-size="15" font-weight="bold">x = (3,1)</text>
+  <text x="190" y="340" fill="#64748b" font-size="13">水平 3，竖直 1</text>
+  <!-- Right -->
+  <g stroke="#94a3b8" stroke-width="1.5" fill="none">
+    <line x1="520" y1="300" x2="860" y2="300" marker-end="url(#a1)"/>
+    <line x1="560" y1="350" x2="560" y2="60" marker-end="url(#a1)"/>
+  </g>
+  <text x="866" y="305" fill="#64748b" font-size="13">x</text>
+  <text x="568" y="62" fill="#64748b" font-size="13">y</text>
+  <text x="546" y="318" fill="#64748b" font-size="13">O</text>
+  <!-- basis directions -->
+  <line x1="560" y1="300" x2="615" y2="245" stroke="#2878c8" stroke-width="3" marker-end="url(#b1)"/>
+  <line x1="560" y1="300" x2="615" y2="355" stroke="#15966a" stroke-width="3" marker-end="url(#g1)"/>
+  <text x="622" y="240" fill="#2878c8" font-size="14" font-weight="bold">c₁=(1,1)</text>
+  <text x="622" y="355" fill="#15966a" font-size="14" font-weight="bold">c₂=(1,-1)</text>
+  <!-- decomposition -->
+  <line x1="560" y1="300" x2="670" y2="190" stroke="#2878c8" stroke-width="3" marker-end="url(#b1)"/>
+  <text x="600" y="207" fill="#2878c8" font-size="14">2c₁</text>
+  <line x1="670" y1="190" x2="725" y2="245" stroke="#15966a" stroke-width="3" marker-end="url(#g1)"/>
+  <text x="687" y="229" fill="#15966a" font-size="14">c₂</text>
+  <line x1="560" y1="300" x2="725" y2="245" stroke="#dc5555" stroke-width="3.5" marker-end="url(#r1)"/>
+  <circle cx="725" cy="245" r="4.5" fill="#dc5555"/>
+  <text x="738" y="241" fill="#dc5555" font-size="15" font-weight="bold">x</text>
+  <text x="690" y="340" fill="#64748b" font-size="13">沿 c₁ 方向 2，沿 c₂ 方向 1</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340">
+  <defs>
+    <marker id="ax" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#64748b"/></marker>
+    <marker id="av" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#2563eb"/></marker>
+    <marker id="ap" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#16a34a"/></marker>
+  </defs>
+  <rect width="600" height="340" fill="white"/>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <path d="M60 50 V300 M120 50 V300 M180 50 V300 M240 50 V300 M300 50 V300 M360 50 V300 M420 50 V300 M480 50 V300 M540 50 V300"/>
+    <path d="M30 60 H570 M30 120 H570 M30 180 H570 M30 240 H570 M30 300 H570"/>
+  </g>
+  <g stroke="#64748b" stroke-width="1.8" fill="none" marker-end="url(#ax)">
+    <path d="M35 240 H570"/>
+    <path d="M120 310 V20"/>
+  </g>
+  <text x="576" y="245" font-size="14" fill="#64748b">x</text>
+  <text x="130" y="22" font-size="14" fill="#64748b">y</text>
+  <text x="105" y="258" font-size="13" fill="#64748b">O</text>
+  <path d="M120 240 L300 120" stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#av)"/>
+  <path d="M120 240 L300 240" stroke="#16a34a" stroke-width="3" fill="none" marker-end="url(#ap)"/>
+  <path d="M300 120 L300 240" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <circle cx="300" cy="120" r="5" fill="#2563eb"/>
+  <circle cx="300" cy="240" r="5" fill="#16a34a"/>
+  <text x="310" y="110" fill="#2563eb" font-size="15">v = (3, 2)</text>
+  <text x="310" y="265" fill="#16a34a" font-size="15">P(v) = (3, 0)</text>
+  <text x="313" y="175" fill="#ea580c" font-size="14">舍弃的部分</text>
+  <text x="300" y="326" text-anchor="middle" font-size="12" fill="#64748b">投影到 x 轴：只保留水平分量</text>
+</svg>

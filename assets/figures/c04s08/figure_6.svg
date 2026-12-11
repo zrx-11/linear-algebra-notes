@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="650" height="440" viewBox="0 0 650 440">
+  <defs>
+    <marker id="ax6" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#94a3b8"/>
+    </marker>
+    <marker id="bl6" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="gr6" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#16a34a"/>
+    </marker>
+    <marker id="pu6" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#9333ea"/>
+    </marker>
+    <marker id="rd6" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="650" height="440" fill="white"/>
+
+  <!-- projection: screen X=220+45x-28y, Y=335+15x+12y-43z -->
+  <!-- axes -->
+  <g stroke="#94a3b8" stroke-width="1.7" marker-end="url(#ax6)">
+    <line x1="220" y1="335" x2="445" y2="410"/>
+    <line x1="220" y1="335" x2="52" y2="407"/>
+    <line x1="220" y1="335" x2="220" y2="32"/>
+  </g>
+
+  <g fill="#64748b" font-size="16">
+    <text x="454" y="414">x</text>
+    <text x="36" y="416">y</text>
+    <text x="229" y="31">z</text>
+    <text x="201" y="353">O</text>
+  </g>
+
+  <!-- basis b1=(1,0,0) -> (265,350) -->
+  <line x1="220" y1="335" x2="265" y2="350"
+        stroke="#2563eb" stroke-width="3" marker-end="url(#bl6)"/>
+  <text x="276" y="362" fill="#2563eb" font-size="16">b₁</text>
+
+  <!-- basis b2=(1,1,0) -> (237,362) -->
+  <line x1="220" y1="335" x2="237" y2="362"
+        stroke="#16a34a" stroke-width="3" marker-end="url(#gr6)"/>
+  <text x="236" y="386" fill="#16a34a" font-size="16">b₂</text>
+
+  <!-- basis b3=(1,1,1) -> (237,319) -->
+  <line x1="220" y1="335" x2="237" y2="319"
+        stroke="#9333ea" stroke-width="3" marker-end="url(#pu6)"/>
+  <text x="249" y="312" fill="#9333ea" font-size="16">b₃</text>
+
+  <!-- decomposition order: 4b3, -b2, -b1 -->
+  <!-- A = (4,4,4) -> (288,271) -->
+  <line x1="220" y1="335" x2="288" y2="271"
+        stroke="#9333ea" stroke-width="4" marker-end="url(#pu6)"/>
+
+  <!-- B = A - b2 = (3,3,4) -> (271,244) -->
+  <line x1="288" y1="271" x2="271" y2="244"
+        stroke="#16a34a" stroke-width="4" marker-end="url(#gr6)"/>
+
+  <!-- C = B - b1 = (2,3,4) -> (226,229) -->
+  <line x1="271" y1="244" x2="226" y2="229"
+        stroke="#2563eb" stroke-width="4" marker-end="url(#bl6)"/>
+
+  <!-- resultant -->
+  <line x1="220" y1="335" x2="226" y2="229"
+        stroke="#dc2626" stroke-width="4" marker-end="url(#rd6)"/>
+
+  <circle cx="226" cy="229" r="5" fill="#dc2626"/>
+  <circle cx="288" cy="271" r="3.5" fill="#9333ea"/>
+  <circle cx="271" cy="244" r="3.5" fill="#16a34a"/>
+
+  <g font-size="16" font-family="Arial, sans-serif">
+    <text x="302" y="272" fill="#9333ea">4b₃</text>
+    <text x="294" y="231" fill="#16a34a">−b₂</text>
+    <text x="173" y="243" fill="#2563eb">−b₁</text>
+    <text x="233" y="206" fill="#dc2626">x = (2, 3, 4)</text>
+  </g>
+
+  <rect x="360" y="70" width="250" height="122" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-size="16" fill="#334155">
+    <text x="378" y="101">紫色：沿 b₃ 走 4 份</text>
+    <text x="378" y="132">绿色：沿 b₂ 反走 1 份</text>
+    <text x="378" y="163">蓝色：沿 b₁ 反走 1 份</text>
+  </g>
+
+  <text x="325" y="427" text-anchor="middle" font-size="15" fill="#475569">
+    三维空间中的箭头用二维透视图表示
+  </text>
+</svg>

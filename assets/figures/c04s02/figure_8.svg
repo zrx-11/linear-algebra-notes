@@ -1,0 +1,38 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="660" height="350" viewBox="0 0 660 350">\
+&#x20; \<defs>\
+&#x20;   \<marker id="solution-axis" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">\
+&#x20;     \<path d="M0 0L6 3L0 6Z" fill="#64748b"/>\
+&#x20;   \</marker>\
+&#x20; \</defs>\
+&#x20; \<rect width="660" height="350" fill="white"/>\
+&#x20; \<text x="24" y="27" font-size="18" font-weight="bold" fill="#0f172a">同一个输出，对应输入平面中的整条直线\</text>\
+&#x20; \<g stroke="#e2e8f0">\
+&#x20;   \<path d="M50 55V300M100 55V300M150 55V300M200 55V300M250 55V300M300 55V300M350 55V300M400 55V300"/>\
+&#x20;   \<path d="M30 65H420M30 115H420M30 165H420M30 215H420M30 265H420"/>\
+&#x20; \</g>\
+&#x20; \<g stroke="#64748b" stroke-width="1.5" marker-end="url(#solution-axis)">\
+&#x20;   \<path d="M30 215H425"/>\
+&#x20;   \<path d="M150 320V45"/>\
+&#x20; \</g>\
+&#x20; \<text x="430" y="219" font-size="15">x\</text>\
+&#x20; \<text x="158" y="45" font-size="15">y\</text>\
+&#x20; \<circle cx="150" cy="215" r="4" fill="#0f172a"/>\
+&#x20; \<text x="134" y="232" font-size="14">O\</text>\
+&#x20; \<path d="M30 155L390 335" stroke="#2563eb" stroke-dasharray="6 5" stroke-width="2.4"/>\
+&#x20; \<path d="M75 102.5L415 272.5" stroke="#16a34a" stroke-width="4"/>\
+&#x20; \<circle cx="250" cy="215" r="5" fill="#16a34a"/>\
+&#x20; \<circle cx="150" cy="165" r="5" fill="#16a34a"/>\
+&#x20; \<circle cx="350" cy="265" r="5" fill="#16a34a"/>\
+&#x20; \<text x="258" y="205" font-size="14" fill="#15803d">(2, 0)\</text>\
+&#x20; \<text x="160" y="155" font-size="14" fill="#15803d">(0, 1)\</text>\
+&#x20; \<text x="339" y="285" font-size="14" fill="#15803d">(4, -1)\</text>\
+&#x20; \<text x="33" y="140" font-size="14" fill="#2563eb">零空间\</text>\
+&#x20; \<text x="270" y="85" font-size="14" fill="#15803d">解的集合：x + 2y = 2\</text>\
+&#x20; \<g fill="#334155">\
+&#x20;   \<text x="449" y="117" font-size="15">绿色实线：\</text>\
+&#x20;   \<text x="449" y="144" font-size="15">所有满足 Ax = b 的输入\</text>\
+&#x20;   \<text x="449" y="203" font-size="15">蓝色虚线：\</text>\
+&#x20;   \<text x="449" y="230" font-size="15">所有满足 Ax = 0 的输入\</text>\
+&#x20;   \<text x="449" y="284" font-size="14" fill="#15803d">两条直线平行\</text>\
+&#x20; \</g>\
+\</svg>

@@ -1,0 +1,43 @@
+<svg viewBox="0 0 450 240" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <!-- 子图 1：投影 -->
+  <line x1="20" y1="150" x2="120" y2="150" stroke="#aaa" stroke-width="1"/>
+  <line x1="70" y1="100" x2="70" y2="200" stroke="#aaa" stroke-width="1"/>
+  <line x1="70" y1="150" x2="95" y2="150" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="70" y1="150" x2="70" y2="125" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="97" y="165" font-size="12" fill="#777">e₁</text>
+  <text x="58" y="122" font-size="12" fill="#777">e₂</text>
+  <line x1="70" y1="150" x2="93" y2="150" stroke="#c0392b" stroke-width="3"/>
+  <polygon points="95,150 85,146 85,154" fill="#c0392b"/>
+  <circle cx="70" cy="150" r="4" fill="#c0392b"/>
+  <text x="82" y="172" font-size="12" fill="#c0392b">Ae₂ = 0</text>
+  <text x="70" y="40" text-anchor="middle" font-size="13" fill="#333">沿 x 轴投影</text>
+  <text x="70" y="220" text-anchor="middle" font-size="12" fill="#333">tr = 1 + 0 = 1</text>
+
+  <!-- 子图 2：旋转 90 度 -->
+  <line x1="170" y1="150" x2="270" y2="150" stroke="#aaa" stroke-width="1"/>
+  <line x1="220" y1="100" x2="220" y2="200" stroke="#aaa" stroke-width="1"/>
+  <line x1="220" y1="150" x2="245" y2="150" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="220" y1="150" x2="220" y2="125" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="247" y="165" font-size="12" fill="#777">e₁</text>
+  <text x="208" y="122" font-size="12" fill="#777">e₂</text>
+  <line x1="220" y1="150" x2="220" y2="127" stroke="#c0392b" stroke-width="3"/>
+  <polygon points="220,125 216,135 224,135" fill="#c0392b"/>
+  <line x1="220" y1="150" x2="197" y2="150" stroke="#1e8449" stroke-width="3"/>
+  <polygon points="195,150 205,146 205,154" fill="#1e8449"/>
+  <text x="220" y="40" text-anchor="middle" font-size="13" fill="#333">旋转 90°</text>
+  <text x="220" y="220" text-anchor="middle" font-size="12" fill="#333">tr = 0 + 0 = 0</text>
+
+  <!-- 子图 3：旋转 180 度 -->
+  <line x1="320" y1="150" x2="420" y2="150" stroke="#aaa" stroke-width="1"/>
+  <line x1="370" y1="100" x2="370" y2="200" stroke="#aaa" stroke-width="1"/>
+  <line x1="370" y1="150" x2="395" y2="150" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="370" y1="150" x2="370" y2="125" stroke="#999" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="397" y="165" font-size="12" fill="#777">e₁</text>
+  <text x="358" y="122" font-size="12" fill="#777">e₂</text>
+  <line x1="370" y1="150" x2="347" y2="150" stroke="#c0392b" stroke-width="3"/>
+  <polygon points="345,150 355,146 355,154" fill="#c0392b"/>
+  <line x1="370" y1="150" x2="370" y2="173" stroke="#1e8449" stroke-width="3"/>
+  <polygon points="370,175 366,165 374,165" fill="#1e8449"/>
+  <text x="370" y="40" text-anchor="middle" font-size="13" fill="#333">旋转 180°</text>
+  <text x="370" y="220" text-anchor="middle" font-size="12" fill="#333">tr = −1 + (−1) = −2</text>
+</svg>

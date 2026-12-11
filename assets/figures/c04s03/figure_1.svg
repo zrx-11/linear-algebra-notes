@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="350" viewBox="0 0 680 350">
+  <defs>
+    <marker id="arrow-blue-1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green-1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#059669"/>
+    </marker>
+    <marker id="arrow-orange-1" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#ea580c"/>
+    </marker>
+  </defs>
+
+  <rect width="680" height="350" fill="white"/>
+
+  <g stroke="#e5e7eb" stroke-width="1">
+    <path d="M40 50 H640 M40 90 H640 M40 130 H640 M40 170 H640 M40 210 H640 M40 250 H640 M40 290 H640"/>
+    <path d="M60 35 V315 M100 35 V315 M140 35 V315 M180 35 V315 M220 35 V315 M260 35 V315 M300 35 V315 M340 35 V315 M380 35 V315 M420 35 V315 M460 35 V315 M500 35 V315 M540 35 V315 M580 35 V315 M620 35 V315"/>
+  </g>
+
+  <g stroke="#64748b" stroke-width="1.7">
+    <path d="M35 190 H650"/>
+    <path d="M650 190 l-9 -5 v10 Z" fill="#64748b"/>
+    <path d="M340 325 V25"/>
+    <path d="M340 25 l-5 9 h10 Z" fill="#64748b"/>
+  </g>
+
+  <line x1="80" y1="320" x2="600" y2="60" stroke="#94a3b8" stroke-width="3" stroke-dasharray="8 6"/>
+
+  <line x1="340" y1="190" x2="420" y2="150" stroke="#2563eb" stroke-width="3" marker-end="url(#arrow-blue-1)"/>
+  <line x1="340" y1="190" x2="500" y2="110" stroke="#059669" stroke-width="3" marker-end="url(#arrow-green-1)"/>
+  <line x1="340" y1="190" x2="260" y2="230" stroke="#ea580c" stroke-width="3" marker-end="url(#arrow-orange-1)"/>
+  <line x1="340" y1="190" x2="180" y2="270" stroke="#ea580c" stroke-width="2.5" marker-end="url(#arrow-orange-1)"/>
+
+  <circle cx="340" cy="190" r="4" fill="#111827"/>
+
+  <g font-family="Arial,sans-serif" font-size="14" fill="#334155">
+    <text x="655" y="185">x</text>
+    <text x="350" y="28">y</text>
+    <text x="349" y="205">O</text>
+    <text x="417" y="136" fill="#2563eb">v</text>
+    <text x="502" y="101" fill="#059669">2v</text>
+    <text x="243" y="220" fill="#ea580c">−v</text>
+    <text x="151" y="285" fill="#ea580c">−2v</text>
+    <text x="440" y="315" fill="#64748b">所有 t v 构成一条直线</text>
+  </g>
+</svg>

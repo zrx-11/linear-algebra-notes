@@ -1,0 +1,45 @@
+<svg width="520" height="380" viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <defs>
+    <marker id="w1a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2b7a78"/>
+    </marker>
+    <marker id="w2a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#e08e0b"/>
+    </marker>
+    <marker id="w3a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#8e44ad"/>
+    </marker>
+    <marker id="xa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f6fb2"/>
+    </marker>
+  </defs>
+  <rect width="520" height="380" fill="#ffffff"/>
+
+  <!-- 三个类方向 -->
+  <line x1="260" y1="300" x2="347" y2="250" stroke="#2b7a78" stroke-width="2.4" marker-end="url(#w1a)"/>
+  <text x="352" y="248" font-size="14" fill="#2b7a78">w₁</text>
+
+  <line x1="260" y1="300" x2="260" y2="200" stroke="#e08e0b" stroke-width="2.4" marker-end="url(#w2a)"/>
+  <text x="266" y="196" font-size="14" fill="#e08e0b">w₂</text>
+
+  <line x1="260" y1="300" x2="173" y2="250" stroke="#8e44ad" stroke-width="2.4" marker-end="url(#w3a)"/>
+  <text x="146" y="246" font-size="14" fill="#8e44ad">w₃</text>
+
+  <!-- 样本 x -->
+  <line x1="260" y1="300" x2="360" y2="170" stroke="#1f6fb2" stroke-width="2.6" marker-end="url(#xa)"/>
+  <text x="366" y="166" font-size="15" fill="#1f6fb2">x</text>
+
+  <!-- x 到 w1 的投影 -->
+  <line x1="360" y1="170" x2="392" y2="224" stroke="#2b7a78" stroke-width="1.4" stroke-dasharray="4,4"/>
+  <circle cx="392" cy="224" r="4" fill="#2b7a78"/>
+  <text x="398" y="240" font-size="13" fill="#2b7a78">投影 152</text>
+
+  <!-- x 到 w2 的投影 -->
+  <line x1="360" y1="170" x2="260" y2="170" stroke="#e08e0b" stroke-width="1.4" stroke-dasharray="4,4"/>
+  <circle cx="260" cy="170" r="4" fill="#e08e0b"/>
+  <text x="212" y="162" font-size="13" fill="#e08e0b">投影 130</text>
+
+  <!-- 原点 -->
+  <circle cx="260" cy="300" r="4" fill="#333"/>
+  <text x="242" y="318" font-size="14" fill="#333">0</text>
+</svg>

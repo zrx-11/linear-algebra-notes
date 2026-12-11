@@ -1,0 +1,32 @@
+<svg viewBox="0 0 330 340" xmlns="http://www.w3.org/2000/svg">
+  <!-- axes -->
+  <line x1="100" y1="300" x2="310" y2="300" stroke="#ccc" stroke-width="1"/>
+  <line x1="100" y1="300" x2="100" y2="60" stroke="#ccc" stroke-width="1"/>
+
+  <!-- b1 -->
+  <line x1="100" y1="300" x2="150" y2="250" stroke="#2980b9" stroke-width="2.5"/>
+  <polygon points="150,250 141,254 145,259" fill="#2980b9"/>
+  <text x="155" y="258" font-size="14" fill="#2980b9">b₁</text>
+
+  <!-- b2 -->
+  <line x1="100" y1="300" x2="150" y2="200" stroke="#8e44ad" stroke-width="2.5"/>
+  <polygon points="150,200 140,202 144,210" fill="#8e44ad"/>
+  <text x="155" y="195" font-size="14" fill="#8e44ad">b₂</text>
+
+  <!-- parallelogram dashes -->
+  <line x1="200" y1="200" x2="250" y2="100" stroke="#2980b9" stroke-width="1" stroke-dasharray="4,3"/>
+  <line x1="150" y1="200" x2="250" y2="100" stroke="#8e44ad" stroke-width="1" stroke-dasharray="4,3"/>
+
+  <!-- 2b1 component -->
+  <line x1="100" y1="300" x2="200" y2="200" stroke="#2980b9" stroke-width="1.5" opacity="0.55"/>
+  <!-- 1b2 component -->
+  <line x1="100" y1="300" x2="150" y2="200" stroke="#8e44ad" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- x -->
+  <line x1="100" y1="300" x2="250" y2="100" stroke="#c0392b" stroke-width="3"/>
+  <polygon points="250,100 249,111 240,105" fill="#c0392b"/>
+  <text x="258" y="98" font-size="14" fill="#c0392b">x</text>
+
+  <text x="205" y="215" font-size="12" fill="#2980b9">2b₁</text>
+  <text x="158" y="210" font-size="12" fill="#8e44ad">1·b₂</text>
+</svg>

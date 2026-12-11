@@ -1,0 +1,20 @@
+<svg width="100%" viewBox="0 0 740 220" xmlns="http\://www\.w3.org/2000/svg" role="img" aria-label="三个输入自由度分为两个保留的方向和一个被消除的方向">\
+&#x20; \<text x="370" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#334155">输入空间：3 个独立方向\</text>\
+&#x20; \<rect x="75" y="51" width="590" height="63" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>\
+&#x20; \<rect x="75" y="51" width="393" height="63" rx="6" fill="#bfdbfe"/>\
+&#x20; \<rect x="462" y="51" width="203" height="63" rx="6" fill="#fecaca"/>\
+&#x20; \<line x1="271" y1="51" x2="271" y2="114" stroke="#fff" stroke-width="3"/>\
+&#x20; \<line x1="468" y1="51" x2="468" y2="114" stroke="#fff" stroke-width="3"/>\
+&#x20; \<g font-size="17" font-weight="600" text-anchor="middle">\
+&#x20;   \<text x="173" y="89" fill="#1d4ed8">x 方向\</text>\
+&#x20;   \<text x="370" y="89" fill="#1d4ed8">y 方向\</text>\
+&#x20;   \<text x="566" y="89" fill="#b91c1c">z 方向\</text>\
+&#x20; \</g>\
+&#x20; \<path d="M271 119 V137 H173 V152" fill="none" stroke="#2563eb" stroke-width="1.8"/>\
+&#x20; \<path d="M370 119 V137 H173" fill="none" stroke="#2563eb" stroke-width="1.8"/>\
+&#x20; \<path d="M566 119 V152" fill="none" stroke="#dc2626" stroke-width="1.8"/>\
+&#x20; \<rect x="91" y="156" width="292" height="44" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>\
+&#x20; \<rect x="469" y="156" width="194" height="44" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>\
+&#x20; \<text x="237" y="184" text-anchor="middle" font-size="16" fill="#1d4ed8">保留下来：秩 = 2\</text>\
+&#x20; \<text x="566" y="184" text-anchor="middle" font-size="16" fill="#b91c1c">消失：零度 = 1\</text>\
+\</svg>

@@ -1,0 +1,31 @@
+<svg viewBox="0 0 400 300" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13">
+  <defs>
+    <marker id="f1blue" markerWidth="10" markerHeight="10" refX="9" refY="3.5" orient="auto">
+      <path d="M0,0 L9,3.5 L0,7 z" fill="#2563eb"/>
+    </marker>
+    <marker id="f1orange" markerWidth="10" markerHeight="10" refX="9" refY="3.5" orient="auto">
+      <path d="M0,0 L9,3.5 L0,7 z" fill="#ea580c"/>
+    </marker>
+  </defs>
+  <g stroke="#e5e7eb" stroke-width="1">
+    <line x1="160" y1="60" x2="160" y2="240"/>
+    <line x1="220" y1="60" x2="220" y2="240"/>
+    <line x1="280" y1="60" x2="280" y2="240"/>
+    <line x1="340" y1="60" x2="340" y2="240"/>
+    <line x1="100" y1="180" x2="340" y2="180"/>
+    <line x1="100" y1="120" x2="340" y2="120"/>
+    <line x1="100" y1="60" x2="340" y2="60"/>
+  </g>
+  <line x1="100" y1="240" x2="368" y2="240" stroke="#6b7280" stroke-width="1.5" marker-end="url(#f1blue)"/>
+  <line x1="100" y1="240" x2="100" y2="32" stroke="#6b7280" stroke-width="1.5" marker-end="url(#f1blue)"/>
+  <text x="160" y="258" fill="#6b7280" text-anchor="middle">1</text>
+  <text x="220" y="258" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="280" y="258" fill="#6b7280" text-anchor="middle">3</text>
+  <text x="88" y="184" fill="#6b7280" text-anchor="middle">1</text>
+  <text x="88" y="124" fill="#6b7280" text-anchor="middle">2</text>
+  <text x="84" y="256" fill="#6b7280" text-anchor="middle">O</text>
+  <line x1="100" y1="240" x2="220" y2="180" stroke="#2563eb" stroke-width="3" marker-end="url(#f1blue)"/>
+  <line x1="100" y1="240" x2="160" y2="120" stroke="#ea580c" stroke-width="3" marker-end="url(#f1orange)"/>
+  <text x="228" y="182" fill="#2563eb" font-weight="bold">a₁ = (2, 1)</text>
+  <text x="118" y="110" fill="#ea580c" font-weight="bold">a₂ = (1, 2)</text>
+</svg>

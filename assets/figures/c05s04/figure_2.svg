@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 700 365">
+<defs>
+<marker id="axP" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#555"/></marker>
+<marker id="inP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#2878c8"/></marker>
+<marker id="outP" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#26966b"/></marker>
+</defs>
+<text x="350" y="27" font-size="17" text-anchor="middle" font-weight="bold" fill="#333">二维平面投影到 x 轴</text>
+<g stroke="#999" stroke-width="1.5" fill="none">
+<path d="M45 250 H655" marker-end="url(#axP)"/>
+<path d="M100 330 V45" marker-end="url(#axP)"/>
+</g>
+<g fill="#555" font-size="13">
+<text x="660" y="255">x</text><text x="110" y="47">y</text><text x="85" y="268">O</text>
+</g>
+<path d="M100 50 V325" stroke="#9256b5" stroke-width="3" opacity="0.5"/>
+<text x="116" y="72" font-size="13" fill="#9256b5">核：y 轴</text>
+<g stroke="#2878c8" stroke-width="2.5" fill="none">
+<path d="M100 250 L200 200" marker-end="url(#inP)"/>
+<path d="M100 250 L200 300" marker-end="url(#inP)"/>
+<path d="M100 250 L200 150" marker-end="url(#inP)"/>
+</g>
+<g stroke="#26966b" stroke-width="3" fill="none">
+<path d="M100 250 L200 250" marker-end="url(#outP)"/>
+</g>
+<g stroke="#888" stroke-width="1.6" stroke-dasharray="5 4" fill="none">
+<path d="M200 200 V250"/>
+<path d="M200 300 V250"/>
+<path d="M200 150 V250"/>
+</g>
+<g fill="#2878c8" font-size="13">
+<text x="207" y="194"> (2,1)</text>
+<text x="207" y="305"> (2,-1)</text>
+<text x="207" y="143"> (2,2)</text>
+</g>
+<text x="210" y="242" font-size="14" fill="#26966b">共同输出 (2,0)</text>
+<text x="390" y="105" font-size="15" fill="#333">三个不同的输入：</text>
+<text x="390" y="135" font-size="14" fill="#2878c8">(2,1)、(2,-1)、(2,2)</text>
+<text x="390" y="185" font-size="15" fill="#333">经过投影后：</text>
+<text x="390" y="215" font-size="17" font-weight="bold" fill="#26966b">全部变成 (2,0)</text>
+<text x="390" y="270" font-size="14" fill="#9256b5">整个 y 轴上的向量</text>
+<text x="390" y="294" font-size="14" fill="#9256b5">都会被压缩到原点</text>
+<text x="350" y="350" text-anchor="middle" font-size="13" fill="#666">不同的输入产生相同的输出，原始信息无法完整恢复</text>
+</svg>

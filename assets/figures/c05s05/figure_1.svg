@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 640 390">
+  <defs>
+    <marker id="axisA" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="none" stroke="#64748b" stroke-width="1"/>
+    </marker>
+    <marker id="blueA" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="#2563eb"/>
+    </marker>
+    <marker id="orangeA" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6" fill="#ea580c"/>
+    </marker>
+  </defs>
+  <rect width="640" height="390" fill="#ffffff"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <path d="M165 65 V330 M240 65 V330 M315 65 V330 M390 65 V330"/>
+    <path d="M75 95 H440 M75 170 H440 M75 245 H440"/>
+  </g>
+  <g stroke="#64748b" stroke-width="1.6" marker-end="url(#axisA)">
+    <path d="M65 320 H520"/>
+    <path d="M90 350 V35"/>
+  </g>
+  <g fill="#475569" font-size="13">
+    <text x="525" y="325">x</text>
+    <text x="98" y="35">y</text>
+    <text x="80" y="337">0</text>
+    <text x="161" y="337">1</text>
+    <text x="236" y="337">2</text>
+    <text x="311" y="337">3</text>
+    <text x="53" y="249">1</text>
+    <text x="53" y="174">2</text>
+    <text x="53" y="99">3</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#blueA)">
+    <path d="M165 245 H240"/>
+    <path d="M240 245 V95"/>
+  </g>
+  <g stroke="#ea580c" stroke-width="3" fill="none" marker-end="url(#orangeA)">
+    <path d="M165 245 V170"/>
+    <path d="M165 170 H315"/>
+  </g>
+  <g fill="#2563eb">
+    <circle cx="240" cy="245" r="5"/>
+    <circle cx="240" cy="95" r="6"/>
+  </g>
+  <g fill="#ea580c">
+    <circle cx="165" cy="170" r="5"/>
+    <circle cx="315" cy="170" r="6"/>
+  </g>
+  <circle cx="165" cy="245" r="6" fill="#111827"/>
+  <g font-size="13" font-weight="600">
+    <text x="112" y="266" fill="#111827">起点 (1,1)</text>
+    <text x="250" y="245" fill="#2563eb">T后 (2,1)</text>
+    <text x="250" y="88" fill="#2563eb">S∘T (2,3)</text>
+    <text x="100" y="159" fill="#ea580c">S后 (1,2)</text>
+    <text x="325" y="163" fill="#ea580c">T∘S (3,2)</text>
+  </g>
+  <g font-size="12" font-weight="600">
+    <text x="400" y="75" fill="#2563eb">蓝色：先 T，再 S</text>
+    <text x="400" y="95" fill="#ea580c">橙色：先 S，再 T</text>
+  </g>
+</svg>

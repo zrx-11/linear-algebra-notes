@@ -1,0 +1,35 @@
+<svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow3" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#555"/>
+    </marker>
+  </defs>
+
+  <!-- 坐标轴 -->
+  <line x1="50" y1="340" x2="470" y2="340" stroke="#555" stroke-width="1.5" marker-end="url(#arrow3)"/>
+  <line x1="50" y1="340" x2="50" y2="40" stroke="#555" stroke-width="1.5" marker-end="url(#arrow3)"/>
+  <text x="460" y="360" font-size="14" fill="#555">x</text>
+  <text x="35" y="50" font-size="14" fill="#555">y</text>
+
+  <!-- 低次拟合（平滑） -->
+  <polyline points="80,280 120,240 160,210 200,190 240,180 280,180 320,190 360,210 400,240 440,280" 
+            fill="none" stroke="#2980b9" stroke-width="2.5"/>
+
+  <!-- 高次拟合（波动穿过每个点） -->
+  <polyline points="80,290 100,260 120,230 140,250 160,200 180,215 200,180 220,200 240,175 260,195 280,175 300,200 320,180 340,210 360,190 380,225 400,240 420,270 440,300" 
+            fill="none" stroke="#e67e22" stroke-width="2" stroke-dasharray="6,3"/>
+
+  <!-- 数据点 -->
+  <circle cx="120" cy="230" r="5" fill="#c0392b"/>
+  <circle cx="180" cy="215" r="5" fill="#c0392b"/>
+  <circle cx="240" cy="175" r="5" fill="#c0392b"/>
+  <circle cx="300" cy="200" r="5" fill="#c0392b"/>
+  <circle cx="360" cy="190" r="5" fill="#c0392b"/>
+  <circle cx="420" cy="270" r="5" fill="#c0392b"/>
+
+  <!-- 图例 -->
+  <line x1="320" y1="60" x2="360" y2="60" stroke="#2980b9" stroke-width="2.5"/>
+  <text x="368" y="65" font-size="13" fill="#2980b9">低次：平滑但略有偏差</text>
+  <line x1="320" y1="85" x2="360" y2="85" stroke="#e67e22" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="368" y="90" font-size="13" fill="#e67e22">高次：穿过每个点却剧烈振荡</text>
+</svg>

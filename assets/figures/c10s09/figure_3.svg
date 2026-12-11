@@ -1,0 +1,17 @@
+<svg viewBox="0 0 600 300" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <!-- axes -->
+  <line x1="70" y1="250" x2="560" y2="250" stroke="#333" stroke-width="1.5"/>
+  <polygon points="560,250 548,245 548,255" fill="#333"/>
+  <line x1="70" y1="250" x2="70" y2="30" stroke="#333" stroke-width="1.5"/>
+  <polygon points="70,30 65,42 75,42" fill="#333"/>
+  <text x="565" y="255" font-size="13" fill="#555">计算步骤</text>
+  <text x="52" y="28" font-size="13" fill="#555">误差</text>
+
+  <!-- stable curve -->
+  <path d="M 80 230 Q 200 228 340 222 Q 450 215 550 208" stroke="#16a34a" stroke-width="2.5" fill="none"/>
+  <text x="440" y="200" font-size="13" fill="#16a34a" font-weight="bold">稳定算法（如部分主元消元、QR）</text>
+
+  <!-- unstable curve -->
+  <path d="M 80 230 Q 200 200 340 110 Q 450 45 550 35" stroke="#dc2626" stroke-width="2.5" fill="none"/>
+  <text x="450" y="55" font-size="13" fill="#dc2626" font-weight="bold">不稳定算法（如无主元消元）</text>
+</svg>

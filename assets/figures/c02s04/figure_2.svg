@@ -1,0 +1,28 @@
+<svg viewBox="0 0 400 300" width="100%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13">
+  <defs>
+    <marker id="f2blue" markerWidth="10" markerHeight="10" refX="9" refY="3.5" orient="auto">
+      <path d="M0,0 L9,3.5 L0,7 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="f2orange" markerWidth="10" markerHeight="10" refX="9" refY="3.5" orient="auto">
+      <path d="M0,0 L9,3.5 L0,7 z" fill="#ea580c"/>
+    </marker>
+    <marker id="f2green" markerWidth="10" markerHeight="10" refX="9" refY="3.5" orient="auto">
+      <path d="M0,0 L9,3.5 L0,7 z" fill="#16a34a"/>
+    </marker>
+    <marker id="f2gray" markerWidth="10" markerHeight="10" refX="9" refY="3.5" orient="auto">
+      <path d="M0,0 L9,3.5 L0,7 z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+  <line x1="30" y1="270" x2="352" y2="270" stroke="#6b7280" stroke-width="1.5" marker-end="url(#f2gray)"/>
+  <line x1="50" y1="290" x2="50" y2="42" stroke="#6b7280" stroke-width="1.5" marker-end="url(#f2gray)"/>
+  <line x1="50" y1="270" x2="130" y2="230" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#f2gray)"/>
+  <line x1="50" y1="270" x2="90" y2="190" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#f2gray)"/>
+  <text x="136" y="228" fill="#6b7280">a₁</text>
+  <text x="66" y="184" fill="#6b7280">a₂</text>
+  <line x1="50" y1="270" x2="288" y2="151" stroke="#60a5fa" stroke-width="3" marker-end="url(#f2blue)"/>
+  <line x1="290" y1="150" x2="328" y2="70" stroke="#ea580c" stroke-width="3" marker-end="url(#f2orange)"/>
+  <line x1="50" y1="270" x2="328" y2="72" stroke="#16a34a" stroke-width="3" marker-end="url(#f2green)"/>
+  <text x="196" y="140" fill="#2563eb" font-weight="bold">3a₁</text>
+  <text x="300" y="112" fill="#ea580c" font-weight="bold">+ a₂</text>
+  <text x="330" y="56" fill="#16a34a" font-weight="bold" text-anchor="middle">Ax = (7, 5)</text>
+</svg>

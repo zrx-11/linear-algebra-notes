@@ -1,0 +1,32 @@
+<svg width="600" height="320" viewBox="0 0 600 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="ar6" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#666"/>
+    </marker>
+  </defs>
+  <line x1="80" y1="240" x2="560" y2="240" stroke="#ccc" marker-end="url(#ar6)"/>
+  <text x="566" y="245" font-size="13" fill="#888">z</text>
+  <line x1="80" y1="240" x2="80" y2="50" stroke="#ccc" marker-end="url(#ar6)"/>
+  <text x="62" y="46" font-size="13" fill="#888">y</text>
+
+  <line x1="200" y1="160" x2="200" y2="300" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="186" y="315" font-size="12" fill="#2b6cb0">屏幕</text>
+
+  <line x1="440" y1="240" x2="440" y2="120" stroke="#c53030" stroke-width="3"/>
+  <text x="448" y="132" font-size="12" fill="#c53030">物体</text>
+
+  <line x1="80" y1="240" x2="440" y2="120" stroke="#888" stroke-dasharray="5 4"/>
+  <circle cx="200" cy="200" r="4" fill="#2b6cb0"/>
+  <circle cx="80" cy="240" r="5" fill="#333"/>
+  <text x="56" y="258" font-size="12" fill="#333">O</text>
+
+  <line x1="200" y1="240" x2="200" y2="200" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="208" y="226" font-size="12" fill="#2b6cb0">y</text>
+  <line x1="440" y1="240" x2="440" y2="200" stroke="#c53030" stroke-dasharray="3 3"/>
+
+  <text x="120" y="258" font-size="12" fill="#666">d</text>
+  <text x="300" y="258" font-size="12" fill="#666">Z</text>
+  <text x="452" y="230" font-size="12" fill="#666">Y</text>
+  <line x1="80" y1="270" x2="200" y2="270" stroke="#666"/>
+  <line x1="200" y1="270" x2="440" y2="270" stroke="#666"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="100%" role="img" aria-label="三维空间中零维、1维、2维和3维子空间的几何示意">
+ <rect x="25" y="15" width="610" height="330" rx="8" fill="#f8fafc"/>
+ <g transform="translate(25,15)">
+   <circle cx="70" cy="155" r="4" fill="#64748b"/>
+   <text x="70" y="205" font-size="14" text-anchor="middle" fill="#334155" font-weight="600">零维</text>
+   <text x="70" y="225" font-size="12" text-anchor="middle" fill="#64748b">只有原点</text>
+ </g>
+ <g transform="translate(175,15)">
+   <path d="M40 165 L145 95" stroke="#2563eb" stroke-width="4"/>
+   <circle cx="40" cy="165" r="4" fill="#334155"/>
+   <text x="90" y="205" font-size="14" text-anchor="middle" fill="#334155" font-weight="600">一维</text>
+   <text x="90" y="225" font-size="12" text-anchor="middle" fill="#64748b">一条直线</text>
+ </g>
+ <g transform="translate(340,15)">
+   <path d="M25 165 L110 115 L165 150 L80 200 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="2.5"/>
+   <text x="95" y="235" font-size="14" text-anchor="middle" fill="#334155" font-weight="600">二维</text>
+   <text x="95" y="255" font-size="12" text-anchor="middle" fill="#64748b">一个平面</text>
+ </g>
+ <g transform="translate(495,15)">
+   <path d="M30 165 L100 125 L150 155 L80 195 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+   <path d="M30 165 L30 70 L100 30 L100 125 M100 30 L150 60 L150 155" fill="none" stroke="#2563eb" stroke-width="2"/>
+   <path d="M30 70 L80 100 L150 60" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4 3"/>
+   <text x="90" y="235" font-size="14" text-anchor="middle" fill="#334155" font-weight="600">三维</text>
+   <text x="90" y="255" font-size="12" text-anchor="middle" fill="#64748b">整个空间</text>
+ </g>
+ <text x="330" y="335" font-size="13" fill="#64748b" text-anchor="middle">维数描述独立方向的数量，而不是图形的大小</text>
+</svg>

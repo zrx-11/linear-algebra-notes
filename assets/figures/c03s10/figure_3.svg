@@ -1,0 +1,20 @@
+<svg xmlns="http\://www\.w3.org/2000/svg" width="100%" viewBox="0 0 570 245" role="img" aria-label="LU分解流程：A经过消元得到U，U通过左乘L恢复A。">\
+&#x20;\<defs>\
+&#x20; \<marker id="lu-flowarr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">\<path d="M0 0 L8 4 L0 8 Z" fill="#475569"/>\</marker>\
+&#x20;\</defs>\
+&#x20;\<rect x="5" y="8" width="560" height="228" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>\
+&#x20;\<rect x="26" y="37" width="165" height="115" rx="9" fill="#fff" stroke="#dc2626" stroke-width="2"/>\
+&#x20;\<text x="108" y="61" fill="#b91c1c" font-size="16" font-weight="600" text-anchor="middle">原矩阵 A\</text>\
+&#x20;\<text x="108" y="96" fill="#334155" font-size="20" text-anchor="middle">⎡ 2  3 ⎤\</text>\
+&#x20;\<text x="108" y="123" fill="#334155" font-size="20" text-anchor="middle">⎣ 4  7 ⎦\</text>\
+&#x20;\<rect x="378" y="37" width="165" height="115" rx="9" fill="#fff" stroke="#2563eb" stroke-width="2"/>\
+&#x20;\<text x="460" y="61" fill="#1d4ed8" font-size="16" font-weight="600" text-anchor="middle">上三角矩阵 U\</text>\
+&#x20;\<text x="460" y="96" fill="#334155" font-size="20" text-anchor="middle">⎡ 2  3 ⎤\</text>\
+&#x20;\<text x="460" y="123" fill="#334155" font-size="20" text-anchor="middle">⎣ 0  1 ⎦\</text>\
+&#x20;\<line x1="200" y1="74" x2="367" y2="74" stroke="#475569" stroke-width="2" marker-end="url(#lu-flowarr)"/>\
+&#x20;\<text x="284" y="60" text-anchor="middle" fill="#334155" font-size="14">R₂ ← R₂ − 2R₁\</text>\
+&#x20;\<line x1="368" y1="128" x2="201" y2="128" stroke="#475569" stroke-width="2" marker-end="url(#lu-flowarr)"/>\
+&#x20;\<text x="284" y="146" text-anchor="middle" fill="#334155" font-size="14">R₂ ← R₂ + 2R₁\</text>\
+&#x20;\<text x="285" y="186" text-anchor="middle" fill="#334155" font-size="15">恢复操作由下三角矩阵 L 保存\</text>\
+&#x20;\<text x="285" y="217" text-anchor="middle" font-size="22" font-weight="600" fill="#0f766e">A = LU\</text>\
+&#x20;\</svg>

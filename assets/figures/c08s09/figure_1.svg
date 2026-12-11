@@ -1,0 +1,31 @@
+<svg viewBox="0 0 420 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrX" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#999"/>
+    </marker>
+    <marker id="arrY" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#999"/>
+    </marker>
+    <marker id="arrR" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#c33"/>
+    </marker>
+  </defs>
+  <line x1="60" y1="240" x2="370" y2="240" stroke="#999" stroke-width="1.2" marker-end="url(#arrX)"/>
+  <line x1="60" y1="240" x2="60" y2="40" stroke="#999" stroke-width="1.2" marker-end="url(#arrY)"/>
+  <text x="362" y="260" fill="#999" font-size="13">x</text>
+  <text x="42" y="48" fill="#999" font-size="13">y</text>
+  <line x1="60" y1="240" x2="130" y2="240" stroke="#2a8" stroke-width="2.2"/>
+  <polygon points="130,240 122,236 122,244" fill="#2a8"/>
+  <text x="118" y="260" fill="#2a8" font-size="13">e₁</text>
+  <line x1="60" y1="240" x2="60" y2="170" stroke="#2a8" stroke-width="2.2"/>
+  <polygon points="60,170 56,178 64,178" fill="#2a8"/>
+  <text x="30" y="180" fill="#2a8" font-size="13">e₂</text>
+  <line x1="60" y1="240" x2="270" y2="100" stroke="#c33" stroke-width="2.2" marker-end="url(#arrR)"/>
+  <text x="278" y="95" fill="#c33" font-size="14">v</text>
+  <line x1="270" y1="100" x2="270" y2="240" stroke="#c33" stroke-width="1" stroke-dasharray="5,4"/>
+  <line x1="270" y1="100" x2="60" y2="100" stroke="#c33" stroke-width="1" stroke-dasharray="5,4"/>
+  <line x1="60" y1="240" x2="270" y2="240" stroke="#c33" stroke-width="1.5" opacity="0.5"/>
+  <line x1="270" y1="240" x2="270" y2="100" stroke="#c33" stroke-width="1.5" opacity="0.5"/>
+  <text x="155" y="260" fill="#c33" font-size="12">3e₁</text>
+  <text x="278" y="175" fill="#c33" font-size="12">2e₂</text>
+</svg>

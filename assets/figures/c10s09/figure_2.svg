@@ -1,0 +1,58 @@
+<svg viewBox="0 0 780 340" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif">
+  <!-- ========== LEFT PANEL: x-space ========== -->
+  <text x="200" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">解空间 x</text>
+
+  <!-- axes -->
+  <line x1="80" y1="280" x2="350" y2="280" stroke="#333" stroke-width="1.5"/>
+  <polygon points="350,280 338,275 338,285" fill="#333"/>
+  <line x1="80" y1="280" x2="80" y2="50" stroke="#333" stroke-width="1.5"/>
+  <polygon points="80,50 75,62 85,62" fill="#333"/>
+  <text x="355" y="285" font-size="13" fill="#555">x₁</text>
+  <text x="68" y="48" font-size="13" fill="#555">x₂</text>
+  <text x="65" y="296" font-size="13" fill="#555">O</text>
+
+  <!-- vector (1,1) -->
+  <line x1="80" y1="280" x2="160" y2="200" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="160,200 148,203 153,212" fill="#2563eb"/>
+  <text x="168" y="196" font-size="14" fill="#2563eb" font-weight="bold">(1, 1)</text>
+
+  <!-- vector (0,2) -->
+  <line x1="80" y1="280" x2="80" y2="120" stroke="#dc2626" stroke-width="2.5"/>
+  <polygon points="80,120 75,132 85,132" fill="#dc2626"/>
+  <text x="92" y="118" font-size="14" fill="#dc2626" font-weight="bold">(0, 2)</text>
+
+  <!-- dashed line between endpoints -->
+  <line x1="160" y1="200" x2="80" y2="120" stroke="#888" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <text x="150" y="155" font-size="14" fill="#444" font-style="italic">Δx ≈ 1.41</text>
+
+  <!-- ========== RIGHT PANEL: b-space ========== -->
+  <text x="560" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e40af">结果空间 b = Ax</text>
+
+  <!-- axes -->
+  <line x1="430" y1="280" x2="740" y2="280" stroke="#333" stroke-width="1.5"/>
+  <polygon points="740,280 728,275 728,285" fill="#333"/>
+  <line x1="430" y1="280" x2="430" y2="50" stroke="#333" stroke-width="1.5"/>
+  <polygon points="430,50 425,62 435,62" fill="#333"/>
+  <text x="745" y="285" font-size="13" fill="#555">b₁</text>
+  <text x="418" y="48" font-size="13" fill="#555">b₂</text>
+  <text x="415" y="296" font-size="13" fill="#555">O</text>
+
+  <!-- vector (2, 2.01) - blue -->
+  <line x1="430" y1="280" x2="590" y2="119.5" stroke="#2563eb" stroke-width="2.5"/>
+  <polygon points="590,119.5 578,121 583,130" fill="#2563eb"/>
+
+  <!-- vector (2, 2.02) - red dashed, almost same -->
+  <line x1="430" y1="280" x2="590" y2="118.5" stroke="#dc2626" stroke-width="2" stroke-dasharray="6,3"/>
+  <polygon points="590,118.5 578,120 583,129" fill="#dc2626"/>
+
+  <!-- labels -->
+  <text x="600" y="114" font-size="13" fill="#2563eb">b = (2, 2.01)</text>
+  <text x="600" y="134" font-size="13" fill="#dc2626">b' = (2, 2.02)</text>
+
+  <!-- annotation bracket -->
+  <line x1="680" y1="145" x2="680" y2="230" stroke="#888" stroke-width="1"/>
+  <line x1="675" y1="145" x2="685" y2="145" stroke="#888" stroke-width="1"/>
+  <line x1="675" y1="230" x2="685" y2="230" stroke="#888" stroke-width="1"/>
+  <text x="690" y="192" font-size="13" fill="#444" font-style="italic">Δb = 0.01</text>
+  <text x="690" y="210" font-size="12" fill="#888">两箭头几乎重合</text>
+</svg>

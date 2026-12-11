@@ -1,0 +1,40 @@
+<svg viewBox="0 0 700 520" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="13">
+  <defs>
+    <marker id="arr2" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <line x1="120" y1="270" x2="590" y2="270" stroke="#333" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <line x1="350" y1="500" x2="350" y2="40" stroke="#333" stroke-width="1.5" marker-end="url(#arr2)"/>
+  <g stroke="#e8e8e8" stroke-width="1">
+    <line x1="350" y1="270" x2="520" y2="270" stroke="#bbb" stroke-dasharray="3 3"/>
+    <line x1="350" y1="270" x2="210" y2="270" stroke="#bbb" stroke-dasharray="3 3"/>
+  </g>
+  <ellipse cx="350" cy="270" rx="132" ry="40.5" transform="rotate(-35.85, 350, 270)" fill="#5b8ff9" fill-opacity="0.08" stroke="#5b8ff9" stroke-dasharray="5 4" stroke-width="1.2"/>
+  <g fill="#3b5bdb">
+    <circle cx="208.7" cy="387.3" r="4"/>
+    <circle cx="288.7" cy="275.3" r="4"/>
+    <circle cx="336.7" cy="339.3" r="4"/>
+    <circle cx="368.7" cy="211.3" r="4"/>
+    <circle cx="400.7" cy="275.3" r="4"/>
+    <circle cx="448.7" cy="147.3" r="4"/>
+    <circle cx="496.7" cy="227.3" r="4"/>
+    <circle cx="240.7" cy="339.3" r="4"/>
+    <circle cx="528.7" cy="115.3" r="4"/>
+    <circle cx="304.7" cy="227.3" r="4"/>
+    <circle cx="416.7" cy="307.3" r="4"/>
+    <circle cx="160.7" cy="387.3" r="4"/>
+  </g>
+  <circle cx="350" cy="270" r="6" fill="#e03131" stroke="#fff" stroke-width="1.5"/>
+  <text x="362" y="292" fill="#e03131" font-size="12">新原点 = 原来的均值</text>
+  <text x="545" y="288" fill="#333" font-size="12">$x_1$（身高偏差，cm）</text>
+  <text x="358" y="35" fill="#333" font-size="12">$x_2$（体重偏差，kg）</text>
+  <g fill="#666" text-anchor="middle" font-size="11">
+    <text x="190" y="290">-10</text>
+    <text x="510" y="290">10</text>
+  </g>
+  <g fill="#666" text-anchor="end" font-size="11">
+    <text x="340" y="114">10</text>
+    <text x="340" y="434">-10</text>
+  </g>
+</svg>

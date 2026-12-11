@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320">
+  <defs>
+    <marker id="arrow3" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L8,3 z" fill="#333"/>
+    </marker>
+  </defs>
+  <!-- 坐标轴 -->
+  <line x1="20" y1="260" x2="380" y2="260" stroke="#333" stroke-width="1.5" marker-end="url(#arrow3)"/>
+  <line x1="60" y1="300" x2="60" y2="20" stroke="#333" stroke-width="1.5" marker-end="url(#arrow3)"/>
+  <text x="365" y="280" font-size="14" fill="#333">x</text>
+  <text x="70" y="30" font-size="14" fill="#333">y</text>
+  <!-- 刻度 -->
+  <line x1="130" y1="255" x2="130" y2="265" stroke="#333"/>
+  <text x="125" y="280" font-size="12" fill="#333">1</text>
+  <line x1="200" y1="255" x2="200" y2="265" stroke="#333"/>
+  <text x="195" y="280" font-size="12" fill="#333">2</text>
+  <line x1="270" y1="255" x2="270" y2="265" stroke="#333"/>
+  <text x="265" y="280" font-size="12" fill="#333">3</text>
+  <line x1="55" y1="190" x2="65" y2="190" stroke="#333"/>
+  <text x="35" y="195" font-size="12" fill="#333">1</text>
+  <line x1="55" y1="120" x2="65" y2="120" stroke="#333"/>
+  <text x="35" y="125" font-size="12" fill="#333">2</text>
+  <!-- 原始三角形 -->
+  <polygon points="60,260 130,260 60,190" fill="#999" fill-opacity="0.35" stroke="#666" stroke-width="2"/>
+  <text x="72" y="245" font-size="12" fill="#555">原始</text>
+  <!-- 旋转后中间三角形 -->
+  <polygon points="60,260 109.5,210.5 10.5,210.5" fill="#1f77b4" fill-opacity="0.25" stroke="#1f77b4" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="20" y="200" font-size="12" fill="#1f77b4">旋转45°后</text>
+  <!-- 最终三角形 -->
+  <polygon points="200,225 249.5,175.5 150.5,175.5" fill="#ff7f0e" fill-opacity="0.45" stroke="#ff7f0e" stroke-width="2"/>
+  <text x="210" y="240" font-size="12" fill="#b35900">再平移(2,0.5)</text>
+  <!-- 箭头示意 -->
+  <path d="M 90 220 Q 120 190 160 195" fill="none" stroke="#d62728" stroke-width="2" marker-end="url(#arrow3)"/>
+  <text x="105" y="205" font-size="12" fill="#d62728">R(45°)</text>
+  <path d="M 130 170 Q 170 160 190 170" fill="none" stroke="#d62728" stroke-width="2" marker-end="url(#arrow3)"/>
+  <text x="145" y="155" font-size="12" fill="#d62728">T(2,0.5)</text>
+</svg>
